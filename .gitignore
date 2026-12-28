@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+__pycache__/
+runs/
+.runs/
+*.safetensors
+*.parquet
+*.rows
+.ruff_cache/
+.env

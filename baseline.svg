@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="402" viewBox="0 0 960 402" role="img" aria-labelledby="title desc">
+<title id="title">How many training bytes does it take to reach 1.25 BPB?</title>
+<desc id="desc">The first qualifying observation was at 212 MB. The proposed budget is 106 MB.</desc>
+<rect width="960" height="402" rx="18" fill="#102429"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#f3f5ea">
+<text x="36" y="43" font-size="24" font-weight="bold">Validation bits per byte</text>
+<text x="920" y="42" text-anchor="end" fill="#aac0c2" font-size="16">WikiText-103  /  20 observations</text>
+<path d="M76 304.0H916" stroke="#32484c"/><text x="58" y="309.0" fill="#b9cbcb" font-size="15" text-anchor="end">1.2</text>
+<path d="M76 262.8H916" stroke="#32484c"/><text x="58" y="267.8" fill="#b9cbcb" font-size="15" text-anchor="end">1.4</text>
+<path d="M76 221.6H916" stroke="#32484c"/><text x="58" y="226.6" fill="#b9cbcb" font-size="15" text-anchor="end">1.6</text>
+<path d="M76 180.4H916" stroke="#32484c"/><text x="58" y="185.4" fill="#b9cbcb" font-size="15" text-anchor="end">1.8</text>
+<path d="M76 139.2H916" stroke="#32484c"/><text x="58" y="144.2" fill="#b9cbcb" font-size="15" text-anchor="end">2.0</text>
+<path d="M76 98.0H916" stroke="#32484c"/><text x="58" y="103.0" fill="#b9cbcb" font-size="15" text-anchor="end">2.2</text>
+<text x="76.0" y="343" text-anchor="middle" fill="#b9cbcb" font-size="15">0</text>
+<text x="216.0" y="343" text-anchor="middle" fill="#b9cbcb" font-size="15">50</text>
+<text x="356.0" y="343" text-anchor="middle" fill="#b9cbcb" font-size="15">100</text>
+<text x="496.0" y="343" text-anchor="middle" fill="#b9cbcb" font-size="15">150</text>
+<text x="636.0" y="343" text-anchor="middle" fill="#b9cbcb" font-size="15">200</text>
+<text x="776.0" y="343" text-anchor="middle" fill="#b9cbcb" font-size="15">250</text>
+<text x="916.0" y="343" text-anchor="middle" fill="#b9cbcb" font-size="15">300</text>
+<text x="496" y="380" text-anchor="middle" font-size="17">Scored training bytes (MB)</text>
+<path d="M76 293.70000000000005H916" stroke="#f7bf64" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M372.7 153V293.70000000000005" stroke="#f7bf64" stroke-dasharray="3 4" stroke-width="2"/><text text-anchor="middle" x="372.7" y="138" font-size="20" font-weight="bold" fill="#f7bf64">106 MB · Goal</text>
+<path d="M669.4 153V293.70000000000005" stroke="#80ede0" stroke-dasharray="3 4" stroke-width="2"/><text text-anchor="middle" x="669.4" y="138" font-size="20" font-weight="bold" fill="#80ede0">212 MB · First observed ≤ 1.25</text>
+<polyline fill="none" stroke="#80ede0" stroke-width="3" points="94.25,104.16 103.38,136.25 121.63,175.10 167.26,217.33 212.87,236.97 258.52,251.64 304.13,262.79 349.78,270.45 395.41,275.42 441.07,280.92 486.75,283.88 532.48,287.51 578.14,290.27 623.75,292.16 669.41,294.83 715.03,296.26 760.67,297.69 806.30,299.54 851.91,300.96 897.58,302.09"/>
+<circle cx="94.25" cy="104.16" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="103.38" cy="136.25" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="121.63" cy="175.10" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="167.26" cy="217.33" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="212.87" cy="236.97" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="258.52" cy="251.64" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="304.13" cy="262.79" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="349.78" cy="270.45" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="395.41" cy="275.42" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="441.07" cy="280.92" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="486.75" cy="283.88" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="532.48" cy="287.51" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="578.14" cy="290.27" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="623.75" cy="292.16" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="669.41" cy="294.83" r="7" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="715.03" cy="296.26" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="760.67" cy="297.69" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="806.30" cy="299.54" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="851.91" cy="300.96" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<circle cx="897.58" cy="302.09" r="4.5" stroke="#102429" stroke-width="1.5" fill="#80ede0"/>
+<text x="915" y="282" text-anchor="end" font-size="16" fill="#f7bf64">1.25 BPB</text></g></svg>
