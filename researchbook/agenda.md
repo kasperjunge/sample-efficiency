@@ -1,5 +1,9 @@
 # Agenda
 
+## Qualitative review complete · 29 December 2026
+
+The [E032–E036 review](chapters/transfer-examples.md) puts frequency controls first. Check feasibility of matching both component counts while varying adjacency. Compare pair endings with other occurrences of the same target and include endings beyond common articles. Preregister before scoring. Persistence comes later. No new study has started.
+
 ## E036 complete · 29 December 2026
 
 No active jobs. The [whole-passage forecast](findings/F039.md) missed despite a [local completion effect](findings/F040.md). Before a curriculum trial, consider a test matching both token frequencies while changing adjacency, and measure how long the local gain survives unrelated updates. A rapid loss of the effect would weaken the case for a persistent representation. No follow-up has started.

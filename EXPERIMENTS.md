@@ -44,7 +44,27 @@ researchbooks reproduce E029 --history
 
 The four [published endpoints](reproductions/E029/endpoints.json) are the A fixed and B joint validation BPB values from the four traces in EV034. The check subtracts joint from fixed on each seed and compares the smaller gain with the recorded value to within 1e-12 BPB. This tolerance covers arithmetic on saved values only. Both gains must exceed 0.003 BPB. The check establishes the paired contrast. It cannot establish training reproducibility or numerical equivalence with MLX.
 
+## Qualitative review
+
+Make qualitative inspection part of every study, including null results. Record it under the experiment ID in the Researchbook, either in the evidence record or a linked chapter. Use the same cases across conditions and keep original predictions and outcomes intact.
+
+1. **Before running**, decode a sample of permitted inputs. Check what the intervention actually changes, including token boundaries, formatting, truncation, duplicate material and how controls differ. Write down what success and failure should look like, the alternative explanations and the sampling rule. State which outcomes you already know.
+2. **Choose cases reproducibly.** Start with a seeded random sample independent of the result. Add a typical case near the median, strong gains, failures and cases that challenge the proposed mechanism. Keep the categories separate. Record the split, seed, row or group, token offset and selection metric. Use all eligible cases for prevalence claims.
+3. **Inspect predictions during analysis.** Read source and probe in context. Compare the true continuation with top alternatives, target probability or rank, and token-level loss before and after each intervention and control. Separate absolute improvement from a relative advantage caused by less damage. If there are no model predictions, inspect the corresponding measured outputs. Save compact diagnostics before releasing temporary weights.
+4. **Respect the evaluation design.** Use training examples for training-only studies. For studies evaluating validation, inspect a fixed validation panel separately after scoring. Log repeated looks and treat ideas prompted by them as exploratory. Never train on validation or open the sealed test split. Disclose missing outputs and label reconstructions, checking them against the original trace.
+5. **Before proposing the next experiment**, reconcile examples with aggregate evidence, including conflicting cases and sampling limitations. Record what changed your interpretation, what remains unexplained and a discriminating follow-up. Link the review from the agenda or understanding. Preregister any new consequential test separately.
+
+A short review should cover the selection rule, case IDs, decoded observations, prediction changes, alternative explanations and research decision. Keep source text and raw prediction dumps local. Publish only the minimum context needed to interpret the result.
+
+## Storage policy
+
+- Keep the revision, environment lock, seeds, configuration, commands, input hashes, compact metrics and diagnostic case IDs needed to reproduce the experiment. Keep large artifacts and raw traces local and ignored by Git.
+- Default to in-memory updates and omit checkpoint saving. Discard temporary weights created for the run after checking the evidence. Retain a checkpoint only for a specific use such as a shared fork or planned comparison. Record its path, digest, size, purpose and release condition in the Researchbook.
+- Review retained checkpoints at handoff and when closing a direction. Check dependencies and reproducibility before cleanup. Flag existing or shared files for review before deletion. Never silently remove pinned evidence.
+
 ## Add a study
+
+Apply the [qualitative review](#qualitative-review) and [storage policy](#storage-policy) throughout these steps.
 
 1. Read `researchbooks status --json`, the agenda and relevant findings. Check for pauses, unresolved reviews, existing commitments and authorization. Use `researchbooks new --help` to create the experiment and use its assigned ID everywhere.
 2. Use `researchbooks direction list` and link the ID to each relevant line of inquiry. For example, E029 belongs to [copying](researchbook/directions/D001.md) and [PyTorch replication](researchbook/directions/D003.md). Record the competing explanation and the outcome that would change the next decision.

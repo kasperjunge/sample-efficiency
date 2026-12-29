@@ -1,0 +1,7 @@
+{
+  "path": "chapters/transfer-examples.md",
+  "inputs": {
+    "F040": "science:2625d7e88944b64f6008e0d44ff494859ab031906c131244b8ad0b352ac75a2f"
+  },
+  "reason": "Checked F040 against decoded examples and the composition of all 690 positions. The frequency analysis is exploratory and the original diagnostic stands."
+}
