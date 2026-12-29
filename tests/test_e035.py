@@ -30,3 +30,17 @@ class DesignTests(unittest.TestCase):
             "model": {"vocab": {"ĠThe": 0, "Ġ.": 1, "s": 2, "ĠĊ": 3, "Ġ1": 4}}
         }
         self.assertEqual(alphabet(), {0, 2})
+
+    def test_analysis(self):
+        from reproductions.E035.analyze import estimate
+        from reproductions.E035.verify import contrast
+
+        r = {
+            "updates": [
+                {"all": [3.0, 1.0], "uncommon": [None, 1.0]},
+                {"all": [7.0, 9.0], "uncommon": [None, 2.0]},
+            ]
+        }
+        self.assertEqual(contrast(r), 2.0)
+        self.assertIsNone(contrast(r, "uncommon"))
+        self.assertEqual(estimate([2.0, 2.0, None])["ci"], [2.0, 2.0])

@@ -1,0 +1,13 @@
+{
+  "path": "evidence/EV040.md",
+  "inputs": {
+    "E035": "science:f82ae8adbc81cba5198e0b520988511c236ded3fc130eceb2708a9891c80bb81",
+    "artifact:experiments/E035/design.py": "0d084dfde96b16a5a8823729f0b45f1ab44cd88bfa3c89763d4463a391a8eef3",
+    "artifact:experiments/E035/run.py": "b6cbc8ca9792e6143fe1a175b966bcdf01b28d7878314d4d03feb4d862e201b6",
+    "artifact:experiments/E035/config.toml": "e51ef2f329f40d062de1885b108be161ce096b2e5272ea6e3f1df131c2c84677",
+    "artifact:results/E035/run1/probes.jsonl": "b36ea87c181fd4868cfb69e90731d55a0783292e70febecf7ece7650497d4679",
+    "artifact:reproductions/E035/analyze.py": "815666caf73287e1b1179f0649176a06bf68642a36c4a83530352fa1c0710969",
+    "artifact:reproductions/E035/audit.py": "5af7624e53fd1ec89d1376a351be0b066515e3733f11cf829ae6128d5dc19b66"
+  },
+  "reason": "Replayed loss-blind selection and verified all overlap exclusions, class accounting, crossover balance, 384 self checks and paired estimates."
+}

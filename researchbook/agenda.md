@@ -1,8 +1,12 @@
 # Agenda
 
+## E035 complete · 29 December 2026
+
+No active jobs. [Zero shared bigrams](findings/F038.md) gave an inconclusive primary result. Before investing in a curriculum, test whether exact pair reuse predicts a gain at matched letter-pattern similarity within the same passage population. Measure absolute loss changes as well as relative effects. If reuse does not help, revisit the proxy and test checkpoint dependence. No follow-up has started.
+
 ## E034 complete · 29 December 2026
 
-No active jobs. [Natural transfer](findings/F037.md) survived removing uncommon vocabulary overlap. [Only three groups](evidence/EV039.md) balanced exact shared bigrams per source. Next proposal is to select for this balance before scoring and distinguish lexical phrases from punctuation and formatting. Check sample size and pattern separation first. A vanishing gain would weaken the case for transfer beyond exact phrases. No follow-up has started.
+No active jobs. [Natural transfer](findings/F037.md) survived removing uncommon vocabulary overlap. [Only three groups](evidence/EV039.md) balanced exact shared bigrams per source. Next proposal is to select for this balance before scoring and distinguish lexical phrases from punctuation and formatting. Check sample size and pattern separation first. E035 then excluded all shared adjacent pairs.
 
 ## E033 complete · 29 December 2026
 

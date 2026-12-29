@@ -1,0 +1,13 @@
+{
+  "experiment": "E035",
+  "goal": "G001",
+  "at": "2026-12-29T15:18:01.389127+00:00",
+  "previous": "9a42e9b13883c760014aa24cbd082a07abe5970101bed08c40b79575bd8b60c5",
+  "outcome": "The primary interval spanned zero as forecast. The positive mean was smaller than E034. Frequent letter tokens had the largest point estimate but no demonstrated difference from the other categories. Their relative advantage reflected less interference. The uncommon letter lower bound was negative.",
+  "evidence": [
+    "EV040"
+  ],
+  "inputs": {
+    "EV040": "science:ccb48e195ee00699ba54f0f9d1c9bc47ac321afea2c6cf6e0463b6360c8ac5af"
+  }
+}

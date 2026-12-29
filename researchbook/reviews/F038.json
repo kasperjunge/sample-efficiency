@@ -1,0 +1,7 @@
+{
+  "path": "findings/F038.md",
+  "inputs": {
+    "EV040": "science:ccb48e195ee00699ba54f0f9d1c9bc47ac321afea2c6cf6e0463b6360c8ac5af"
+  },
+  "reason": "EV040 supports an inconclusive primary result. The subgroup comparison cannot establish absolute transfer or a mechanism."
+}

@@ -1,0 +1,8 @@
+{
+  "files": {
+    "reproductions/E035/verify.py": "db42fdff6695a5fd2af25c17315db5fe67f913a45313560879850611c3b9cef8",
+    "results/E035/run1/probes.jsonl": "b36ea87c181fd4868cfb69e90731d55a0783292e70febecf7ece7650497d4679"
+  },
+  "manifest": "6fd5ed1f71554096b2b066807574d820f97e4eb8a81026417c2807dfb8ae7b71",
+  "protocol": "science:f82ae8adbc81cba5198e0b520988511c236ded3fc130eceb2708a9891c80bb81"
+}

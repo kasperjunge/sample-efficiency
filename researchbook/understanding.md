@@ -4,6 +4,8 @@ At our current budget the model sees about one target per parameter. The [cooldo
 
 ## Where the evidence leads
 
+[Removing all shared adjacent token pairs](findings/F038.md) left an uncertain overall advantage. The clearest relative effect was on frequent letter tokens, where the model lost less on closer matches. This distinction between positive transfer and reduced interference matters for curriculum design. Because the selection and pattern definition changed, the [comparison with E034](evidence/EV040.md) cannot identify the effect of phrase reuse alone.
+
 [Transfer between intact articles](findings/F037.md) persisted without any shared uncommon token. Common targets showed the clearest advantage. Better matching also selected more shared two-token phrases. The [exact phrase control](evidence/EV039.md) had only three groups. We still cannot separate phrase repetition from more general pattern learning.
 
 [One-step transfer](findings/F035.md) was stronger for passages sharing local token patterns, even with approximate vocabulary matching. The [stricter exploratory checks](evidence/EV037.md) leave a lexical explanation open. In the [fixed-token crossover](findings/F036.md), the alignment advantage was uncertain and nearly zero on tokens absent from the source. The manipulated patterns were less separated and both probe orders were artificial, so vocabulary alone remains one possible explanation. Both diagnostics concern local transfer at one checkpoint. We do not yet know whether scheduling related passages improves lasting generalization.
