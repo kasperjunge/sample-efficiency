@@ -1,0 +1,13 @@
+{
+  "path": "evidence/EV039.md",
+  "inputs": {
+    "E034": "science:5349b0e06fdd046568f86dd383cd951b09da9045f03452ad06368dbe3360ff37",
+    "artifact:experiments/E034/design.py": "ff8a1727922c4fb0126cb4f4d841f48239e7547fe5f0297f5e7af866364b3136",
+    "artifact:experiments/E034/run.py": "1b4f4a6e375fb3dd546cfc34f19410408868bea95728faefe08322b82f485268",
+    "artifact:experiments/E034/config.toml": "c5034c0f911f16813b8008560ed13d26318dbb2b94e9e4b8f43b551c92ec477b",
+    "artifact:results/E034/run1/probes.jsonl": "36114e8d964a52f4b7ea69ed3cba13404228df06f506633d2aab5caac5a67788",
+    "artifact:reproductions/E034/analyze.py": "dc1cbf5d765e8204a3b576c42fac3120182281a6ff93bd84354d855ba8553efa",
+    "artifact:reproductions/E034/audit.py": "da078f2070ef0fd06dd8c3ae1fd7e6bdfaee0f40fa5aef78d0888dcb01a1225d"
+  },
+  "reason": "Verified selection metadata against training rows, the common and uncommon loss partition, all reset and overlap gates and the grouped bootstrap. The exact bigram subset contains only three groups."
+}

@@ -1,0 +1,14 @@
+[reproduction]
+experiment = "E034"
+command = ["python", "reproductions/E034/verify.py"]
+files = ["reproductions/E034/verify.py", "results/E034/run1/probes.jsonl"]
+
+[requirements]
+runtime = "Python 3.12 standard library plus the local E034 trace. Checks the primary paired mean."
+gpu = false
+estimated_seconds = 1
+
+[expected]
+metric = "paired_gain"
+value = 0.000019629442249424756
+tolerance = 1e-12

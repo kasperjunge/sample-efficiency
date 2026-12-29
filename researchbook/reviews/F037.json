@@ -1,0 +1,7 @@
+{
+  "path": "findings/F037.md",
+  "inputs": {
+    "EV039": "science:c06ac2de60bb4bc5fcac3894295c0407dc89e4e05071de8812267a62b710d361"
+  },
+  "reason": "EV039 supports immediate predictive association, with common phrase overlap uncontrolled and no demonstrated uncommon-target advantage."
+}

@@ -1,0 +1,13 @@
+{
+  "experiment": "E034",
+  "goal": "G001",
+  "at": "2026-12-29T15:09:18.974113+00:00",
+  "previous": "d66fe621e5ed512053624a35928e00cedde705a0750acb37e86e8e5ec5c13e43",
+  "outcome": "The primary lower bound exceeded zero. The mean advantage was smaller than E032. The uncommon target mean was positive but the interval spanned zero. Exact shared phrases remain an alternative explanation.",
+  "evidence": [
+    "EV039"
+  ],
+  "inputs": {
+    "EV039": "science:c06ac2de60bb4bc5fcac3894295c0407dc89e4e05071de8812267a62b710d361"
+  }
+}

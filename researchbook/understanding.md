@@ -4,6 +4,8 @@ At our current budget the model sees about one target per parameter. The [cooldo
 
 ## Where the evidence leads
 
+[Transfer between intact articles](findings/F037.md) persisted without any shared uncommon token. Common targets showed the clearest advantage. Better matching also selected more shared two-token phrases. The [exact phrase control](evidence/EV039.md) had only three groups. We still cannot separate phrase repetition from more general pattern learning.
+
 [One-step transfer](findings/F035.md) was stronger for passages sharing local token patterns, even with approximate vocabulary matching. The [stricter exploratory checks](evidence/EV037.md) leave a lexical explanation open. In the [fixed-token crossover](findings/F036.md), the alignment advantage was uncertain and nearly zero on tokens absent from the source. The manipulated patterns were less separated and both probe orders were artificial, so vocabulary alone remains one possible explanation. Both diagnostics concern local transfer at one checkpoint. We do not yet know whether scheduling related passages improves lasting generalization.
 
 The best joint model reached **1.278022 BPB**, still 0.028022 above 1.25. [Consolidation](findings/F031.md) showed why better predictions on one class are an incomplete guide. A simple discount preserved most of the conditional identity benefit on one seed while losing overall. [More than half](chapters/local-novelty.md) of locally absent tokens had appeared earlier in their article. We have evidence for a useful decoder change, with its mechanism and transfer still open.

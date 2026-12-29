@@ -24,3 +24,18 @@ class DesignTests(unittest.TestCase):
         s = summarise(x, x * 0, np.array([[True, False], [False, True]]))
         self.assertEqual(s["common"], [3, 2])
         self.assertEqual(s["uncommon"], [5, 4])
+
+    def test_difference_and_subsets(self):
+        from reproductions.E034.analyze import estimate
+        from reproductions.E034.verify import contrast
+
+        r = {
+            "updates": [
+                {"all": [3.0, 1.0], "common": None},
+                {"all": [7.0, 9.0], "common": None},
+            ]
+        }
+        self.assertEqual(contrast(r), 2.0)
+        self.assertIsNone(contrast(r, "common"))
+        self.assertIsNone(estimate([None]))
+        self.assertEqual(estimate([2.0, 2.0, None])["ci"], [2.0, 2.0])

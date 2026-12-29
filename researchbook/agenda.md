@@ -1,8 +1,12 @@
 # Agenda
 
+## E034 complete · 29 December 2026
+
+No active jobs. [Natural transfer](findings/F037.md) survived removing uncommon vocabulary overlap. [Only three groups](evidence/EV039.md) balanced exact shared bigrams per source. Next proposal is to select for this balance before scoring and distinguish lexical phrases from punctuation and formatting. Check sample size and pattern separation first. A vanishing gain would weaken the case for transfer beyond exact phrases. No follow-up has started.
+
 ## E033 complete · 29 December 2026
 
-No jobs running. [The fixed-vocabulary crossover](findings/F036.md) was inconclusive. Before testing a curriculum, consider a comparison with intact passages and stronger vocabulary controls. Check whether enough natural pairs exist at comparable pattern separation, and rule out article reuse. A different prefix would test checkpoint dependence. No follow-up has been launched.
+No jobs running. [The fixed-vocabulary crossover](findings/F036.md) was inconclusive. Before testing a curriculum, consider a comparison with intact passages and stronger vocabulary controls. Check whether enough natural pairs exist at comparable pattern separation, and rule out article reuse. A different prefix would test checkpoint dependence. E034 subsequently used the same prefix with intact probes.
 
 ## E032 complete · 29 December 2026
 
