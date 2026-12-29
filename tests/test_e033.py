@@ -38,3 +38,20 @@ class CrossTests(unittest.TestCase):
         probes[1, 1] += 999
         with self.assertRaises(ValueError):
             measure(model, initial, windows[pair], probes, "cpu")
+
+
+class AnalysisTests(unittest.TestCase):
+    def test_order_and_source_offsets_cancel(self):
+        from reproductions.E033.verify import paired
+
+        record = {"updates": [{"all": [3.0, 7.0]}, {"all": [13.0, 17.0]}]}
+        self.assertEqual(paired(record), 0)
+        record["updates"][1]["all"][1] += 2
+        self.assertEqual(paired(record), 1)
+        record["updates"][1]["all"] = None
+        self.assertIsNone(paired(record))
+
+    def test_group_bootstrap(self):
+        from reproductions.E033.analyze import estimate
+
+        self.assertEqual(estimate([None, 1.0, 1.0, 1.0])["ci"], [1.0, 1.0])

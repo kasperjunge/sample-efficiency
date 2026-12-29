@@ -1,0 +1,12 @@
+{
+  "path": "evidence/EV038.md",
+  "inputs": {
+    "E033": "science:b66147feb2a71e0c2fa33ab92a425c05d22843f45433fd83943df0a799703abd",
+    "artifact:experiments/E033/run.py": "e52cf94246233bdf1086b23c9d472ff6589dc5231c8bd7930aba0c5849d9e778",
+    "artifact:experiments/E033/config.toml": "1b14c9fe81bb05b4e0b726757251039607a003b1ebc6254c2b0fada24b42efb5",
+    "artifact:results/E033/run1/probes.jsonl": "e9df93b49ff2dab7f5b425727c7f800fee8fa21f29c26f39bece3c284fc4a624",
+    "artifact:reproductions/E033/analyze.py": "2c24ca674f5b10b82265695d3c88e628d8a304bdcdc16a78bb1d50ddbee130ef",
+    "artifact:reproductions/E033/audit.py": "bc1474a6a66e5bac973cd0bcbf73b90950c464d66a793eb9face95203c6484cb"
+  },
+  "reason": "Reconstructed all selected passages from training rows. Both probe orders entered both sides and subgroup totals recover the complete paired measurement. All reset and matching gates passed."
+}

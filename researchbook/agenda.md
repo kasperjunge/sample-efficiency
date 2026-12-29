@@ -1,8 +1,12 @@
 # Agenda
 
+## E033 complete · 29 December 2026
+
+No jobs running. [The fixed-vocabulary crossover](findings/F036.md) was inconclusive. Before testing a curriculum, consider a comparison with intact passages and stronger vocabulary controls. Check whether enough natural pairs exist at comparable pattern separation, and rule out article reuse. A different prefix would test checkpoint dependence. No follow-up has been launched.
+
 ## E032 complete · 29 December 2026
 
-No jobs running. [Immediate transfer](findings/F035.md) cleared the preregistered contrast, but the strictest exploratory overlap control was inconclusive. Next proposed test for [comparison](directions/D004.md) is to hold target token counts fixed and change ordering while controlling passage difficulty. Score transfer separately on shared and unshared targets. A null result would weaken the pattern explanation. Check article boundaries and replication on another prefix before planning a curriculum. No follow-up run authorized.
+No jobs running. [Immediate transfer](findings/F035.md) cleared the preregistered contrast, but the strictest exploratory overlap control was inconclusive. Next proposed test for [comparison](directions/D004.md) is to hold target token counts fixed and change ordering while controlling passage difficulty. Score transfer separately on shared and unshared targets. A null result would weaken the pattern explanation. Check article boundaries and replication on another prefix before planning a curriculum. E033 subsequently tested the order control.
 
 ## S015 closed on 29 December 2026
 

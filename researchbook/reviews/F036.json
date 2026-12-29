@@ -1,0 +1,7 @@
+{
+  "path": "findings/F036.md",
+  "inputs": {
+    "EV038": "science:ebacb3e6b9a12201431db300152e80fac97fd3c6ea6f6fccd8f39a3d92577de5"
+  },
+  "reason": "EV038 meets the quality gates but the primary interval crosses zero. Secondary intervals also span zero."
+}

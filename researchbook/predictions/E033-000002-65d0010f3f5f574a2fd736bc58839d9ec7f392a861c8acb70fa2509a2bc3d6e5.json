@@ -1,0 +1,13 @@
+{
+  "experiment": "E033",
+  "goal": "G001",
+  "at": "2026-12-29T15:00:13.142674+00:00",
+  "previous": "7a567f5b26c6833e3f716f74871c2993c011df3ba8624f0f1e56580994bfd11c",
+  "outcome": "Inconclusive. The primary lower bound missed zero in the negative direction. Early positions had a higher point estimate than late positions. The absent-target mean was positive but near zero with an interval spanning both signs.",
+  "evidence": [
+    "EV038"
+  ],
+  "inputs": {
+    "EV038": "science:ebacb3e6b9a12201431db300152e80fac97fd3c6ea6f6fccd8f39a3d92577de5"
+  }
+}

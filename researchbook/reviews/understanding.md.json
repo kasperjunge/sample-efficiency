@@ -39,11 +39,12 @@
     "F033": "science:2d7a6bd4d92e24e73c59149a46f1a49074bad0ed74e5e2b0f24439d7666140f2",
     "F034": "science:5e94328b134444e172b419e5b246c70a4586242d7b1aea5366e2b81888edbf40",
     "F035": "science:61312b1ebc889bebfcc430e41e19b1d645c2a41a91b1a00ac0732f55c3e4b1e5",
+    "F036": "science:6e2fd3a344b8d37be89e595cc57df58fcde0ace7c507733a197b9b9a862e64c5",
     "R001": "science:fef86ac1489011ef8239481a82c6c9b314e361e9f6e088cd20be6a48142681e2",
     "R002": "science:92ada67b53ca9d6cc0b4775f5adaeb01b45b15b1e66c4099f81348fd6df36fe9",
     "R014": "science:4a71dfa32c933b513f9e153a4c816e5d651ea3248ea5ece9f7f9e93d9cd12fc2",
     "T001": "science:f8235d95868ba46445e668d41414f9abc81e252bfacd333010b4e20bf09014a5",
     "T002": "science:c4b1534fdf1284cf1f33c3b6ad08001e2fa4042f9a7f8f048844c901eb3b9786"
   },
-  "reason": "F035 supports local transfer with approximate matching. The tighter checks motivate a fixed-vocabulary control before curriculum claims."
+  "reason": "F036 narrows the interpretation of F035 without establishing that vocabulary explains all transfer. A natural-text control remains open."
 }

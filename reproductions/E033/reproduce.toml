@@ -1,0 +1,14 @@
+[reproduction]
+experiment = "E033"
+command = ["python", "reproductions/E033/verify.py"]
+files = ["reproductions/E033/verify.py", "results/E033/run1/probes.jsonl"]
+
+[requirements]
+runtime = "Python 3.12 standard library and local E033 trace. Checks the preregistered paired mean."
+gpu = false
+estimated_seconds = 1
+
+[expected]
+metric = "paired_gain"
+value = 0.0000032490158143142858
+tolerance = 1e-12
