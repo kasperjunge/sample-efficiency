@@ -1,0 +1,10 @@
+{
+  "path": "experiments/E024.md",
+  "inputs": {
+    "F025": "science:d9fe748efe0c3ec91f1150e32e44f6cee71b8dd510026f5bbe44d5e2a3015246",
+    "F026": "science:53a9b75eb357e1e8455d5cd6696c070a1651a4f3f228f2cfc4a13675aff00109",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L036": "science:0cae53d01c0d178eb74297c68ef44bcca12b7eb215e4d5389bf2046ce1ad4fd9"
+  },
+  "reason": "User requested the direct learning signal intervention with an exact weight permutation control."
+}

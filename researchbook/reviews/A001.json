@@ -1,0 +1,12 @@
+{
+  "path": "annotations/A001.md",
+  "inputs": {
+    "E014": "science:042a274c0d76bcb5bd27bc4f2d40e6c5d300526bfd845d173736d14fe563dc1d",
+    "EV015": "science:96c010c0f8fd79b7d07e172bd62226a06232a29e2e1917fe8f97031121f19b39",
+    "EV019": "science:eb527c667cb3c32dcad222e77223e348b5dead7ce46ae6323486eda4f240bced",
+    "T001": "science:f8235d95868ba46445e668d41414f9abc81e252bfacd333010b4e20bf09014a5",
+    "T002": "science:c4b1534fdf1284cf1f33c3b6ad08001e2fa4042f9a7f8f048844c901eb3b9786",
+    "annotation:A001": "science:c50cfb509182e0a3c20837de0f3f7e31da910ed28ebe300d8790fa308ccb9338"
+  },
+  "reason": "Recomputed E014 from the logs and checked the two signs at decay 0.995. The equation comparison followed the observed scores."
+}

@@ -1,0 +1,13 @@
+{
+  "experiment": "E013",
+  "goal": "G001",
+  "at": "2026-12-28T01:08:28.139817+00:00",
+  "previous": "4549741c2242933c4844353db8f56f5069aa08e2677b669ff73af0e7205aa0ee",
+  "outcome": "Both predictions held. Matching the rate sum still left a 0.002847 BPB advantage over short full. The long blend won 433 of 525 rows. Its advantage over the raw final weights was only 0.000281 BPB.",
+  "evidence": [
+    "EV018"
+  ],
+  "inputs": {
+    "EV018": "science:557af321b258a6195e4a09701f6614bc80ebd7e36356ea4d7cbfb5702f5d7ad5"
+  }
+}

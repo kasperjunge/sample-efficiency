@@ -1,0 +1,11 @@
+{
+  "path": "evidence/EV026.md",
+  "inputs": {
+    "E021": "science:b49ebd1dc80c4c628d4b0d4121e613fcb013d88e37ef8b1ca3c8494c1999abf3",
+    "artifact:results/E021.log": "4e02b3bff2dec3aaab1efc497e113e000b6c9c4d0d36a2912421f64c17d347ea",
+    "artifact:results/E021.json": "ed29873f752a7e52e4918648c55a9dd39769fcc9d779db970e0d4525bcc62937",
+    "artifact:experiments/schedule/build_gate.py": "c02d3cb1f425d6556cdd7d625f13361685bf094f1b2fbdfe3ada9c02a54781f7",
+    "artifact:experiments/schedule/gate_eval.py": "8fb9aab1a9b452d581a6e50da1c6fa08df38146b69ee5a708adf3614fd410706"
+  },
+  "reason": "Checked paired rates, raw baseline losses, gate alignment and matched byte denominator."
+}

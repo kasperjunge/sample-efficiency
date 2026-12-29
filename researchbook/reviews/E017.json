@@ -1,0 +1,8 @@
+{
+  "path": "experiments/E017.md",
+  "inputs": {
+    "F019": "science:24dde97694f8845f211236a61c437d3bacce38d3d42ec56219cbcaddfe27fb69",
+    "L010": "science:a5c0783fe0efa8e8a647f30b94b2eb2f3b191525f8051512a362109a078d2159"
+  },
+  "reason": "F019 still supplies the original seed 42 contrast. E017 froze its own new initialization and threshold."
+}

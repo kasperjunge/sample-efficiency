@@ -1,0 +1,10 @@
+{
+  "path": "findings/F028.md",
+  "inputs": {
+    "EV029": "science:ea0e92adac4c11f7e3d4dee41924fcd662362620be5363911973a83ce2d7ebfd",
+    "EV030": "science:da70eaa1f93819e1f2abbff99f3e5288b1203ffa0c7e0e18b8fc0e4a0181c63e",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L036": "science:0cae53d01c0d178eb74297c68ef44bcca12b7eb215e4d5389bf2046ce1ad4fd9"
+  },
+  "reason": "Separated replicated result from single seed inference comparison."
+}

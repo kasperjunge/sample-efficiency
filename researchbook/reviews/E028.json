@@ -1,0 +1,10 @@
+{
+  "path": "experiments/E028.md",
+  "inputs": {
+    "F029": "science:7bbbffd1da2dc9933dbfb5d0de1859af86bbd2630e2e776128f99180dc4a19ba",
+    "F030": "science:dd5ff2f9a43b2765ea1a0700349775a31f16bab02217f1658d03ff23cd20c1e4",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L036": "science:0cae53d01c0d178eb74297c68ef44bcca12b7eb215e4d5389bf2046ce1ad4fd9"
+  },
+  "reason": "Complete bounded consolidation under R012. Freeze before training."
+}

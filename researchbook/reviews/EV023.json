@@ -1,0 +1,16 @@
+{
+  "path": "evidence/EV023.md",
+  "inputs": {
+    "E018": "science:8b59980ccd17aee2a47bfeb6a64f2f1f7574385ebce29e2b22a1d3f84e34c01d",
+    "artifact:experiments/schedule/replay_sample.py": "827b4a7904b98af93de38a379bb71ecd907cd582ab5ad6386a832980221f96a2",
+    "artifact:results/E018-sample.json": "b5706c75985a56a71f0b1e56728be0c2ecddb109fdb049e9af87b3f56da36ae6",
+    "artifact:experiments/schedule/late.py": "557662d6659e5273a33eaf095bff6d878110e39f9d5f116e19810dffa7a32a69",
+    "artifact:experiments/schedule/late.cpp": "68b9c1bbec8f10c3edb2d10121fe1d4894f6baeb0f32aebe78047048436d62a4",
+    "artifact:results/E018-fresh.log": "e50f28f9b9f9541b3dc15d887e25c22bc706dd21f11823d24b99088f83940f73",
+    "artifact:results/E018-replay.log": "766b20e939e5ec6c7448f11ca7fba1c1d6a0d66d93216a5108fcbbe13fbe61c2",
+    "artifact:experiments/schedule/late_audit.py": "6e9554528d04595e3e4bd9fa320603238affd4f90da0c88caaabddb8066b5fd1",
+    "artifact:results/E018.jsonl": "5616e3528cd170389d462c125890f5edb2a14483d78a0e9f4f77e66e3f62acd9",
+    "artifact:results/E018-summary.json": "88a2948502b9f8601f6bbf4906c80acddcf6f99d8d01562211c7b4bfc3f9b336"
+  },
+  "reason": "Verified E005 prefix digest, actual batch hashes, row disjointness and overlap, exact byte totals and all three validation scores. The sampling restriction is explicit."
+}

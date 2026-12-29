@@ -1,0 +1,46 @@
+{
+  "id": "S011",
+  "goal": "G001",
+  "authority": "Kasper requested seed 43 C and D replication plus fixed copying on C. Safety cutoff for pair.",
+  "started": "2026-12-28T14:44:11.268836+00:00",
+  "deadline": "2026-12-28T16:24:11.268836+00:00",
+  "stop_if": "Complete both arms and verification or hit resource limit.",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 2029.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T14:44:11.399101+00:00",
+      "used": {
+        "disk_mib": 2025.0
+      },
+      "reserved": {
+        "disk_mib": 10.0
+      },
+      "note": "Stream endpoints in RAM, keep validation losses.",
+      "running": []
+    },
+    {
+      "at": "2026-12-28T16:01:02.357135+00:00",
+      "used": {
+        "disk_mib": 2029.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "Both runs complete. Retained paired token losses.",
+      "running": [
+        "E025"
+      ]
+    }
+  ],
+  "stopped": "2026-12-28T16:01:22.751510+00:00",
+  "reason": "Both runs and fixed readout checks complete.",
+  "alternatives": "Additional teacher readout and repeat-only shuffle require separate experiments."
+}

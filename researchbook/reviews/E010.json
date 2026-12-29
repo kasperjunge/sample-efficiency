@@ -1,0 +1,10 @@
+{
+  "path": "experiments/E010.md",
+  "inputs": {
+    "C003": "science:903d06784e3ca528b1ed4b43ba3fd1124c6dcf979dc22316ef6be0a392ffc3a3",
+    "F010": "science:1ee99cc06c5dcc47ce4a8d699d0d17bebe1db7a7335510f776c99c50e7e01e63",
+    "F013": "science:896fbc2d0bc3e03f1421457ae12e9a1122c887c629bebec1f5f6877946b78a1f",
+    "L004": "science:3910630679328566f877017d5a670bcfb04ed3d95e4743f3b6a3536a23b3b1aa"
+  },
+  "reason": "The prior mean-rate contrast and open blend hypothesis still justify the matched drop and halfway comparisons."
+}

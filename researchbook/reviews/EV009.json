@@ -1,0 +1,14 @@
+{
+  "path": "evidence/EV009.md",
+  "inputs": {
+    "E005": "science:f5dbc7868a7b90a9861e8513645c29b160fe25787a77b061fd1e2212b66a96c8",
+    "artifact:results/E005-build.json": "04abf7bcc81333a4e669ee1bdfb19666a6887eb37442d39c7480e767add18fe1",
+    "artifact:results/E005-prefix.log": "d2da78c1e36def16e34f8fe242045e94569e6e28d05232e0ff1acd1f2c29dbd9",
+    "artifact:results/E005-constant.log": "5e5cbd106658fb0a4377bebbb0736e7b427b23e321027bb4e0a3f9f520bdf409",
+    "artifact:results/E005-cooldown.log": "5457fc73849293797b78408a129947b0a759a2342701e72d42607d9007c10938",
+    "artifact:results/E005-fork.log": "dbd1aa604c6375972cb6e45bfb9f58f8e6a276d8a2b1c3cedb45c4073aa18188",
+    "artifact:results/E005-summary.json": "49d72a3e4927232c7579916c35cf02fb8c1d0f1b97b2a376a9f952ff30c84832",
+    "artifact:experiments/schedule/audit.py": "b0a4757b19c3cc48ef59f585856b27dc0b47bcf0bbf7212e74c7d970e346bc5c"
+  },
+  "reason": "Schedule manifest verified and the rate audit regenerated the stored scores from both logs."
+}

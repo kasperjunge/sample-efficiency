@@ -1,0 +1,26 @@
+{
+  "path": "chapters/survey-supervision.md",
+  "inputs": {
+    "F026": "science:53a9b75eb357e1e8455d5cd6696c070a1651a4f3f228f2cfc4a13675aff00109",
+    "F031": "science:6c5eb5d99df36b5f2579bb6501e0ca5624f271868210193fbbac967d6516c90e",
+    "L016": "science:ed2871ff1c17266da4861d3ea4241df363260169d18a0c86a0b5e308935ebc52",
+    "L017": "science:81de97877508b4825866e598918ee3b411c9ccf5c59e2ac428c0adce6baccba8",
+    "L018": "science:099acc472c57166f2ad5e5c1185b3594e619d8ee134910b6054f83f7e37ad0c8",
+    "L019": "science:d305a0541bdc01e37f093acf6b35c50a3be08eec57c73085851dd2a2de933b05",
+    "L020": "science:910de141e3e67bf11c8121d6e30194de7470e9714010664fc2120bd9c9e90b28",
+    "L121": "science:387516d233cebfdea6fcfce36a45c74c205bc617548fe8f0982bea7de32e90a4",
+    "L122": "science:43410e897e74c167b826d24b2adcc250bd58b5e9f288292ac369ef727eb2bd45",
+    "L123": "science:acb71fefb4b9bcebe4b8f7bcce87c99cbd191e6495e840720fa13849938ac971",
+    "L124": "science:0575f5fe7e51b1fd58db80973954bcfa72c504a4f78f0a89e7e183acd01e6f8d",
+    "L125": "science:574eb5472cc51e4fcc9cf9d4deb97ab3a41f297003445fbde7279d0e2224218b",
+    "L126": "science:4ca3bad5204d0d71946c08ab299d4d00651119d53305b04cc269b5649b780b73",
+    "L127": "science:0d5881b510b91eb3f0f32dff398cd32ba64b6d20529dd7db56e0729a9947be60",
+    "L128": "science:02a253116d4ed5e85a564b92cdb2e06c6cf7364cea005050d8f6540f6ad0cb49",
+    "L129": "science:7a1d487e2a8afb8cbf48e128dbd91828a7f220daed1de5ec328d8c95f908e3c5",
+    "L130": "science:7e8adaf536534799914d8664c7fc4666f13b974ac32979278fba1f719b8e6fac",
+    "L131": "science:c65f7dee66c3cabd2d59598ed1328dde917fe5f1f24ecc1268b17f6198fdc6da",
+    "L132": "science:7c0c4edd044df21b2e93d1cf64c8b47112e1a3ee9db393dd91ec20783a6917f4",
+    "L133": "science:aad560008909042efda9a146321f8aa35cdcb453cdf2a578befc75dde29bbd1e"
+  },
+  "reason": "Checked ContextLM against the larger baseline, mixed same-corpus tests, MTP reversals, causal offsets and the expected direct gradient under sampling. The screen now uses the common threshold."
+}

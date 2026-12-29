@@ -1,0 +1,8 @@
+{
+  "experiment": "E030",
+  "goal": "G001",
+  "at": "2026-12-28T22:59:16.512680+00:00",
+  "previous": null,
+  "prediction": "Linear beats constant, mean, abrupt drop and two-drop by over 0.001 BPB each. Long averaging helps constant but worsens linear. Fresh beats replay by over 0.001 and replay retains more than 90 percent of the fresh improvement from the fork.",
+  "protocol": "depends_on:\n- F008\n- F020\n- F021\ngoal: G001\nid: E030\nquestions:\n- Q003\n- Q007\n# Reproduce schedule, averaging and late replay contrasts in PyTorch\n\nRestore the same MLX E005 step-2601 seed-42 checkpoint, optimizer state and step for each continuation. Run 650 PyTorch updates for linear, constant, mean, abrupt drop, two-drop and two alternative E018 tails with linear cooldown. Score validation BPB on the same isolated rows. Include the two averaging windows on the original linear and constant tails. Match ordered rows, rates, training bytes, and replay/fresh tail assignments. Check endpoint differences from original results as descriptive measures, and use 0.001 BPB for meaningful directional schedule and late replay comparisons. These are continuations from an imported state. The earlier smoke checks included four updates for each of the original, fresh and replay paths. No full-size PyTorch endpoints observed at planning."
+}

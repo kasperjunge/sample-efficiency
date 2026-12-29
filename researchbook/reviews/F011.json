@@ -1,0 +1,8 @@
+{
+  "path": "findings/F011.md",
+  "inputs": {
+    "EV009": "science:8f242aa2a15e158083d38276d55932a2d1a0e870114e883ac6fc10380e6ef5c2",
+    "EV012": "science:49a5eca0242e7db5f2f04af47e8b5eb5d6f379b355e1abc13fd201888ab4e085"
+  },
+  "reason": "Positive scaling preserves top choices. The raw accuracy and held-out confidence checks both support the narrow claim."
+}

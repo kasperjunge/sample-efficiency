@@ -1,0 +1,7 @@
+{
+  "path": "experiments/E005.md",
+  "inputs": {
+    "F001": "science:c3bc075cb435b8d3fe3bb8d83fdb9538c858dd33d8170c1d489d63c70a8ae26c"
+  },
+  "reason": "F001 still gives the 105960372 byte endpoint for the unchanged historical stream."
+}

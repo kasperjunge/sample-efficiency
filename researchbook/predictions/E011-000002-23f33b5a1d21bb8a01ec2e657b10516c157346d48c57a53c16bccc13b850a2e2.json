@@ -1,0 +1,13 @@
+{
+  "experiment": "E011",
+  "goal": "G001",
+  "at": "2026-12-28T01:08:01.569298+00:00",
+  "previous": "23357174d589df8969dd7590d04dc85c69400f7704239e3fc22504c5b7e006cd",
+  "outcome": "The long half lost to raw by 0.000691 BPB, reversing the small first-seed effect. Shortening the window again reduced the full averaging penalty. Neither blend cleared the 0.001 adoption threshold.",
+  "evidence": [
+    "EV016"
+  ],
+  "inputs": {
+    "EV016": "science:f919780efffbde29dac5d4761c4e4639ebfb6730870f8b5b99c492b64bf83f2b"
+  }
+}

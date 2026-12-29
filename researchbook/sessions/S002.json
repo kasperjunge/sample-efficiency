@@ -1,0 +1,46 @@
+{
+  "id": "S002",
+  "goal": "G001",
+  "authority": "Kasper requested the E015 two-drop experiment. Local 12-minute safety cutoff for that one run.",
+  "started": "2026-12-28T04:30:57.504260+00:00",
+  "deadline": "2026-12-28T04:42:57.504260+00:00",
+  "stop_if": "Stop after E015 analysis, on user request or at resource limit",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 1864.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T04:30:57.664471+00:00",
+      "used": {
+        "disk_mib": 1864.0
+      },
+      "reserved": {
+        "disk_mib": 10.0
+      },
+      "note": "One seed 42 continuation. Inspect results/E015-two_drop.log and results/E015.jsonl.",
+      "running": [
+        "E015"
+      ]
+    },
+    {
+      "at": "2026-12-28T04:38:15.751144+00:00",
+      "used": {
+        "disk_mib": 1864.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "E015 scored, reviewed, and audited.",
+      "running": []
+    }
+  ],
+  "stopped": "2026-12-28T04:38:15.836691+00:00",
+  "reason": "Requested two-drop experiment and analysis complete.",
+  "alternatives": "A new paired prefix is outside the one-run request."
+}

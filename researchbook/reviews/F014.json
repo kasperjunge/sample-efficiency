@@ -1,0 +1,7 @@
+{
+  "path": "findings/F014.md",
+  "inputs": {
+    "EV015": "science:96c010c0f8fd79b7d07e172bd62226a06232a29e2e1917fe8f97031121f19b39"
+  },
+  "reason": "Checked all five paired orderings and matched rate sums. Only seed 42 compared schedules."
+}

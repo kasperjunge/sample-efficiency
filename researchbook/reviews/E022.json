@@ -1,0 +1,9 @@
+{
+  "path": "experiments/E022.md",
+  "inputs": {
+    "F024": "science:d9f56162712e9b5277a05b6f8635c5389739a0178f2c6391db21be7df0d1034c",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L036": "science:0cae53d01c0d178eb74297c68ef44bcca12b7eb215e4d5389bf2046ce1ad4fd9"
+  },
+  "reason": "Direct calibration test of R005 with matched linear control and a larger gate."
+}

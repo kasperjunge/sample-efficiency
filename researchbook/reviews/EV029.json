@@ -1,0 +1,14 @@
+{
+  "path": "evidence/EV029.md",
+  "inputs": {
+    "E024": "science:031a677139f114d995db811ef8424dcf47b903e9a6a4737af7aa36fe31d5120f",
+    "artifact:experiments/schedule/weighted.py": "69535aab478c1986759deff1efe9c3cff003ac862d1396089fc42d841f5c52f9",
+    "artifact:experiments/schedule/weighted.cpp": "abab86002cb210d54d340187e90e3cd25b1a7f8dd1770c9b2079162e2a1ee942",
+    "artifact:results/E024-C.log": "0fef0b977c2af2e1a3c81c4cf05387ce6bc711447bd54eb1de135333ba36b38b",
+    "artifact:results/E024-D.log": "346638d7ad0cf5e2d35e98e5b045506745f4675087c8ac039f7236f1d98a4ddd",
+    "artifact:results/E024.json": "708c1a01dd68a153e8d37dfd041b666b0f771dc401721c2e3125d2957fae8019",
+    "artifact:results/E019.npz": "acb6f6c952879e3508b8ba4024250972f736d18ebbdfc5ce54b0eb2939d4dffd",
+    "artifact:results/E023.json": "700dd32d74d17cae9c36bd71121c6037c538bdcc59d8eb324705a1d6c0ee2e56"
+  },
+  "reason": "Verified existing branches preserved, same seed 42 backend, new constant and K assignment under --consolidate."
+}

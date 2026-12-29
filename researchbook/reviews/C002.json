@@ -1,0 +1,10 @@
+{
+  "path": "concepts/C002.md",
+  "inputs": {
+    "L001": "science:b91dbb387152cc884e154b6b9cb85cf7a4d7a4a11c66d6b19b992f4a030edfee",
+    "L002": "science:a960fce6b269f251d6fa91741dc0479c04b0b40ee57cc1e3f5795a857e0a1f94",
+    "L005": "science:f20ebdf494596950823deb30001d5434dbf1e65b1c0e95aade835d0ca6c4bf18",
+    "L006": "science:fad324b11ebd5f2b992ef75478f522b9473212bea0f1c8895ab9810863258d25"
+  },
+  "reason": "Section 3 confirms that the repeated pool size varies at fixed repeated share. The definition of opportunity cost still applies."
+}

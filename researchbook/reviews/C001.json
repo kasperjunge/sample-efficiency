@@ -1,0 +1,8 @@
+{
+  "path": "concepts/C001.md",
+  "inputs": {
+    "L001": "science:b91dbb387152cc884e154b6b9cb85cf7a4d7a4a11c66d6b19b992f4a030edfee",
+    "L007": "science:558386a96d167615ce2011b07673e9f14a99f565fc83941448090248b7505408"
+  },
+  "reason": "Selection costs, scored presentations and distinct examples remain separate axes."
+}

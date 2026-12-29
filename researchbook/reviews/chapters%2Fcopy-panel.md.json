@@ -1,0 +1,9 @@
+{
+  "path": "chapters/copy-panel.md",
+  "inputs": {
+    "F022": "science:cc5b34c3c1cbcf1ed0a9d3642acce376b841862046e8a2097a48ba0cf8c9044e",
+    "F027": "science:08ffcf58403dbc46191a544eb91fc45c9c7b06813e8118ff015d8b62669bcc67",
+    "R008": "science:148ffae1a3f28a14fd0771b12c0a8096552635805f807938c4dbc34c44a8e790"
+  },
+  "reason": "Checked paired outcomes, qualitative units, and exploratory limits."
+}

@@ -1,0 +1,9 @@
+{
+  "path": "findings/F023.md",
+  "inputs": {
+    "EV025": "science:c193f4eb91fcd94be65f9cf6e3259606f823a5853641a3017c136313bae1927e",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L036": "science:0cae53d01c0d178eb74297c68ef44bcca12b7eb215e4d5389bf2046ce1ad4fd9"
+  },
+  "reason": "Limited inference to the observed paired comparison."
+}

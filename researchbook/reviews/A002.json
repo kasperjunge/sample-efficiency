@@ -1,0 +1,11 @@
+{
+  "path": "annotations/A002.md",
+  "inputs": {
+    "E015": "science:346913f7300fbf4df8466300d801229f12b1705c8c359b3d63dbc5b2ed0abf12",
+    "EV021": "science:09951978715236e59d260d384cfe726dffb10d2065666f7d4133ae081c035b14",
+    "T001": "science:f8235d95868ba46445e668d41414f9abc81e252bfacd333010b4e20bf09014a5",
+    "T002": "science:c4b1534fdf1284cf1f33c3b6ad08001e2fa4042f9a7f8f048844c901eb3b9786",
+    "annotation:A002": "science:e89de2140b5b1f483ec4ad25fcda1de165e0907abed1c029f3e317cbf57f609c"
+  },
+  "reason": "Reproduced the seed 42 difference and verified the timestamped E015 forecast selected linear before the new arm was scored."
+}

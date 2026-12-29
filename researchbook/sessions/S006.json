@@ -1,0 +1,57 @@
+{
+  "id": "S006",
+  "goal": "G001",
+  "authority": "Kasper requested one from-scratch learnable copy model. One-hour safety cutoff for the run and comparisons.",
+  "started": "2026-12-28T10:38:22.900101+00:00",
+  "deadline": "2026-12-28T11:38:22.900101+00:00",
+  "stop_if": "Stop after E020 and verification, or on time, disk or user limit.",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 1973.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T10:39:56.930138+00:00",
+      "used": {
+        "disk_mib": 1870.0
+      },
+      "reserved": {
+        "disk_mib": 130.0
+      },
+      "note": "Two BF16 inference checkpoints and diagnostics",
+      "running": []
+    },
+    {
+      "at": "2026-12-28T11:07:31.348753+00:00",
+      "used": {
+        "disk_mib": 1922.0
+      },
+      "reserved": {
+        "disk_mib": 65.0
+      },
+      "note": "Prefix saved and checked. Cooldown underway.",
+      "running": [
+        "E020"
+      ]
+    },
+    {
+      "at": "2026-12-28T11:15:39.163403+00:00",
+      "used": {
+        "disk_mib": 1973.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "Two inference checkpoints saved, scoring and prompt smoke test complete.",
+      "running": []
+    }
+  ],
+  "stopped": "2026-12-28T11:15:39.285041+00:00",
+  "reason": "Requested run, evaluation and verification complete",
+  "alternatives": "Independent replication with separate budget"
+}

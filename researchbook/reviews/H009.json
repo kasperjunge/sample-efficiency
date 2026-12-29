@@ -1,0 +1,9 @@
+{
+  "path": "hypotheses/H009.md",
+  "inputs": {
+    "L121": "science:387516d233cebfdea6fcfce36a45c74c205bc617548fe8f0982bea7de32e90a4",
+    "L122": "science:43410e897e74c167b826d24b2adcc250bd58b5e9f288292ac369ef727eb2bd45",
+    "L123": "science:acb71fefb4b9bcebe4b8f7bcce87c99cbd191e6495e840720fa13849938ac971"
+  },
+  "reason": "The summary and feedback controls distinguish extra computation, pooling and the number of gradient contributions. A null has a meaningful interpretation."
+}

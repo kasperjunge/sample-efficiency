@@ -1,0 +1,7 @@
+{
+  "path": "findings/F002.md",
+  "inputs": {
+    "EV002": "science:6f7dc283b13dd9eba249ba03c876b0dff2e6a34c8f205b6e6991d831d56961ee"
+  },
+  "reason": "Two positive and two negative validation differences. Familiar BPB was lower in each replay arm."
+}

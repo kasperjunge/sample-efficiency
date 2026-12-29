@@ -1,0 +1,11 @@
+{
+  "path": "findings/F025.md",
+  "inputs": {
+    "EV025": "science:c193f4eb91fcd94be65f9cf6e3259606f823a5853641a3017c136313bae1927e",
+    "EV026": "science:4552907e7825ec33fda51908609b3e0b63cc5526b066dcb75563c768d8fe7241",
+    "EV027": "science:dcc2d0d78a6e6af62842ca4894d23030783539e3b25abbba4427eb076a1e68dc",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L036": "science:0cae53d01c0d178eb74297c68ef44bcca12b7eb215e4d5389bf2046ce1ad4fd9"
+  },
+  "reason": "Scoped inference to these gate recipes and separated exploratory mechanism from primary result."
+}

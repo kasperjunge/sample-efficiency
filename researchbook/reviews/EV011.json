@@ -1,0 +1,11 @@
+{
+  "path": "evidence/EV011.md",
+  "inputs": {
+    "E008": "science:2a7a2a778378f3260924b43580f9dd4c858d7fc4a89c72c3efea7b85019a5ac5",
+    "artifact:results/E008-build.json": "cd34f3f7d2a1a08a2267eaf3534e887b0d165832f692cc3eb63f1c83c0da898c",
+    "artifact:results/E008-mean.log": "06e40a26f3a087f371f70b4dc8bff264c537b607f8e1f295d8771053dcb04783",
+    "artifact:results/E008-fork.log": "e5fa94972d54e437fc3f77827f334b9f89704e386191e8921df1dd5cce2e567b",
+    "artifact:results/E008-summary.json": "78e272de4d73ff0665f7167e64c96f92bae90116c83bb459f17b448ca9bd72c1"
+  },
+  "reason": "The rate-sum check and mean endpoint audit reproduced E008-summary.json."
+}

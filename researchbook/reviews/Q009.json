@@ -1,0 +1,13 @@
+{
+  "path": "questions/Q009.md",
+  "inputs": {
+    "F021": "science:4cce97761bafcd2d29ad9fc62205165b2fc066f06ba0dd0ddca604d0323a4d0d",
+    "L021": "science:3f23a14251392cb4e03e94676febf5768d0a91e3bb2846b798691f2f3f034d2b",
+    "L022": "science:f7d813f0038828e78e2e5f0716cb6835bd8c43cd52f9adc4b2a9aa062bc475e9",
+    "L023": "science:e2dccf8be4b3777e0e8b7d412d97713205257942372b19d0bc055981cff29f25",
+    "L029": "science:306e70d8a35cbfc41171aae1fee311767cbf620a44734a940f6b14971b5c99fa",
+    "L033": "science:87c455d29795e0ba3bb1261b9598df45be78e175c2a86ccd585fb748ca87ebd6",
+    "L034": "science:22154fb5ef43ff30941edf8b897460b5cbb0a7d8f9aa313dc57850276e868ab1"
+  },
+  "reason": "Fresh and replay controls distinguish general regularization from a repetition interaction. Human retrieval findings motivate diagnostics only."
+}

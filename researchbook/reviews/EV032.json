@@ -1,0 +1,21 @@
+{
+  "path": "evidence/EV032.md",
+  "inputs": {
+    "E027": "science:e3ab8877e5e388dea981f6d4ae4a2e58e442d343e802b984a14bde92f42fab1e",
+    "artifact:experiments/schedule/weighted.py": "69535aab478c1986759deff1efe9c3cff003ac862d1396089fc42d841f5c52f9",
+    "artifact:results/E027-C.log": "fa412676a0c4a9da9101c3d1c8b4ab24fcf38308b622811c82c0480e3218d467",
+    "artifact:results/E027-R.log": "a94ed01cdb2b94598be8691dc211feea4273e798250efb2874f4418f13ea4057",
+    "artifact:results/E027-K.log": "1837d28f8520ab6c54d00b6444d06454e09894e05584db0aebc03c69e81422a3",
+    "artifact:results/E027.json": "1f32d5c0d366385f584ad94e62a4c165e8a82caf309b8b95a5219df0060d0292",
+    "artifact:results/E027-C.npy": "479af88ba32fef560f832c2e76bb822634af4bb57582a413012bcf893215f044",
+    "artifact:results/E027-R.npy": "2d9c4204ccfc091492c3798281d6bb6e385732d50adfe3b3e7a13c26ca449336",
+    "artifact:results/E027-K.npy": "ca8297bb62c367c40a068c07a7211121eb657873c0d021296c56233fa6e66d7a",
+    "artifact:results/E027-summary.json": "b80bc6e809bf768a2115e848482b8d43c0ad10b091dca2e42e0a581a4b797b03",
+    "artifact:experiments/schedule/assignment_summary.py": "7c7c582de640804387256f7341be3ddb2ce024cf227f5365c96f0b52d348944d",
+    "artifact:results/E025.json": "e180c00eaf064c80e9a5e40b3a18cb9247dc0e01f30a5a58bfe00bd8d11c057e",
+    "artifact:results/E023.json": "700dd32d74d17cae9c36bd71121c6037c538bdcc59d8eb324705a1d6c0ee2e56",
+    "artifact:experiments/schedule/copyable_contexts.py": "1e076d2d1d4c7414db9f2511a826a25ecd6e94f0a8caf06e6d904abebb177725",
+    "artifact:results/E027-contexts.json": "08d77c7cdde2f8bb684e8ba9141c8c0db32453f3568d225e89651941e7a5abdb"
+  },
+  "reason": "Recomputed E027 with parameterized scorer and confirmed exact unchanged summary."
+}

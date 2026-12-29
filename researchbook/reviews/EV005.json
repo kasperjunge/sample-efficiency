@@ -1,0 +1,9 @@
+{
+  "path": "evidence/EV005.md",
+  "inputs": {
+    "E003": "science:cbf7c836755cd6a137c5d34536a3381a3a4d9c1939a9b8629fb419020d105c11",
+    "artifact:results/E003.json": "aff6375cc362c4f4081b955b6e6f6512b91cda816ab07398a5f95045894c9b2f",
+    "artifact:experiments/frequency.py": "977fd917d95395f59c05f81fb7cdd828ae68630f0405c4de42063414ace13d4f"
+  },
+  "reason": "Both grouping contrasts agree with the recorded values. The six direction checks passed."
+}

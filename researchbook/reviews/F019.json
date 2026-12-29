@@ -1,0 +1,11 @@
+{
+  "path": "findings/F019.md",
+  "inputs": {
+    "EV019": "science:eb527c667cb3c32dcad222e77223e348b5dead7ce46ae6323486eda4f240bced",
+    "EV021": "science:09951978715236e59d260d384cfe726dffb10d2065666f7d4133ae081c035b14",
+    "L010": "science:a5c0783fe0efa8e8a647f30b94b2eb2f3b191525f8051512a362109a078d2159",
+    "T001": "science:f8235d95868ba46445e668d41414f9abc81e252bfacd333010b4e20bf09014a5",
+    "T002": "science:c4b1534fdf1284cf1f33c3b6ad08001e2fa4042f9a7f8f048844c901eb3b9786"
+  },
+  "reason": "The E015 comparison challenges T001 and supports T002 on the recorded nats ordering. Linear was previously known."
+}

@@ -1,0 +1,10 @@
+{
+  "path": "findings/F016.md",
+  "inputs": {
+    "EV015": "science:96c010c0f8fd79b7d07e172bd62226a06232a29e2e1917fe8f97031121f19b39",
+    "EV016": "science:f919780efffbde29dac5d4761c4e4639ebfb6730870f8b5b99c492b64bf83f2b",
+    "L004": "science:3910630679328566f877017d5a670bcfb04ed3d95e4743f3b6a3536a23b3b1aa",
+    "L008": "science:8d4625afbe2fbb012246bb77c8de45ad4b707a13c28e3d964a6a8f0edda45bea"
+  },
+  "reason": "Checked signs against raw on both seeds and the 0.001 threshold. Neither seed establishes a practical gain."
+}

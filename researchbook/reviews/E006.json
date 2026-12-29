@@ -1,0 +1,7 @@
+{
+  "path": "experiments/E006.md",
+  "inputs": {
+    "E005": "science:f5dbc7868a7b90a9861e8513645c29b160fe25787a77b061fd1e2212b66a96c8"
+  },
+  "reason": "The successful shared prefix and both complete arms match the six planned snapshot indices."
+}

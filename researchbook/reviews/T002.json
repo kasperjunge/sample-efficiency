@@ -1,0 +1,7 @@
+{
+  "path": "theories/T002.md",
+  "inputs": {
+    "L010": "science:a5c0783fe0efa8e8a647f30b94b2eb2f3b191525f8051512a362109a078d2159"
+  },
+  "reason": "Equation 10 weights by the current rate. E015 uses exponent 0.5 and yields positive linear minus two-drop area of 0.003158."
+}

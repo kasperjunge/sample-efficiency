@@ -1,0 +1,13 @@
+{
+  "experiment": "E025",
+  "goal": "G001",
+  "at": "2026-12-28T16:01:02.993172+00:00",
+  "previous": "7111f7260d1921805d7dd005e6d80988442b475fc24cef2e0fb6bad2e02eec1d",
+  "outcome": "Identity margins 0.018288 over A and 0.021589 over D passed. C fixed recovered raw A. It narrowly edged A fixed by 0.000181 contrary to forecast, a fragile difference. B learned still wins.",
+  "evidence": [
+    "EV030"
+  ],
+  "inputs": {
+    "EV030": "science:da70eaa1f93819e1f2abbff99f3e5288b1203ffa0c7e0e18b8fc0e4a0181c63e"
+  }
+}

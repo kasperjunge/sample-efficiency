@@ -1,0 +1,9 @@
+{
+  "path": "evidence/EV028.md",
+  "inputs": {
+    "E023": "science:e9779c3630006c3abc645bf1e8ca8e6d33181013f6b2aca8b70b46f1bf8d830c",
+    "artifact:experiments/schedule/novelty.py": "5c50245eff38b91662120a79736a34d769cd8513939fb2cfb07c19e9392242f8",
+    "artifact:results/E023.json": "700dd32d74d17cae9c36bd71121c6037c538bdcc59d8eb324705a1d6c0ee2e56"
+  },
+  "reason": "Checked reconstruction, cancellation, membership, top-one counts and deletion ranges."
+}

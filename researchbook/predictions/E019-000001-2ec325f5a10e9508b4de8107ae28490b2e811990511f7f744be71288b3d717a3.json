@@ -1,0 +1,8 @@
+{
+  "experiment": "E019",
+  "goal": "G001",
+  "at": "2026-12-28T10:22:26.878083+00:00",
+  "previous": null,
+  "prediction": "I expect suffix copying to clear 0.003 BPB on both seeds and beat shuffled associations. Recency will fall short because common tokens already have high base probability.",
+  "protocol": "depends_on:\n- F008\n- F016\ngoal: G001\nid: E019\nliterature:\n- L012\n- L013\n- L014\n- L036\nquestions:\n- Q008\n# Frozen causal copying on two cooldown models\n\nUse the seed 42 E005 raw cooldown and seed 43 E011 raw vectors at step 3251. Evaluate all 525 WikiText validation rows with the original content BPB and no test data. Match each baseline to its original score within 0.00001 BPB. No fitting or training.\n\nMix 5% copy probability into the next-token distribution. Reset history at row starts and every special token. Recency assigns mass to all visible content positions with exponential half-life 64 positions. Suffix matches the longest visible ending of length 1 through 4 with an already observed successor, uniformly over matching positions. Both rules use the base model alone when inapplicable. For each prediction shuffle visible token identities over positions once with NumPy seed 1901, keeping positional weights, suffix matches and activation fixed. Use identical controls across models. Never gate on the next target.\n\nScreen passes if the same rule saves at least 0.003 BPB over raw on each seed and beats its shuffled control on each. Report savings and penalties separately, contributions for seen and absent targets and active suffix length. Treat validation as exploratory and shared between seeds. This screen measures a readout change only."
+}

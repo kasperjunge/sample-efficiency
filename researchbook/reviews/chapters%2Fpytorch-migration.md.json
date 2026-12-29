@@ -1,0 +1,9 @@
+{
+  "path": "chapters/pytorch-migration.md",
+  "inputs": {
+    "F005": "science:aa03db9364e9a9ba0574eeba6ca85bb10f1754408041848c2294601ab41ab2ab",
+    "F024": "science:d9f56162712e9b5277a05b6f8635c5389739a0178f2c6391db21be7df0d1034c",
+    "F026": "science:53a9b75eb357e1e8455d5cd6696c070a1651a4f3f228f2cfc4a13675aff00109"
+  },
+  "reason": "Checked the E002 fresh and replay contrasts, joint and frozen readouts, conditional scores and distinction between saved-weight and training replication."
+}

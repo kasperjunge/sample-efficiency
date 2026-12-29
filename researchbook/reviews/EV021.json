@@ -1,0 +1,15 @@
+{
+  "path": "evidence/EV021.md",
+  "inputs": {
+    "E015": "science:346913f7300fbf4df8466300d801229f12b1705c8c359b3d63dbc5b2ed0abf12",
+    "artifact:experiments/schedule/two_drop.sh": "ded3c9f6a269c33219a23cc593815360eb08e5c6b447c8e8c6c1591cdb00c784",
+    "artifact:results/E015-two_drop.log": "c28695eb402bce70cf41fbcc2e1d98d39aadd771989bd90d70d5b19e626e4205",
+    "artifact:results/E010-cooldown.log": "f0514a2f07b518e14b4b09b490ea22e84097f3fc84a56f6911d25a6ac1927f6b",
+    "artifact:results/E015.jsonl": "8ff0667d40f4b090c95e1663052b850ae666de927aad2bd2b35d5bc15066e40c",
+    "artifact:results/E010.jsonl": "faa51d4446f5c4f1b9ed7a339a778323aac1b750a29c226b8218535dbaef5f2c",
+    "artifact:experiments/schedule/two_drop_audit.py": "9647d05720ac459900521a7296fb220ebc0b687240358a6ebbc46578af2e45aa",
+    "artifact:results/proposed-pair.json": "f7f92a3e6afb202159f16205813be25d3f28265881fabd04f948e7fbe089fa95",
+    "artifact:results/E015-summary.json": "540734a71bbe714c1eebf80e7abf63de6824d8cb67812e9c4ddee5f7f20c78b2"
+  },
+  "reason": "Verified 149/351/150 counts, matched initial loss, area predictions, rate sums and identical validation target counts."
+}

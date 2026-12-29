@@ -1,0 +1,10 @@
+{
+  "path": "evidence/EV007.md",
+  "inputs": {
+    "E004": "science:e7761f701ee271807413abc62bbd0714d0c9ee82ec874420593b896d93b4fa35",
+    "artifact:results/E004.jsonl": "70f4f7a5855d9c5aa2799c16122d3fb50fb35ceb30abdbaaca28e73ba185a337",
+    "artifact:results/trajectory.json": "76c793b9f5011e1817f282e5cefb792ae020f3ae97c9be6abe28ff58361d3e56",
+    "artifact:experiments/passes.py": "259d31cbb53eaee42f636f2cf3aa8ee323b2cf3a9b7e91b591e52db3472afcc6"
+  },
+  "reason": "Regenerating the trajectory from paired endpoints reproduced the recorded differences."
+}

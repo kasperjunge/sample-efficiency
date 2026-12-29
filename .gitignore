@@ -3,8 +3,14 @@
 __pycache__/
 runs/
 .runs/
+/.runs
 *.safetensors
 *.parquet
 *.rows
 .ruff_cache/
 .env
+
+/results
+*.pt
+*.npz
+*.npy

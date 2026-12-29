@@ -1,0 +1,10 @@
+{
+  "path": "hypotheses/H007.md",
+  "inputs": {
+    "L038": "science:db29359424e5912dff36bae1ac08837e2ce92fff4d4f09598b8e725ef7e3b152",
+    "L039": "science:7ec3a094ce5f69e852be9a0680d5d4aa8e0848650a652bd363368592b76213d0",
+    "L041": "science:3a7a732ac2eb6ba145424172d7a5942864f7dfd3f79b4ddde6a7c1fedcb670ef",
+    "L049": "science:d281e21ba442afba09962ae457909035255cc8f4fa277eff1515f6310223f631"
+  },
+  "reason": "Confirmed the fixed-exposure versus time reversal, transfer and learning-rate caveats. The predicted advantage and equivalence margin are proposals for our models."
+}

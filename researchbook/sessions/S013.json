@@ -1,0 +1,59 @@
+{
+  "id": "S013",
+  "goal": "G001",
+  "authority": "Kasper requested seed 43 replication and copyable-only shuffle. Safety cutoff for three serial students.",
+  "started": "2026-12-28T17:47:40.639173+00:00",
+  "deadline": "2026-12-28T20:02:40.639173+00:00",
+  "stop_if": "Finish E027 and verification or reach resource limit.",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 2041.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T17:47:40.789032+00:00",
+      "used": {
+        "disk_mib": 2034.0
+      },
+      "reserved": {
+        "disk_mib": 10.0
+      },
+      "note": "Stream all weights and keep token losses.",
+      "running": []
+    },
+    {
+      "at": "2026-12-28T18:48:16.374041+00:00",
+      "used": {
+        "disk_mib": 2037.0
+      },
+      "reserved": {
+        "disk_mib": 6.0
+      },
+      "note": "C rerun complete. R training. K queued.",
+      "running": [
+        "E027"
+      ]
+    },
+    {
+      "at": "2026-12-28T19:36:39.171087+00:00",
+      "used": {
+        "disk_mib": 2041.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "Three students completed; per-token losses retained.",
+      "running": [
+        "E027"
+      ]
+    }
+  ],
+  "stopped": "2026-12-28T19:37:25.682971+00:00",
+  "reason": "Completed and verified all three seed 43 arms.",
+  "alternatives": "Additional K seeds and uniform discounts are new experiments."
+}

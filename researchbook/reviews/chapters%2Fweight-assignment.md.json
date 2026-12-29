@@ -1,0 +1,9 @@
+{
+  "path": "chapters/weight-assignment.md",
+  "inputs": {
+    "F028": "science:5e4eda1d5239cb338dd1a3b80ee8982405f74aba12348fbac39e7528abb8daa2",
+    "F029": "science:7bbbffd1da2dc9933dbfb5d0de1859af86bbd2630e2e776128f99180dc4a19ba",
+    "R010": "science:64bde7412d16442cfada02ed8ab9a484f94f081d70f4aa2fc63a7830a31f6bf6"
+  },
+  "reason": "Checked predeclared criteria, exploratory interpretation and replication limits."
+}

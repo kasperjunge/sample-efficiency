@@ -1,0 +1,13 @@
+{
+  "experiment": "E021",
+  "goal": "G001",
+  "at": "2026-12-28T12:01:31.623120+00:00",
+  "previous": "11e91246196d862ae86f98efb60bfefa2b67bd31a761e7cbcf650d5ec345c539",
+  "outcome": "All three predictions held. Joint saved 0.026274 BPB over fixed, including 0.015432 on absent targets, while enabling the gate cost 0.008420 there versus disabled.",
+  "evidence": [
+    "EV026"
+  ],
+  "inputs": {
+    "EV026": "science:4552907e7825ec33fda51908609b3e0b63cc5526b066dcb75563c768d8fe7241"
+  }
+}

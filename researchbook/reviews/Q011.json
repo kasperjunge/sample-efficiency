@@ -1,0 +1,11 @@
+{
+  "path": "questions/Q011.md",
+  "inputs": {
+    "F024": "science:d9f56162712e9b5277a05b6f8635c5389739a0178f2c6391db21be7df0d1034c",
+    "F026": "science:53a9b75eb357e1e8455d5cd6696c070a1651a4f3f228f2cfc4a13675aff00109",
+    "L045": "science:6e167d12624ea13033c92a5e7a4cdd4f2d75983198498bb82ffc664512061b76",
+    "L046": "science:c6318880c37f31da1f4317ded5c566b69eafa2f27508f5f54c91bc03afc6a4c9",
+    "L052": "science:6a44aad502d201f98f047d696a41c8239a0d2e27b727e1b6002fd6fccdbf5cc3"
+  },
+  "reason": "F024 and F026 support testing additional gains on locally absent tokens. L045\u2013L046 motivate post-QKV access. L052 motivates separating distant repeats from first mentions."
+}

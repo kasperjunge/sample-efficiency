@@ -1,0 +1,9 @@
+{
+  "path": "evidence/EV012.md",
+  "inputs": {
+    "E007": "science:7c611f0c7b38dc5746add9b0feece60ce8a86a4e02ad7f4f8b8fc3c0fa6549af",
+    "artifact:results/E007.json": "6c511b804c65f3ae05290c3d016a440a1493a2ed5d42af636e7f668441e3c3bf",
+    "artifact:experiments/schedule/confidence.py": "0e224b46c007cf2ca8c460328fac1824ca9cbfdfb2284b0da7ee7bb46a3e328a"
+  },
+  "reason": "The confidence code and JSON match their saved hashes. The temperature-of-one scores reproduce the raw endpoints."
+}

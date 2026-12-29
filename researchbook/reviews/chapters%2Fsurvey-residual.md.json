@@ -1,0 +1,20 @@
+{
+  "path": "chapters/survey-residual.md",
+  "inputs": {
+    "F024": "science:d9f56162712e9b5277a05b6f8635c5389739a0178f2c6391db21be7df0d1034c",
+    "F031": "science:6c5eb5d99df36b5f2579bb6501e0ca5624f271868210193fbbac967d6516c90e",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L037": "science:2dd8cb89d91a947e5b1f7fc1f564a4d106eb456e65a0f5986ce1baed09516871",
+    "L101": "science:1846f5f8fdfe63d0da6de1585e29af7424b9731c538012ef64226db7dacc0263",
+    "L102": "science:52ff72ed78d75bdf6559a1895b5b78073d9f35f55c66cc14114732744cc5f69a",
+    "L103": "science:269352f8f12c3c7457452627f9bc0739ca0631898e0dcf4d0e02ceb538270701",
+    "L104": "science:feeafed26026c625607c71096e848f9e5a07b4158ecb645b9b48dfc4a76f8cb4",
+    "L105": "science:954e2d5b3012fc2b9d9230e9a676c6b53224dd007e235e1b0bc098d080ce87b2",
+    "L106": "science:47c8e1d351e44c9025a489be6614e73dbe002008a3fe475c52df3037635f2821",
+    "L107": "science:fc2e38f97b184fc07e224a1d6e841ec0894059b6c2b547744fefb709d436c0e8",
+    "L108": "science:db08fd61f8797ff2c0c2216b2c4f5ca0fc3e2de992760d62cc2e1d6a44cc0a38",
+    "L109": "science:b90f1b5e084b2dc520e59c33fb60c871761c821664d4b62f8dcd285c0ca93033",
+    "L110": "science:3c01325584233c66892fca69db8a57457c8ad6385ad1ff9e41cb7079957364a5"
+  },
+  "reason": "Checked the equal-information comparison and frozen baseline, the reference-size ablation, the inference-only result and the limits of the oracle bound. Source quantities are separated from the proposed RAM budget."
+}

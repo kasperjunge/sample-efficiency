@@ -1,0 +1,28 @@
+{
+  "path": "chapters/survey-organization.md",
+  "inputs": {
+    "F005": "science:aa03db9364e9a9ba0574eeba6ca85bb10f1754408041848c2294601ab41ab2ab",
+    "F021": "science:4cce97761bafcd2d29ad9fc62205165b2fc066f06ba0dd0ddca604d0323a4d0d",
+    "F031": "science:6c5eb5d99df36b5f2579bb6501e0ca5624f271868210193fbbac967d6516c90e",
+    "L011": "science:ea229f223f98999e84966a64c18f28e9283e88ffa21f709e56ac4868321ddede",
+    "L021": "science:3f23a14251392cb4e03e94676febf5768d0a91e3bb2846b798691f2f3f034d2b",
+    "L024": "science:9fa902fea26eb8bf0c954dfc1bf1d527a533677d8365e416d48a63aef9cdbdb6",
+    "L026": "science:db9a18822beb457464827826ce9e7c4fc4f3c954f15eeaca26e67e2455b49626",
+    "L027": "science:f022cbf59b8ebb6f6f5155e8825de576f0bf98abd9b33c3486cc9ed3396de59c",
+    "L141": "science:cb03647ef45871afec630e234e3bcdf0be8c9ea452b4d80495641c70380a2a18",
+    "L142": "science:b09fbb3ad022d49114e7fe8bbd7c5468bfde2611d7cb3cb58bc2772e98425733",
+    "L143": "science:a2321ca7d13b534c33579cadcf5746f24d0a4109050bbefa10f1e25e0c1e1c70",
+    "L144": "science:a44be9b4b0bd31db591072b33a274a4c9ebb9ad96aa219c036615c92e7d29483",
+    "L145": "science:946aabe7f9b85ca3d0a9603dbf6d1245f4468461025ea8c298eeafad98aad19e",
+    "L146": "science:a3850f8aa766400ad47dd573b50733617f8e3b31b4ffe0f93eae91d072af5760",
+    "L147": "science:ab6503d1c9347a78674613dccc0e9ab5484cb977980a274a43dc7ff10ddd20c3",
+    "L148": "science:6c0aef03fa9ed6f47418730f7b700589baa4eb6f249c7b2fb35d523dea28fa92",
+    "L149": "science:01305685e1f57c7edd63c67aea651ded132db5bca7427a6157b5c5a8a7aa0114",
+    "L150": "science:e19f62c8a2699e2494d67b018ba24ee5d7e14197ed77a1f9499f28205a4e30c0",
+    "L151": "science:1f85b8b8c7ea367ccd1b645e61171848df52f8ef9aa07223acf07eb52bd94352",
+    "L152": "science:45073007a5d7ce8aa414102bcc4e86d83ba75aa22c5660786f031fdda903ab03",
+    "L153": "science:1987e99b2b6d84e4c7581e5ba2208b796fbd4e1842cdf7e19b55f005880aaa7c",
+    "L154": "science:01251eb97ad388aadb8388e9cd28818b4906839031718f62e96fa0a19d6d2c67"
+  },
+  "reason": "Checked local row counts, the Shortformer comparison and contrary schedules. Preserving suffix evidence isolates decoder visibility. Metric reversals and additional exposure make filtering and replay lower priorities."
+}

@@ -1,0 +1,8 @@
+{
+  "path": "hypotheses/H008.md",
+  "inputs": {
+    "L045": "science:6e167d12624ea13033c92a5e7a4cdd4f2d75983198498bb82ffc664512061b76",
+    "L046": "science:c6318880c37f31da1f4317ded5c566b69eafa2f27508f5f54c91bc03afc6a4c9"
+  },
+  "reason": "Checked the specific residual position and negative placements. The current-only control is needed before attributing a win to local access."
+}

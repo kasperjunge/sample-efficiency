@@ -1,0 +1,8 @@
+{
+  "experiment": "E016",
+  "goal": "G001",
+  "at": "2026-12-28T01:08:46.740495+00:00",
+  "previous": null,
+  "prediction": "Short full lies farther from raw than long half and the rate-matched blend. At matched distance, the two BPB scores will differ by less than 0.001.",
+  "protocol": "depends_on:\n- F017\ngoal: G001\nid: E016\nquestions:\n- Q006\n# Compare displacement from the raw endpoint\n\nUse the saved seed 43 FP32 vectors. The losses are already known. Before inspecting vector norms, predict that the worse short full average has greater Euclidean distance to the raw endpoint than long half. Test whether the distance ordering also holds for the rate-matched pair. Compute the cosine of the two displacement directions. If the ordering fails, distance alone cannot explain the penalty as a monotone function. If it holds, the result remains descriptive. A Euclidean norm need not reflect predictive similarity.\n\nAlso evaluate the long blend whose displacement exactly matches short full in FP32, provided its coefficient lies between zero and one. Compare to short full on the same validation split. A difference larger than 0.001 BPB would challenge scalar distance as a sufficient predictor. Predict a smaller absolute difference. Use only one extra validation pass."
+}

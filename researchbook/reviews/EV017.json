@@ -1,0 +1,12 @@
+{
+  "path": "evidence/EV017.md",
+  "inputs": {
+    "E012": "science:9d37d0306fe162bc515c863b35170aed7de84de826ba7e61af7c64037b4818fa",
+    "artifact:results/E012.jsonl": "11eeadbf07ef6e79b987eeb65d0cc9d3804612610a8276bc9a9bc68bc418be2d",
+    "artifact:experiments/schedule/age.py": "23825d712b44312488db6516ef1533ca6109cb6851c83ce4bd10e69b1b4f3416",
+    "artifact:results/E010-summary.json": "f8e5722650177658339b1d6a00b53f5d517b946c1878b6e0e6b522fdb6a9a500",
+    "artifact:results/E011-summary.json": "636ad9b58e9238d9c40127d5257bd18484472720a9195572f0b4cd498209befc",
+    "artifact:results/E012-summary.json": "0283dac62b9a18547b4524f9246811fd175b281f19baeb1397584728ed6b018f"
+  },
+  "reason": "Verified mean ages, coefficient arithmetic and absolute prediction errors using the saved summaries. The first seed motivated this question."
+}

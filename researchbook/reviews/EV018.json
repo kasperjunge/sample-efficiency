@@ -1,0 +1,9 @@
+{
+  "path": "evidence/EV018.md",
+  "inputs": {
+    "E013": "science:529d66e1b22c08a258be3cac1d1b7fd16ce1a8981b2179937af556f7dce2988c",
+    "artifact:experiments/schedule/exposure.py": "452a63fb3c2954dff37e5bdccef598553563e4c6d1db9d817038c76bd844880e",
+    "artifact:results/E013-summary.json": "3e8dff1fb52a04b718f2d91ce4bd3f2a594fd649cbd5876a0e30acf61ad77926"
+  },
+  "reason": "Recomputed the matched coefficient from the discrete rate trace and verified the two controls against E011. Paired gains are weighted by content bytes."
+}

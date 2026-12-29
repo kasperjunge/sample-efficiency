@@ -1,0 +1,7 @@
+{
+  "path": "chapters/matched-readouts.md",
+  "inputs": {
+    "F027": "science:08ffcf58403dbc46191a544eb91fc45c9c7b06813e8118ff015d8b62669bcc67"
+  },
+  "reason": "Checked exploratory scope and cross-chapter limits. Token, word and article definitions differ and are not pooled."
+}

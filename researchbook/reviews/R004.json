@@ -1,0 +1,26 @@
+{
+  "path": "reflections/R004.md",
+  "inputs": {
+    "E001": "science:f28cf439c0fc3d977df830945410ec41e6528dfe5487315a399cf6d51c59a83a",
+    "E002": "science:0f67312221c8f5b287f42ab3aa99be7d637e3334abfe1aae93a995441961d8c2",
+    "E003": "science:cbf7c836755cd6a137c5d34536a3381a3a4d9c1939a9b8629fb419020d105c11",
+    "E004": "science:e7761f701ee271807413abc62bbd0714d0c9ee82ec874420593b896d93b4fa35",
+    "E005": "science:f5dbc7868a7b90a9861e8513645c29b160fe25787a77b061fd1e2212b66a96c8",
+    "E006": "science:e112987ff2a128b7469d90f7abb0ff53fd655df54b664a85ef5a2db3f8903390",
+    "E007": "science:7c611f0c7b38dc5746add9b0feece60ce8a86a4e02ad7f4f8b8fc3c0fa6549af",
+    "E008": "science:2a7a2a778378f3260924b43580f9dd4c858d7fc4a89c72c3efea7b85019a5ac5",
+    "E009": "science:6292cad5b1c222f28ecdbca9c72474792eee433294deb8da8e9a1cda52e1344b",
+    "E010": "science:750e8c56578e885a2d3effda6d665ff396a9751d0d917182a106a286384709b7",
+    "E011": "science:583e95f0e853bacf8f84503b8e9fb722a662c7b2f846a46b3957c288b9562ff9",
+    "E012": "science:9d37d0306fe162bc515c863b35170aed7de84de826ba7e61af7c64037b4818fa",
+    "E013": "science:529d66e1b22c08a258be3cac1d1b7fd16ce1a8981b2179937af556f7dce2988c",
+    "E014": "science:042a274c0d76bcb5bd27bc4f2d40e6c5d300526bfd845d173736d14fe563dc1d",
+    "E015": "science:346913f7300fbf4df8466300d801229f12b1705c8c359b3d63dbc5b2ed0abf12",
+    "E016": "science:0c235d195792c972873441b060692c4a9eddd596612656077cbf224305898ef4",
+    "E017": "science:d1d526e7bcfb6a98de56ebdebdc5695961ac31873aa7b51070032e1c3e80fe0b",
+    "E018": "science:8b59980ccd17aee2a47bfeb6a64f2f1f7574385ebce29e2b22a1d3f84e34c01d",
+    "E019": "science:c8fd2b6b855133dda64bd87aa28ce5c837f3831aa1487dd4aa654ba682ec056a",
+    "F022": "science:cc5b34c3c1cbcf1ed0a9d3642acce376b841862046e8a2097a48ba0cf8c9044e"
+  },
+  "reason": "The R003 positive-screen condition was met. The fixed baseline is now essential for attributing any improvement to training."
+}

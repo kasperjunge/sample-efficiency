@@ -1,0 +1,46 @@
+{
+  "id": "S008",
+  "goal": "G001",
+  "authority": "Kasper requested stronger frozen copying gate. One hour safety cutoff.",
+  "started": "2026-12-28T12:08:14.614339+00:00",
+  "deadline": "2026-12-28T13:08:14.614339+00:00",
+  "stop_if": "Finish paired frozen calibration and checks or reach time or disk limit.",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 2024.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T12:08:14.734355+00:00",
+      "used": {
+        "disk_mib": 2024.0
+      },
+      "reserved": {
+        "disk_mib": 4.0
+      },
+      "note": "Stream decoder states in memory. Retain gate weights and metrics only.",
+      "running": []
+    },
+    {
+      "at": "2026-12-28T12:28:53.734714+00:00",
+      "used": {
+        "disk_mib": 2024.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "Both frozen fits complete. Retained small gate bundles.",
+      "running": [
+        "E022"
+      ]
+    }
+  ],
+  "stopped": "2026-12-28T12:29:36.469648+00:00",
+  "reason": "Both requested frozen baseline fits and verification complete",
+  "alternatives": "Conditional novelty analysis is a separate experiment"
+}

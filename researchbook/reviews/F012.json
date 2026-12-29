@@ -1,0 +1,7 @@
+{
+  "path": "findings/F012.md",
+  "inputs": {
+    "EV013": "science:00c814e0283a1f95da58539cb627c61997b864d67bde954aba86c5f62ff54e1c"
+  },
+  "reason": "The absolute difference is 0.000664 BPB. No crossing or bytes-saved estimate is implied."
+}

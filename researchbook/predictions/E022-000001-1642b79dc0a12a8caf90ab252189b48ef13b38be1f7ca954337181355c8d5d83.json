@@ -1,0 +1,8 @@
+{
+  "experiment": "E022",
+  "goal": "G001",
+  "at": "2026-12-28T12:08:29.167408+00:00",
+  "previous": null,
+  "prediction": "Nonlinear improves on short calibration on each seed but joint retains over 0.003 BPB against both full-pass gates on each seed.",
+  "protocol": "depends_on:\n- F024\ngoal: G001\nid: E022\nliterature:\n- L013\n- L036\nquestions:\n- Q008\n# Full-pass copying gates on frozen decoders\n\nFreeze E005 and E011 final raw decoders. Replay their first 3251 batches in order once per seed, sharing one forward across two gate fits. Each gate sees another 105,960,372 bytes. Same causal inputs and suffix votes as E020. Continue the 517-weight gate recipe from zero with Adam 0.0003, checking the 32-update score against prior calibration. Primary stronger gate adds 32 tanh units with a residual linear path and zero output initialization. Scale five scalar features by eight for this gate. Adam 0.001. Both decay linearly to a tenth over the last 650 steps. Evaluate fixed endpoints on all 525 shared validation rows, no selection or test. Report absent and seen contributions against fixed. Joint advantage survives if both frozen gates trail joint by over 0.003 BPB on both seeds. Within 0.003 or better on both for the same gate challenges the need for joint optimization. Otherwise mixed. Additional replay makes these diagnostics ineligible for G001."
+}

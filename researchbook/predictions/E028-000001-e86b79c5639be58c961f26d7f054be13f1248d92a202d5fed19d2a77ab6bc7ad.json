@@ -1,0 +1,8 @@
+{
+  "experiment": "E028",
+  "goal": "G001",
+  "at": "2026-12-28T20:02:30.129433+00:00",
+  "previous": null,
+  "prediction": "K and U both keep at least 70% of the identity gain. I expect at least one to miss the absolute tolerance and neither to beat 1.278 overall.",
+  "protocol": "depends_on:\n- F030\n- F029\ngoal: G001\nid: E028\nliterature:\n- L013\n- L036\nquestions:\n- Q008\n# Seed 42 K replication and teacher-free constant discount\n\nSeed 42, E026 trainer and batches, 3251 steps and 105960372 scored training bytes per student. Rerun C with E005 and E022-42 teacher, then E027 K with permutation seed 2701 on positive suffix votes only. Check per-batch echoes, exact sorted weights and sums, rates, containment and protected positions. U independently computes suffix votes from training rows alone, assigns 0.4 wherever the true target receives any vote and 1 elsewhere, without normalization. Compare both using E027 rules against original E024 C and current C mean M, drift e. For X in K,U retention = (I_A - I_X)/(I_A - M) on conditional absent identity BPB. Inconclusive if e > 0.003 or denominator nonpositive. Retained if at least 70% and absolute gap to M at most max(0.002,2e), lost if at most 30% and gap over max(0.004,2e), otherwise mixed. Report plain and fixed 5% overall BPB, top one and seen contributions on 525 validation rows. No test access. Only overall BPB under the budget counts toward G001. Single seed U, distinct mean and variance. Stop after consolidation."
+}

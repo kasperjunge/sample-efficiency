@@ -1,0 +1,15 @@
+{
+  "path": "evidence/EV015.md",
+  "inputs": {
+    "E010": "science:750e8c56578e885a2d3effda6d665ff396a9751d0d917182a106a286384709b7",
+    "artifact:experiments/schedule/stream.cpp": "bb1f000d74ec11b603441927f6e211035d4736cc89db70ada397ab0cae750688",
+    "artifact:experiments/schedule/blend.py": "2e74d80994185732c584de2680fe2e69356a1d91b0a5edf7210590f2e7af0cd2",
+    "artifact:experiments/schedule/blend_audit.py": "8b3d193ab0db76e22b8936834aebba44d10dd9ff6b6523bebeeb22bd6c7adc75",
+    "artifact:results/E010-cooldown.log": "f0514a2f07b518e14b4b09b490ea22e84097f3fc84a56f6911d25a6ac1927f6b",
+    "artifact:results/E010-step.log": "a544e8855f361d5ae6d6d008f6ed2808fb7643f54e6f44f36fce594396d3b6d3",
+    "artifact:results/E010-constant.log": "d11016d0a4b172bc766d8af3e8a07707976640c828902dd27f3668eb22390cf2",
+    "artifact:results/E010.jsonl": "faa51d4446f5c4f1b9ed7a339a778323aac1b750a29c226b8218535dbaef5f2c",
+    "artifact:results/E010-summary.json": "f8e5722650177658339b1d6a00b53f5d517b946c1878b6e0e6b522fdb6a9a500"
+  },
+  "reason": "Verified first losses, rate sums and validation counts from all three logs. The averages include the endpoint and repeated scores are close to EV009 and EV010."
+}

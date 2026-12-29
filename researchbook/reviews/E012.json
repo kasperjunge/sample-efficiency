@@ -1,0 +1,8 @@
+{
+  "path": "experiments/E012.md",
+  "inputs": {
+    "L004": "science:3910630679328566f877017d5a670bcfb04ed3d95e4743f3b6a3536a23b3b1aa",
+    "L008": "science:8d4625afbe2fbb012246bb77c8de45ad4b707a13c28e3d964a6a8f0edda45bea"
+  },
+  "reason": "The six-snapshot windows span 500 and 250 updates. Mean ages are 250 and 125 before blending. Prior work motivates an explicit control."
+}

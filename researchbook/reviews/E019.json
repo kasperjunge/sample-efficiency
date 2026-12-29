@@ -1,0 +1,12 @@
+{
+  "path": "experiments/E019.md",
+  "inputs": {
+    "F008": "science:a81c90b0f1833cab38a92295b6a0d184e9fc9b4f793f6443e29b6ba7a339be87",
+    "F016": "science:1bdceebdbf0bd5b92f0ac0150a2c74bc067cc162ee64c49c87edcdbb6b604b2f",
+    "L012": "science:40d5a39ae4c30deeebf2fc7166facd587ace84b037c022042bfaf79d1a6eb4aa",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L014": "science:39ea742d0919b67ba831f0dfb5993122e1f3c9a2eb507724ea8a7aeb807ab2c2",
+    "L036": "science:0cae53d01c0d178eb74297c68ef44bcca12b7eb215e4d5389bf2046ce1ad4fd9"
+  },
+  "reason": "Verified saved endpoints and baseline sources. Local caches can improve compression without changing learned parameters. The shuffled control preserves frequency and the available prefix."
+}

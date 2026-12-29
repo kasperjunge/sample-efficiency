@@ -1,0 +1,7 @@
+{
+  "path": "findings/F007.md",
+  "inputs": {
+    "EV007": "science:8af0afe994906250b4cc26939ac61fd4890114ba510847fe6a8a3bef463e538b"
+  },
+  "reason": "Each replay curve decreases and each fourth-block gap exceeds its second-block gap. The rarity effect shrinks under the disjoint grouping."
+}

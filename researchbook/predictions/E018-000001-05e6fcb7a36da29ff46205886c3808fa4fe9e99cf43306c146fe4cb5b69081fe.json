@@ -1,0 +1,8 @@
+{
+  "experiment": "E018",
+  "goal": "G001",
+  "at": "2026-12-28T09:37:47.101516+00:00",
+  "previous": null,
+  "prediction": "Both branches will improve validation BPB from the fork. Fresh will beat replay by more than 0.001 BPB. Replay will retain over half the fresh improvement.",
+  "protocol": "depends_on:\n- F005\n- F007\n- F020\ngoal: G001\nid: E018\nliterature:\n- L005\n- L011\nquestions:\n- Q007\n# Fresh rows versus a second presentation during cooldown\n\nFork the seed 42 model and optimizer at 2601. Run fresh then replay serially for 650 identical linear cooldown updates, 8192 targets per step. Score raw weights at the fork and both endpoints with the original 525-row validation scorer. No test split. Primary contrast is replay minus fresh content BPB. Positive favors fresh. Treat an absolute gap at most 0.001 as a practical tie. Report both gains over the fork and the fraction of fresh gain retained if fresh improves.\n\nBefore training we drew both ordered sets of 10400 distinct rows by rejection sampling without replacement, conditional on exactly 21187183 scored bytes per tail. The target is the historical tail total. Draw replay from 41616 prior rows with seed 1801, fresh from unique remaining rows disjoint from the prefix with seed 1802. Exclude exact validation rows. Check executed batch digests. Both paths spend 105960372 scored bytes. Include sampler overhead separately. Count distinct experience by exact rows. Shared topics and partial duplicates remain possible.\n\nThe new control randomizes order in both tails. This one pair cannot separate novelty from sampled text composition or identify a timing effect. A clear fresh advantage motivates testing concentration. A tie or reversal motivates an independent pair first."
+}

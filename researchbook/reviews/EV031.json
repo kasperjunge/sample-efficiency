@@ -1,0 +1,21 @@
+{
+  "path": "evidence/EV031.md",
+  "inputs": {
+    "E026": "science:1ac5dd9d17e818851591d1219fd751293e6d8e658597f788d15ef1455a287c09",
+    "artifact:experiments/schedule/weighted.py": "69535aab478c1986759deff1efe9c3cff003ac862d1396089fc42d841f5c52f9",
+    "artifact:results/E026-preflight.log": "c5f6f74dcd4400f7af2610bbf2217b09cbc3177637ea1a7625d9c6a8606bb694",
+    "artifact:results/E026-C.log": "3130d2e870896c65886eb916f2ff03ff7f6af0301d8c7930a3e0b5a617b75bcf",
+    "artifact:results/E026-R.log": "06cc7652a6bda8eb21bfc8c8c2f3ba81408a3de36dc60d3ad2c86b25b5b98537",
+    "artifact:results/E026.json": "b680b9baca27d701c00fd4b954bf91277d502984ed12ecc40dc97b6a956c2dc8",
+    "artifact:results/E026-C.npy": "6df50d20e31bd9871f9b5492ee2c9adecff96273fbf121904bcbdb76f27e6974",
+    "artifact:results/E026-R.npy": "29c4b680f02e82980272df53f0ef2f8ef1ce4ee64960b86eecfcf75f414f0e9e",
+    "artifact:results/E024.json": "708c1a01dd68a153e8d37dfd041b666b0f771dc401721c2e3125d2957fae8019",
+    "artifact:results/E023.json": "700dd32d74d17cae9c36bd71121c6037c538bdcc59d8eb324705a1d6c0ee2e56",
+    "artifact:results/E026-pairs.json": "bc88d11754e6289ebb5b4947d8311b295db68faad3334324d16e07e90e50abc4",
+    "artifact:experiments/schedule/repeat_pairs.py": "f9284003e6c2012a872a1ce068b4fb1e8e951d2ea1a276393e7c9ea2aeb7c099",
+    "artifact:results/E026-words.json": "976ad32f8a0477a015faa92004ae93e50bea09b0f1d7df718770a788b0aafca2",
+    "artifact:experiments/schedule/repeat_word_check.py": "52f9359dfa69a9fdf0dae3b5f6cedd447acbf7fed1b6bfada9f0521a0aa63308",
+    "artifact:results/E026-structure.txt": "c07a2d64d01d09834cd75adeac81dbb96af9c5b93850ba285f9f15a5403771da"
+  },
+  "reason": "Verified existing branches preserved, same seed 42 backend, new constant and K assignment under --consolidate."
+}

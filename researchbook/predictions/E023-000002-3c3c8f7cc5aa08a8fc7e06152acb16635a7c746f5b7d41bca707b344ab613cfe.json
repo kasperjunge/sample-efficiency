@@ -1,0 +1,13 @@
+{
+  "experiment": "E023",
+  "goal": "G001",
+  "at": "2026-12-28T12:38:28.469185+00:00",
+  "previous": "97148713a91b1506d37e50f427916c1f0c2c767cc5152a0a99a5d86cb7206bd6",
+  "outcome": "Prediction rejected. Conditional identity explains 95.6% and 92.7% of the absent gain. Both exceed the 0.001 BPB criterion.",
+  "evidence": [
+    "EV028"
+  ],
+  "inputs": {
+    "EV028": "science:5f4ebeeac411a966aaeb958aaba1d54fba0a40f36ebd8176e5d4b158c4010b23"
+  }
+}

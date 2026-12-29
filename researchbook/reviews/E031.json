@@ -1,0 +1,10 @@
+{
+  "path": "experiments/E031.md",
+  "inputs": {
+    "F025": "science:d9fe748efe0c3ec91f1150e32e44f6cee71b8dd510026f5bbe44d5e2a3015246",
+    "F027": "science:08ffcf58403dbc46191a544eb91fc45c9c7b06813e8118ff015d8b62669bcc67",
+    "F030": "science:dd5ff2f9a43b2765ea1a0700349775a31f16bab02217f1658d03ff23cd20c1e4",
+    "F031": "science:6c5eb5d99df36b5f2579bb6501e0ca5624f271868210193fbbac967d6516c90e"
+  },
+  "reason": "Checked learned versus calibrated results, prior weighting effects and shuffled controls. A single C run cannot meet the historical replicate-drift protocol."
+}

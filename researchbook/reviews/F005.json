@@ -1,0 +1,8 @@
+{
+  "path": "findings/F005.md",
+  "inputs": {
+    "EV006": "science:2789a3aafa335acc56b8e69890a2cb5c39280e1316352b230648a3ebc8a37f4c",
+    "L001": "science:b91dbb387152cc884e154b6b9cb85cf7a4d7a4a11c66d6b19b992f4a030edfee"
+  },
+  "reason": "The smaller-scale matched forks extend the setting. The measured gain stays conditional on the trial."
+}

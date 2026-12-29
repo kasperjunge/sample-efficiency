@@ -1,0 +1,13 @@
+{
+  "experiment": "E018",
+  "goal": "G001",
+  "at": "2026-12-28T09:52:05.561099+00:00",
+  "previous": "05e6fcb7a36da29ff46205886c3808fa4fe9e99cf43306c146fe4cb5b69081fe",
+  "outcome": "All three forecast conditions held. Both arms improved, fresh won by 0.004635 BPB and replay retained 94.35% of the fresh improvement. The shared cooldown contributes to both gains.",
+  "evidence": [
+    "EV023"
+  ],
+  "inputs": {
+    "EV023": "science:2717669e415d20d1a75247383feb8b091ba9c67877a357a8a2a294ce472eed70"
+  }
+}

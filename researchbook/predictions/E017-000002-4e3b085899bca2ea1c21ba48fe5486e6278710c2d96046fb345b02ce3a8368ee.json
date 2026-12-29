@@ -1,0 +1,13 @@
+{
+  "experiment": "E017",
+  "goal": "G001",
+  "at": "2026-12-28T08:21:34.176677+00:00",
+  "previous": "32740688bef202557d1e6674659ed0a58d5c723f7255e138231daf102c023150",
+  "outcome": "The prediction held. Linear won by 0.009467 nats per target and 0.003382 BPB on seed 44, exceeding 0.001. The rate-weighted sign replicated.",
+  "evidence": [
+    "EV022"
+  ],
+  "inputs": {
+    "EV022": "science:85f4ca4e2a95c95a4c7d3b6e8a86caa3ac3cd4d3da3a51d919cf71a21870d4ea"
+  }
+}

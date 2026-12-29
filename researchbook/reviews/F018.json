@@ -1,0 +1,8 @@
+{
+  "path": "findings/F018.md",
+  "inputs": {
+    "EV018": "science:557af321b258a6195e4a09701f6614bc80ebd7e36356ea4d7cbfb5702f5d7ad5",
+    "EV020": "science:6055e8646e99f5901a8df45a92d495f6b2bb0ffd1eedab186a38dd8d8fbc8971"
+  },
+  "reason": "Confirmed the sign and gap at matched distance. Limited the interpretation to the fixed parameterization and initialization."
+}

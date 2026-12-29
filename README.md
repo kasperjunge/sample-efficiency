@@ -8,6 +8,14 @@ My first goal is to reach **1.25 validation bits per byte with half the training
 
 ![Validation loss falls from 2.17 to 1.21 bits per byte. The first observation at or below 1.25 comes after 212 MB of training, about twice the proposed budget.](baseline.svg)
 
+See the [PyTorch training guide](experiments/torch_port/README.md) to run the decoder and paired copying experiments with prepared data.
+
+## Research history
+
+Start with the [current understanding](researchbook/understanding.md) and [experiment records](researchbook/experiments/). The [historical experiments](experiments/README.md) include the original replay trials and [schedule comparisons](experiments/schedule/README.md). The [S015 snapshot](experiments/torch_port_s015/) preserves the PyTorch code used for the E029 launch.
+
+Datasets, checkpoints and run outputs stay local. A fresh clone can read the research history, but Researchbooks reports missing evidence until the corresponding files are restored under `results/`. From the repository root, run `shasum -a 256 -c researchbook/results.sha256` to verify the historical outputs once restored.
+
 ## Find the first observation
 
 Run this in the repository with Python 3.9 or later. It reads [20 measurements](baseline.csv) using only the standard library.

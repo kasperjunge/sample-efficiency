@@ -1,0 +1,7 @@
+{
+  "path": "findings/F008.md",
+  "inputs": {
+    "EV009": "science:8f242aa2a15e158083d38276d55932a2d1a0e870114e883ac6fc10380e6ef5c2"
+  },
+  "reason": "0.037794 divided by 0.100500 gives 37.6 percent of the measured BPB gap. Neither score crosses 1.25."
+}

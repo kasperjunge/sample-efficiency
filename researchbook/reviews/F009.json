@@ -1,0 +1,11 @@
+{
+  "path": "findings/F009.md",
+  "inputs": {
+    "EV008": "science:d1b6c10423a6010c34cc139f88beb97ecbdce0da88604bda6b5b8f74acda6ade",
+    "EV009": "science:8f242aa2a15e158083d38276d55932a2d1a0e870114e883ac6fc10380e6ef5c2",
+    "EV010": "science:c5464e35b7c1fe0f4545bd92f283f44b6a5b31e2c3c1fb0d12d5f42f1682a646",
+    "L003": "science:e2e9e2bc1f10fb77c24f991febb028e972c9a7c8bb2f8566288bbafa2ca8555e",
+    "L004": "science:3910630679328566f877017d5a670bcfb04ed3d95e4743f3b6a3536a23b3b1aa"
+  },
+  "reason": "The cited precedents support only directional comparisons across scales. The local observation remains one seed."
+}

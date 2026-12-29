@@ -1,0 +1,7 @@
+{
+  "path": "theories/T001.md",
+  "inputs": {
+    "L010": "science:a5c0783fe0efa8e8a647f30b94b2eb2f3b191525f8051512a362109a078d2159"
+  },
+  "reason": "Checked section 3 as summarized in L010 against the response recursion and E015 area difference of \u22120.000975 at zero exponent."
+}

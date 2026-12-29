@@ -1,0 +1,9 @@
+{
+  "path": "experiments/E009.md",
+  "inputs": {
+    "EV001": "science:1d651f3d9b6fcfffe06c05505d43dca5627a7035b3e76cedc6a8a19c63c49c72",
+    "EV009": "science:8f242aa2a15e158083d38276d55932a2d1a0e870114e883ac6fc10380e6ef5c2",
+    "EV011": "science:a1dadac76f4cd1178052410cd8bd88cb22ad2a1a7b5aafb3326a26c9fe8ca98f"
+  },
+  "reason": "The three raw endpoints and historical score list are available. The lookup is explicitly retrospective."
+}

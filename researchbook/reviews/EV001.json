@@ -1,0 +1,8 @@
+{
+  "path": "evidence/EV001.md",
+  "inputs": {
+    "artifact:experiments/reference.py": "19a083411efc231ab1d70bc9d2bb20d7d365af4a10912d14bf1b57ddad60e08d",
+    "artifact:results/reference.json": "f5ec4a5f5ee090c5c151e6b1fe908961179c382869b23168e7ee52386be498c0"
+  },
+  "reason": "The reference audit matches steps 6000, 6500 and the budget boundary at 3251. Pin the reconstruction and JSON."
+}

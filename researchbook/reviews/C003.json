@@ -1,0 +1,8 @@
+{
+  "path": "concepts/C003.md",
+  "inputs": {
+    "L003": "science:e2e9e2bc1f10fb77c24f991febb028e972c9a7c8bb2f8566288bbafa2ca8555e",
+    "L004": "science:3910630679328566f877017d5a670bcfb04ed3d95e4743f3b6a3536a23b3b1aa"
+  },
+  "reason": "Final, uniform average and intermediate blend represent distinct returned weights."
+}

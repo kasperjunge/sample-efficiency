@@ -1,0 +1,11 @@
+{
+  "path": "evidence/EV019.md",
+  "inputs": {
+    "E014": "science:042a274c0d76bcb5bd27bc4f2d40e6c5d300526bfd845d173736d14fe563dc1d",
+    "L010": "science:a5c0783fe0efa8e8a647f30b94b2eb2f3b191525f8051512a362109a078d2159",
+    "artifact:experiments/schedule/annealing.py": "09e3bc791b2de4b8ca1fd319862297efde4ab22909638d5943b0744fd457729d",
+    "artifact:results/E010.jsonl": "faa51d4446f5c4f1b9ed7a339a778323aac1b750a29c226b8218535dbaef5f2c",
+    "artifact:results/E014-summary.json": "bc307cad7a9ff4d9e633f46d41c13d9a2c4b22dca1371575ec4cd3bfdad8704a"
+  },
+  "reason": "The unweighted recursion agrees with its geometric sum. Compared signs against validation NLL and checked the positive-power formulation against equation 10. The exponent sweep was chosen retrospectively."
+}

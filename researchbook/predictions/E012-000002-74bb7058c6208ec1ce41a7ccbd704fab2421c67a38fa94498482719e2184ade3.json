@@ -1,0 +1,13 @@
+{
+  "experiment": "E012",
+  "goal": "G001",
+  "at": "2026-12-28T01:08:01.649034+00:00",
+  "previous": "43035c022f9c144f14e35030f869a3b4433a60bdb607e03db54c30d65f29ad54",
+  "outcome": "All three predictions held. At age 125 the long half won by 0.001875 BPB. Long quarter beat long half by 0.001136. Both quadratic errors were below 0.000065. The age 62.5 pair was practically tied.",
+  "evidence": [
+    "EV017"
+  ],
+  "inputs": {
+    "EV017": "science:c872c2568ec43a67a9b9a5568588e3d7215d5fdae516e9a91cbaa655460fe04c"
+  }
+}

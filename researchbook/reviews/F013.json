@@ -1,0 +1,12 @@
+{
+  "path": "findings/F013.md",
+  "inputs": {
+    "C003": "science:903d06784e3ca528b1ed4b43ba3fd1124c6dcf979dc22316ef6be0a392ffc3a3",
+    "EV009": "science:8f242aa2a15e158083d38276d55932a2d1a0e870114e883ac6fc10380e6ef5c2",
+    "EV010": "science:c5464e35b7c1fe0f4545bd92f283f44b6a5b31e2c3c1fb0d12d5f42f1682a646",
+    "EV014": "science:2613424a34cce9f4edc457b4ade9feca7fb7001779454e6ced70d037b1e7b8f4",
+    "L003": "science:e2e9e2bc1f10fb77c24f991febb028e972c9a7c8bb2f8566288bbafa2ca8555e",
+    "L004": "science:3910630679328566f877017d5a670bcfb04ed3d95e4743f3b6a3536a23b3b1aa"
+  },
+  "reason": "No interior weight was scored locally. The synthesis distinguishes the external observation from the open prediction."
+}

@@ -1,0 +1,8 @@
+{
+  "path": "findings/F006.md",
+  "inputs": {
+    "EV005": "science:6d07fee9eaa1ed6ec6998c3880c51666844e6d0e21e83c57881e6e7b8edb5aad",
+    "EV006": "science:2789a3aafa335acc56b8e69890a2cb5c39280e1316352b230648a3ebc8a37f4c"
+  },
+  "reason": "The count-model sensitivity test makes first-pass stratification inconclusive for intrinsic rarity."
+}

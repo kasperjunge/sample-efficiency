@@ -1,0 +1,59 @@
+{
+  "id": "S003",
+  "goal": "G001",
+  "authority": "Kasper requested independent replication of E015. Safety cutoff for one paired run.",
+  "started": "2026-12-28T07:41:14.597091+00:00",
+  "deadline": "2026-12-28T08:36:14.597091+00:00",
+  "stop_if": "Stop after replication and audit or at the deadline. One local M4 trainer.",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 1864.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T07:41:36.214494+00:00",
+      "used": {
+        "disk_mib": 1864.0
+      },
+      "reserved": {
+        "disk_mib": 10.0
+      },
+      "note": "E017 seed 44 paired replication in .runs/E017. See results/E017.log and results/E017.jsonl.",
+      "running": [
+        "E017"
+      ]
+    },
+    {
+      "at": "2026-12-28T08:14:41.445952+00:00",
+      "used": {
+        "disk_mib": 1864.0
+      },
+      "reserved": {
+        "disk_mib": 10.0
+      },
+      "note": "Shared prefix executed from seed 44. Checking branch state and first losses.",
+      "running": [
+        "E017"
+      ]
+    },
+    {
+      "at": "2026-12-28T08:21:53.713444+00:00",
+      "used": {
+        "disk_mib": 1864.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "Paired replication finished, audit reproduced, no active jobs.",
+      "running": []
+    }
+  ],
+  "stopped": "2026-12-28T08:21:53.801301+00:00",
+  "reason": "Independent replication complete and verified.",
+  "alternatives": "Additional data orders or interventions are separate research questions."
+}

@@ -1,0 +1,7 @@
+{
+  "path": "findings/F004.md",
+  "inputs": {
+    "EV005": "science:6d07fee9eaa1ed6ec6998c3880c51666844e6d0e21e83c57881e6e7b8edb5aad"
+  },
+  "reason": "The effect shrinks under disjoint grouping in the count model only. The finding explicitly limits interpretation."
+}

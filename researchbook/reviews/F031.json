@@ -1,0 +1,10 @@
+{
+  "path": "findings/F031.md",
+  "inputs": {
+    "EV032": "science:4779e715f69633a497d61455fec9b5754ed68f74a03b732cb3931d5d37dbc9f0",
+    "EV033": "science:ef87a9e22d24c09088517ba86dd623a19ebfce85e9d4a244c60d12c0a70e6ca6",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L036": "science:0cae53d01c0d178eb74297c68ef44bcca12b7eb215e4d5389bf2046ce1ad4fd9"
+  },
+  "reason": "Distinguished replicated direction, single-seed U, and unchanged overall record."
+}

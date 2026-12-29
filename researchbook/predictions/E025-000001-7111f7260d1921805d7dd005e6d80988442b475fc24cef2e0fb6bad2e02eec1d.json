@@ -1,0 +1,8 @@
+{
+  "experiment": "E025",
+  "goal": "G001",
+  "at": "2026-12-28T14:44:11.867917+00:00",
+  "previous": null,
+  "prediction": "C clears both identity margins but loses overall to A when plain. Fixed copying improves C enough to recover raw A but trails A fixed and B.",
+  "protocol": "depends_on:\n- F027\ngoal: G001\nid: E025\nliterature:\n- L013\n- L036\nquestions:\n- Q008\n# Seed 43 weighting replication and fixed inference copying\n\nReplicate E024 with seed 43 for both students, E011 raw decoder and matching E022-43 frozen nonlinear gate. Preserve row order, linear cooldown, 3251 steps, 105960372 scored training bytes per student, one separate teacher pass, and seed 2401 for permutations within each 8192-target batch. Verify assignment equality after sorting. Use E023 scoring on all 525 shared validation rows without fitting or test access. Primary replication requires plain C to save over 0.001 BPB in absent identity versus both plain D and A. Score C with the exact E019 fixed suffix rule at 5% on active positions using cached votes. Also apply it to D as a control. Compare C fixed against plain C, A, A fixed and joint B. Call overall recovery if C fixed matches or beats raw A. Report seen and absent contributions. Save losses in place of checkpoints under the disk cap. Extra teacher cost excludes goal claims."
+}

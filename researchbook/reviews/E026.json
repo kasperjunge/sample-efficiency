@@ -1,0 +1,10 @@
+{
+  "path": "experiments/E026.md",
+  "inputs": {
+    "F027": "science:08ffcf58403dbc46191a544eb91fc45c9c7b06813e8118ff015d8b62669bcc67",
+    "F028": "science:5e4eda1d5239cb338dd1a3b80ee8982405f74aba12348fbac39e7528abb8daa2",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L036": "science:0cae53d01c0d178eb74297c68ef44bcca12b7eb215e4d5389bf2046ce1ad4fd9"
+  },
+  "reason": "Direct R009 experiment using the proposed thresholds."
+}

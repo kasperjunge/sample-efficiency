@@ -1,0 +1,9 @@
+{
+  "path": "evidence/EV013.md",
+  "inputs": {
+    "E009": "science:6292cad5b1c222f28ecdbca9c72474792eee433294deb8da8e9a1cda52e1344b",
+    "artifact:experiments/schedule/bracket.py": "49bbb263178274696bb8cbfba749158943513a329da83064a73e6bdb48b34776",
+    "artifact:results/E009.json": "90a6a0e8c0e90d9bf3236d191e047115399be282b91c6e8fd1c36fbeff632d3f"
+  },
+  "reason": "The current reference lookup reproduced E009.json exactly."
+}

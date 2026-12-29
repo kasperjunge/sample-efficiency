@@ -1,0 +1,46 @@
+{
+  "id": "S009",
+  "goal": "G001",
+  "authority": "Kasper requested the conditional scoring experiment. One hour safety cutoff.",
+  "started": "2026-12-28T12:36:45.588202+00:00",
+  "deadline": "2026-12-28T13:36:45.588202+00:00",
+  "stop_if": "Finish paired diagnosis and verification or hit resource limit.",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 2024.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T12:36:45.713440+00:00",
+      "used": {
+        "disk_mib": 2024.0
+      },
+      "reserved": {
+        "disk_mib": 3.0
+      },
+      "note": "Stream four saved models on validation only",
+      "running": []
+    },
+    {
+      "at": "2026-12-28T12:38:01.376193+00:00",
+      "used": {
+        "disk_mib": 2024.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "Four validation passes complete. No training.",
+      "running": [
+        "E023"
+      ]
+    }
+  ],
+  "stopped": "2026-12-28T12:38:29.669667+00:00",
+  "reason": "Requested evaluation and verification complete",
+  "alternatives": "Stratification and training controls are separate experiments"
+}

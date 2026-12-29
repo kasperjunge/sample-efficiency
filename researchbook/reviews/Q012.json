@@ -1,0 +1,13 @@
+{
+  "path": "questions/Q012.md",
+  "inputs": {
+    "F024": "science:d9f56162712e9b5277a05b6f8635c5389739a0178f2c6391db21be7df0d1034c",
+    "F031": "science:6c5eb5d99df36b5f2579bb6501e0ca5624f271868210193fbbac967d6516c90e",
+    "L121": "science:387516d233cebfdea6fcfce36a45c74c205bc617548fe8f0982bea7de32e90a4",
+    "L122": "science:43410e897e74c167b826d24b2adcc250bd58b5e9f288292ac369ef727eb2bd45",
+    "L123": "science:acb71fefb4b9bcebe4b8f7bcce87c99cbd191e6495e840720fa13849938ac971",
+    "L126": "science:4ca3bad5204d0d71946c08ab299d4d00651119d53305b04cc269b5649b780b73",
+    "L129": "science:7a1d487e2a8afb8cbf48e128dbd91828a7f220daed1de5ec328d8c95f908e3c5"
+  },
+  "reason": "Checked the conflicting multiscale and future-target results in L121\u2013L123 and L126, the diagnostic reversal in L129 and the local divergence in F031. Full compression remains primary."
+}

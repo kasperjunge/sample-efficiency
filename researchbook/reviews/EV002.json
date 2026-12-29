@@ -1,0 +1,9 @@
+{
+  "path": "evidence/EV002.md",
+  "inputs": {
+    "E001": "science:f28cf439c0fc3d977df830945410ec41e6528dfe5487315a399cf6d51c59a83a",
+    "artifact:results/E001.jsonl": "01451b6bdceb630ade816d72a19e4e64c883051f329db6916880f295f11cb444",
+    "artifact:experiments/replay.py": "1716ed2f7c10fa6763fad7d028937dcfb0d25e209b47e72a136fe805368db17b"
+  },
+  "reason": "Pilot endpoint counts passed and the paired summary regenerated identically from the log."
+}

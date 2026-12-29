@@ -1,0 +1,7 @@
+{
+  "path": "questions/Q002.md",
+  "inputs": {
+    "F001": "science:c3bc075cb435b8d3fe3bb8d83fdb9538c858dd33d8170c1d489d63c70a8ae26c"
+  },
+  "reason": "The original order remains essential to the 3251-step answer. No crossing was inferred."
+}

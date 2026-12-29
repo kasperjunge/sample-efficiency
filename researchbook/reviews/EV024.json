@@ -1,0 +1,13 @@
+{
+  "path": "evidence/EV024.md",
+  "inputs": {
+    "E019": "science:c8fd2b6b855133dda64bd87aa28ce5c837f3831aa1487dd4aa654ba682ec056a",
+    "artifact:experiments/schedule/copy_screen.py": "c34a2633a9537f52f1d923fb002048844273243eaea7cf5f5878b592a0fdd968",
+    "artifact:results/E019.npz": "acb6f6c952879e3508b8ba4024250972f736d18ebbdfc5ce54b0eb2939d4dffd",
+    "artifact:experiments/schedule/copy_audit.py": "0906e2df05b337532549faea8442a31c40000d02e5ce2b76911dfb104f5f30ec",
+    "artifact:results/E019-summary.json": "d8843be1c45f88c137ca8edc0c88c50f3e61963393bafb3381b242bb37f64625",
+    "artifact:experiments/schedule/copy_checks.py": "019ccb46907fdb0379fd1de3616a6c071daa10fd29877e208e8fc8b6dc779b4f",
+    "artifact:results/E019-checks.json": "f9929967a258865e63e663bb615bba906934619c07338cfd58fd5ff3f5a68568"
+  },
+  "reason": "Matched both archived raw scores and independently recomputed every unshuffled target probability. Verified the signs of both shuffled comparisons and the common denominator."
+}

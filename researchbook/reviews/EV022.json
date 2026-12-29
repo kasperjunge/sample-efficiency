@@ -1,0 +1,14 @@
+{
+  "path": "evidence/EV022.md",
+  "inputs": {
+    "E017": "science:d1d526e7bcfb6a98de56ebdebdc5695961ac31873aa7b51070032e1c3e80fe0b",
+    "artifact:experiments/schedule/replicate.py": "2ae92b9d92bd9f875a46713db6386ff051bc1973ee0f50c0b48196ad7c9e7aba",
+    "artifact:experiments/schedule/replicate.cpp": "7defb43e3f9e1c55d64f33fe52edb9694eb31d834b77d1089fa0d7a710d363ee",
+    "artifact:results/E017.log": "b3b7d6d979d1e83af76f9160827d8610b059fa8b81d58f61ee988e8fed1421a8",
+    "artifact:experiments/schedule/replicate_audit.py": "fad511bb18836eb57292cd2b2b381cdbb3bf68d521235cb3e3115d30f6b52545",
+    "artifact:results/E017.jsonl": "8bdb63a40d750e025bb43268cb9c724f03ad8ad540d040b2da13c21c767bac1d",
+    "artifact:results/E017-summary.json": "0dd672939b1d983db74ed26b483990460694101c42583e5be83665bddf56d08c",
+    "artifact:results/E015-summary.json": "540734a71bbe714c1eebf80e7abf63de6824d8cb67812e9c4ddee5f7f20c78b2"
+  },
+  "reason": "Both prefix fingerprints and first losses match. Verified all logged rates against the original arms and both validation target counts."
+}

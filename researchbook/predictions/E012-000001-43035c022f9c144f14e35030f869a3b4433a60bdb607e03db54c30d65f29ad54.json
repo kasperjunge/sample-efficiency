@@ -1,0 +1,8 @@
+{
+  "experiment": "E012",
+  "goal": "G001",
+  "at": "2026-12-28T00:20:33.621589+00:00",
+  "previous": null,
+  "prediction": "At 125 updates mean age, long half beats short full by more than 0.001 BPB. Long quarter beats long half. A quadratic fit predicts both added points within 0.0005 BPB.",
+  "protocol": "goal: G001\nhypotheses:\n- H006\nid: E012\nliterature:\n- L004\n- L008\nquestions:\n- Q006\n# Equal-age comparison using the second initialization\n\nThis follow-up was designed after observing the first seed's cooldown scores. It uses E011's fresh trajectory without new training. Compare the long halfway blend with the short full average, both with mean age 125 updates. Primary prediction is a smaller loss for the long halfway blend by more than 0.001 BPB. The distinction was noticed on seed 42. Check it on seed 43.\n\nSecondary pair at mean age 62.5 compares the long quarter blend with the short halfway blend. Also measure the long three-quarter blend. Predict the long quarter will beat the long half on seed 43. Test a quadratic approximation to the loss along this segment by using its values at 0, 0.5 and 1 to predict loss at 0.25 and 0.75. Report absolute errors. Both windows include the endpoint. This diagnostic can rule out mean age alone but cannot distinguish variance reduction from learning-rate history or curvature."
+}

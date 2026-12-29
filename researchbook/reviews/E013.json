@@ -1,0 +1,8 @@
+{
+  "path": "experiments/E013.md",
+  "inputs": {
+    "L008": "science:8d4625afbe2fbb012246bb77c8de45ad4b707a13c28e3d964a6a8f0edda45bea",
+    "L009": "science:98867d5a8e3ffc42f4cfa0329c6c6f6a412fc75145ee09db698ae9267c238302"
+  },
+  "reason": "The rate exposure normalizes both estimators with the same discrete tail. Only the profile descriptor comes from L009. E013 shares the seed 43 trajectory and cannot add an independent replication."
+}

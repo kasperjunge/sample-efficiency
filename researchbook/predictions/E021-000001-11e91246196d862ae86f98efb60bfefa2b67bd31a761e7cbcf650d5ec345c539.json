@@ -1,0 +1,8 @@
+{
+  "experiment": "E021",
+  "goal": "G001",
+  "at": "2026-12-28T11:27:41.469577+00:00",
+  "previous": null,
+  "prediction": "Joint beats seed 43 fixed by over 0.003 BPB and saves on absent targets versus fixed despite costing on them versus disabled.",
+  "protocol": "depends_on:\n- F023\ngoal: G001\nid: E021\nliterature:\n- L013\n- L036\nquestions:\n- Q008\n# Seed 43 replication of joint suffix copying\n\nRepeat E020 from random initialization 43 with unchanged gate, optimizer, row order, schedule and validation. Compare the endpoint at step 3251 (105,960,372 bytes) with the archived E011 seed 43 decoder plus E019 fixed suffix. Require savings strictly above 0.003 BPB. Separately test positive savings on absent targets versus fixed, and a penalty there versus the joint decoder with gate disabled. Repeat short frozen calibration on 512 rows as a diagnostic only. No test access. E011 lacks prefix weights and storage permits one endpoint. This is independent initialization with shared data."
+}

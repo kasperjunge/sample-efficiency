@@ -1,0 +1,27 @@
+{
+  "path": "chapters/survey-architecture.md",
+  "inputs": {
+    "F008": "science:a81c90b0f1833cab38a92295b6a0d184e9fc9b4f793f6443e29b6ba7a339be87",
+    "F031": "science:6c5eb5d99df36b5f2579bb6501e0ca5624f271868210193fbbac967d6516c90e",
+    "L038": "science:db29359424e5912dff36bae1ac08837e2ce92fff4d4f09598b8e725ef7e3b152",
+    "L039": "science:7ec3a094ce5f69e852be9a0680d5d4aa8e0848650a652bd363368592b76213d0",
+    "L040": "science:db4dade362a5419dd61680deb413fd900494194a85447d9e3edc0be5ba0aa57a",
+    "L041": "science:3a7a732ac2eb6ba145424172d7a5942864f7dfd3f79b4ddde6a7c1fedcb670ef",
+    "L042": "science:b9e2f45a6f584f2e5f7da28349f4d107614ef164bfea80190a4b457226f9220f",
+    "L043": "science:f6c4049a8abb5b68ba554059fcc7771a65b367eda3c74f7b3caa88a6a0b1d21a",
+    "L044": "science:cd7d92dfe1678ea93bb51c0a00529d4de5fe71ee61f83ef543862992d23e843b",
+    "L045": "science:6e167d12624ea13033c92a5e7a4cdd4f2d75983198498bb82ffc664512061b76",
+    "L046": "science:c6318880c37f31da1f4317ded5c566b69eafa2f27508f5f54c91bc03afc6a4c9",
+    "L047": "science:85ac3baeef605ae586fcff59bc79fd99b292d0bd2aaa2541b526574c7c87edfe",
+    "L048": "science:cbf8bcd75abc1d6a64b94b71e40517288f02fa85e66d0c48499fec84c5059e9c",
+    "L049": "science:d281e21ba442afba09962ae457909035255cc8f4fa277eff1515f6310223f631",
+    "L050": "science:e27274c8ae43009c09ac0b9b00eebd4fad1faab8d1897091ec5b54b086ca76ea",
+    "L051": "science:8566314fd4cb8441c089d1908f03f2e63f7ad5631fc3994a523a3c40c52180ae",
+    "L052": "science:6a44aad502d201f98f047d696a41c8239a0d2e27b727e1b6002fd6fccdbf5cc3",
+    "L053": "science:27976958bf8e7cf283b81f7b5215e326635673f4aa2d1496a6766f2794630922",
+    "L054": "science:edb7be8bde9e6a46ff68d5151d7e997f8a24677608c30d39f78ffec091bdd9de",
+    "L055": "science:c5126b3e0755593687f9e58755abf674af5bfdacb126204d350245d28ae50556",
+    "L056": "science:18b35f904b6d2bb6c782dfa2e7f0486a5a8a6e0f43cf40fd483b0d66876fa14c"
+  },
+  "reason": "Checked model dimensions, training projections, cost arithmetic, optimizer endpoints versus elapsed time, negative convolution placements and forward versus backward rank interventions. Hardware transfer and overlap remain unmeasured."
+}

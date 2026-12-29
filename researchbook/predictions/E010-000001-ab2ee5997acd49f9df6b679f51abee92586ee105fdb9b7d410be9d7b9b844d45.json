@@ -1,0 +1,8 @@
+{
+  "experiment": "E010",
+  "goal": "G001",
+  "at": "2026-12-28T00:12:44.850384+00:00",
+  "previous": null,
+  "prediction": "On linear cooldown the long-window halfway blend will beat both raw and full averaging. Linear raw will beat the matched abrupt drop. Shortening the window will reduce the full-average penalty on cooldown but sacrifice some gain at constant rate.",
+  "protocol": "concepts:\n- C003\ndepends_on:\n- F010\n- F013\ngoal: G001\nhypotheses:\n- H005\n- H003\nid: E010\nliterature:\n- L004\nquestions:\n- Q005\n- Q003\n# Compare learning-rate paths and weight selection on the same prefix\n\nReuse step 2601 and train 650 updates in historical order, seed 42. Constant 0.0003, original linear cooldown and abrupt drop (324 full, one midpoint, 325 final-rate updates). Cooldown and drop end at 0.00003 with equal sums. Compare raw BPB on all 525 validation rows. The primary estimator comparison is the midpoint between the final and the FP32 average of six snapshots spaced 100 steps apart ending at 3251, versus each endpoint on the linear arm. The primary path comparison is raw linear versus raw abrupt. Report both signs even for small differences. Treat differences below 0.001 BPB as unresolved for practical ranking. One prefix, no seed inference.\n\nSecondary comparison uses six snapshots spaced 50 steps apart. Evaluate both averages and halfway blends on all three paths. Use the same MLX backend directly and keep the original forward scorer. Continuous trajectories replace restarts. Confirm first loss, training order, logged rates and the raw scores against previous paired runs where possible. Do not select a coefficient using the validation scores. The test split stays untouched."
+}

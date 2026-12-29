@@ -1,0 +1,13 @@
+{
+  "experiment": "E028",
+  "goal": "G001",
+  "at": "2026-12-28T21:52:31.668996+00:00",
+  "previous": "e86b79c5639be58c961f26d7f054be13f1248d92a202d5fed19d2a77ab6bc7ad",
+  "outcome": "Both arms exceeded 70% and passed the absolute tolerance, contrary to the predicted miss. Neither beat 1.278. Stop before broader literature.",
+  "evidence": [
+    "EV033"
+  ],
+  "inputs": {
+    "EV033": "science:ef87a9e22d24c09088517ba86dd623a19ebfce85e9d4a244c60d12c0a70e6ca6"
+  }
+}

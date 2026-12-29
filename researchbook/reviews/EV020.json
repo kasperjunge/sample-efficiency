@@ -1,0 +1,11 @@
+{
+  "path": "evidence/EV020.md",
+  "inputs": {
+    "E016": "science:0c235d195792c972873441b060692c4a9eddd596612656077cbf224305898ef4",
+    "artifact:results/E011-weights.sha256": "591d8ba3cbb64e9b437254873bf7f68789925bbf98c0ce8511924c4f1c0bac91",
+    "artifact:experiments/schedule/distance.py": "b50f83a6400b5437221d6372ac7b0e33a35c32bcc939530409e7970d7578c5b3",
+    "artifact:results/E016.jsonl": "3b2929d69ef568b1396fe2bd3c66ab6296dca4d353ffe760d320256883dde30c",
+    "artifact:results/E013-summary.json": "3e8dff1fb52a04b718f2d91ce4bd3f2a594fd649cbd5876a0e30acf61ad77926"
+  },
+  "reason": "Checked stored hashes, matched norm tolerance and identical target count. The norm is measured before the scorer converts to BF16."
+}

@@ -1,0 +1,8 @@
+{
+  "experiment": "E013",
+  "goal": "G001",
+  "at": "2026-12-28T00:23:41.965627+00:00",
+  "previous": null,
+  "prediction": "After matching cumulative rate exposure, the long blend beats the short full average by more than 0.001 BPB and wins on a majority of validation rows.",
+  "protocol": "goal: G001\nhypotheses:\n- H006\nid: E013\nliterature:\n- L008\n- L009\nquestions:\n- Q006\n# Match the average sum of subsequent learning rates\n\nOn seed 43 only, define a checkpoint's exposure as the sum of all learning rates applied after it through step 3251. Use the actual discrete linear schedule. Choose the coefficient of the long average so its blend with the endpoint has exactly the short full average's mean exposure. This coefficient is fixed by the schedule alone. It is approximately 0.3203. Compare it with the short full average, and include the equal-age long half blend as a control. Report profile widths in updates, measured BPB, fraction of rows improved and sensitivity to omitting any one contiguous group of 25 validation rows. Check both repeated scores against the primary scorer to 0.00001 BPB.\n\nPredict that matching exposure will still leave more than 0.001 BPB in favor of the long blend and that it wins on more than half of rows. This tests sufficiency of one summary statistic within this family of estimators. Adam's preconditioning, gradient direction, snapshot spacing and the mass on final weights all remain possible explanations. Rows and adjacent groups can come from the same article. Treat the omissions as sensitivity checks only. Run after E011 and E012 if at least 60 seconds remain for scoring before the cutoff."
+}

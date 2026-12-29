@@ -1,0 +1,12 @@
+{
+  "path": "evidence/EV025.md",
+  "inputs": {
+    "E020": "science:a7ccaebbd71a2f42317a507de372b425c0176b84ffad0779dcaa57918b32747e",
+    "artifact:results/E020.json": "ef0c6bfb90735f1ae085eff7999068af733ce21665cd9486fa3105f576bdc5c9",
+    "artifact:experiments/schedule/build_gate.py": "c02d3cb1f425d6556cdd7d625f13361685bf094f1b2fbdfe3ada9c02a54781f7",
+    "artifact:experiments/schedule/gate.cpp": "3a802c6f5622ad99db0e0e6db6014afe7397fcdb5a2b703322b92358985987df",
+    "artifact:results/E020.log": "351c1d78db1c9d93d937567767297b30e35f17c3bbbb950780141e23292194d5",
+    "artifact:experiments/schedule/gate_eval.py": "8fb9aab1a9b452d581a6e50da1c6fa08df38146b69ee5a708adf3614fd410706"
+  },
+  "reason": "Verified default seed 42 code path retained. Generated backends differ only in seed. Replica skips prefix save and reads E011."
+}

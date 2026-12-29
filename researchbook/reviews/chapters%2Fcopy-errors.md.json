@@ -1,0 +1,9 @@
+{
+  "path": "chapters/copy-errors.md",
+  "inputs": {
+    "F026": "science:53a9b75eb357e1e8455d5cd6696c070a1651a4f3f228f2cfc4a13675aff00109",
+    "F027": "science:08ffcf58403dbc46191a544eb91fc45c9c7b06813e8118ff015d8b62669bcc67",
+    "F028": "science:5e4eda1d5239cb338dd1a3b80ee8982405f74aba12348fbac39e7528abb8daa2"
+  },
+  "reason": "Checked paired evidence and one-seed scope."
+}

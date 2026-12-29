@@ -1,0 +1,13 @@
+{
+  "path": "findings/F020.md",
+  "inputs": {
+    "A002": "science:e89de2140b5b1f483ec4ad25fcda1de165e0907abed1c029f3e317cbf57f609c",
+    "A003": "science:e74fd56639b2991506f4549e72cae400b92ea2a896d5ced3b892791020fd8293",
+    "EV021": "science:09951978715236e59d260d384cfe726dffb10d2065666f7d4133ae081c035b14",
+    "EV022": "science:85f4ca4e2a95c95a4c7d3b6e8a86caa3ac3cd4d3da3a51d919cf71a21870d4ea",
+    "L010": "science:a5c0783fe0efa8e8a647f30b94b2eb2f3b191525f8051512a362109a078d2159",
+    "T001": "science:f8235d95868ba46445e668d41414f9abc81e252bfacd333010b4e20bf09014a5",
+    "T002": "science:c4b1534fdf1284cf1f33c3b6ad08001e2fa4042f9a7f8f048844c901eb3b9786"
+  },
+  "reason": "EV021 and EV022 establish the paired gains on seeds 42 and 44. A003 documents the controlled repeat. Replication applies to the ordering under a fixed data order."
+}

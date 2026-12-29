@@ -1,0 +1,8 @@
+{
+  "path": "experiments/E014.md",
+  "inputs": {
+    "E010": "science:750e8c56578e885a2d3effda6d665ff396a9751d0d917182a106a286384709b7",
+    "L010": "science:a5c0783fe0efa8e8a647f30b94b2eb2f3b191525f8051512a362109a078d2159"
+  },
+  "reason": "Raw NLL for both arms is present. The published low-rate caveat motivates a separate exponent sensitivity check. All comparisons here are retrospective."
+}

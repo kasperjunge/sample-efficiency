@@ -1,0 +1,59 @@
+{
+  "id": "S014",
+  "goal": "G001",
+  "authority": "Kasper authorized consolidation only, K replication and constant 0.4. Safety cutoff for three serial students.",
+  "started": "2026-12-28T20:02:28.941342+00:00",
+  "deadline": "2026-12-28T22:17:28.941342+00:00",
+  "stop_if": "Finish consolidation checks and document proposed searches. Stop before any broader literature investigation.",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 2045.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T20:02:29.101289+00:00",
+      "used": {
+        "disk_mib": 2041.0
+      },
+      "reserved": {
+        "disk_mib": 6.0
+      },
+      "note": "In-memory checkpoints. Float32 validation losses. No downloads.",
+      "running": []
+    },
+    {
+      "at": "2026-12-28T20:29:57.887551+00:00",
+      "used": {
+        "disk_mib": 2042.0
+      },
+      "reserved": {
+        "disk_mib": 5.0
+      },
+      "note": "17 MiB external Git object growth. Exclude .git metadata only, count all working files including .venv. Total including .git 2058 MiB. No history changes.",
+      "running": [
+        "E028"
+      ]
+    },
+    {
+      "at": "2026-12-28T21:52:30.899948+00:00",
+      "used": {
+        "disk_mib": 2045.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "2093004 KiB working files including environment, 19684 KiB Git metadata separately. All jobs complete.",
+      "running": [
+        "E028"
+      ]
+    }
+  ],
+  "stopped": "2026-12-28T21:52:51.347205+00:00",
+  "reason": "Consolidation complete. Requested pause before exploration.",
+  "alternatives": "No further research before handoff."
+}

@@ -1,0 +1,9 @@
+{
+  "path": "experiments/E021.md",
+  "inputs": {
+    "F023": "science:0873f14c1ee1a6cb85eb53aede5546727a16406038ad8133e9e5bb82492f179c",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L036": "science:0cae53d01c0d178eb74297c68ef44bcca12b7eb215e4d5389bf2046ce1ad4fd9"
+  },
+  "reason": "Reproduce F023 at the matched endpoint."
+}

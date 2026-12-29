@@ -1,0 +1,44 @@
+{
+  "id": "S007",
+  "goal": "G001",
+  "authority": "Kasper requested one independent replication. One hour safety cutoff.",
+  "started": "2026-12-28T11:27:27.112759+00:00",
+  "deadline": "2026-12-28T12:27:27.112759+00:00",
+  "stop_if": "Complete E021 and verification or reach limits",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 2024.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T11:27:27.226797+00:00",
+      "used": {
+        "disk_mib": 1973.0
+      },
+      "reserved": {
+        "disk_mib": 60.0
+      },
+      "note": "Keep only seed 43 endpoint in .runs/E021",
+      "running": []
+    },
+    {
+      "at": "2026-12-28T12:01:51.511311+00:00",
+      "used": {
+        "disk_mib": 2024.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "Seed 43 endpoint saved and verified.",
+      "running": []
+    }
+  ],
+  "stopped": "2026-12-28T12:01:51.635725+00:00",
+  "reason": "One requested replication complete",
+  "alternatives": "Additional calibration and training outside this replication"
+}

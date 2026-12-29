@@ -1,0 +1,10 @@
+{
+  "path": "evidence/EV010.md",
+  "inputs": {
+    "E006": "science:e112987ff2a128b7469d90f7abb0ff53fd655df54b664a85ef5a2db3f8903390",
+    "artifact:experiments/schedule/fork.py": "21fd49e1a0cd7433a659e24b03d5a054017f574d015c6082b78292f93f36a21b",
+    "artifact:results/E005-fork.log": "dbd1aa604c6375972cb6e45bfb9f58f8e6a276d8a2b1c3cedb45c4073aa18188",
+    "artifact:results/E005-summary.json": "49d72a3e4927232c7579916c35cf02fb8c1d0f1b97b2a376a9f952ff30c84832"
+  },
+  "reason": "Snapshot driver and fork log match the manifest. The audited averaging contrasts are unchanged."
+}

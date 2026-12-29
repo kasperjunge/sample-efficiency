@@ -1,0 +1,9 @@
+{
+  "path": "experiments/E030.md",
+  "inputs": {
+    "F008": "science:a81c90b0f1833cab38a92295b6a0d184e9fc9b4f793f6443e29b6ba7a339be87",
+    "F020": "science:e84fb1d63095d0f99bc32647f1e6aa7494e014857bfc57e9d1c2720d04475f4d",
+    "F021": "science:4cce97761bafcd2d29ad9fc62205165b2fc066f06ba0dd0ddca604d0323a4d0d"
+  },
+  "reason": "Checked E005 moment and step format, schedule signs and E018 matched index lists. Scope is imported-state continuation."
+}

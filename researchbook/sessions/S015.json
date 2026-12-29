@@ -1,0 +1,30 @@
+{
+  "id": "S015",
+  "goal": "G001",
+  "authority": "Kasper requested the PyTorch implementation and replication, then granted broad discretion in response to the M4 budget question. Locally capped at the offered 12 hours and 6 GiB total.",
+  "started": "2026-12-28T22:58:01.539429+00:00",
+  "deadline": "2026-12-29T10:58:01.539429+00:00",
+  "stop_if": "Verification complete, budget exhausted, training or data integrity failure, or user requests stop. One local M4 training job at a time. No test access.",
+  "limits": {
+    "disk_mib": 6144.0
+  },
+  "used": {
+    "disk_mib": 2700.0
+  },
+  "reserved": {
+    "disk_mib": 470.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T22:58:13.482034+00:00",
+      "used": {
+        "disk_mib": 2700.0
+      },
+      "reserved": {
+        "disk_mib": 470.0
+      },
+      "note": "Matched native A and B pairs on seeds 42 and 43 with archived FP32 endpoints. See experiments/torch_port/protocol.md and results/torch-native-pairs.",
+      "running": []
+    }
+  ]
+}

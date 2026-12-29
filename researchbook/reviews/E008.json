@@ -1,0 +1,7 @@
+{
+  "path": "experiments/E008.md",
+  "inputs": {
+    "E005": "science:f5dbc7868a7b90a9861e8513645c29b160fe25787a77b061fd1e2212b66a96c8"
+  },
+  "reason": "E005 retained the original prefix. E008 uses the same discrete update interval."
+}

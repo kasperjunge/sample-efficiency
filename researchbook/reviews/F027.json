@@ -1,0 +1,10 @@
+{
+  "path": "findings/F027.md",
+  "inputs": {
+    "EV028": "science:5f4ebeeac411a966aaeb958aaba1d54fba0a40f36ebd8176e5d4b158c4010b23",
+    "EV029": "science:ea0e92adac4c11f7e3d4dee41924fcd662362620be5363911973a83ce2d7ebfd",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L036": "science:0cae53d01c0d178eb74297c68ef44bcca12b7eb215e4d5389bf2046ce1ad4fd9"
+  },
+  "reason": "Distinguished sufficiency in this intervention from necessity in B."
+}

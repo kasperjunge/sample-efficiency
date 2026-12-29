@@ -1,0 +1,11 @@
+{
+  "path": "experiments/E018.md",
+  "inputs": {
+    "F005": "science:aa03db9364e9a9ba0574eeba6ca85bb10f1754408041848c2294601ab41ab2ab",
+    "F007": "science:9fb5705871be20b8546d3321ef1e01f31a589e07704a0d2765b180627f26c658",
+    "F020": "science:e84fb1d63095d0f99bc32647f1e6aa7494e014857bfc57e9d1c2720d04475f4d",
+    "L005": "science:f20ebdf494596950823deb30001d5434dbf1e65b1c0e95aade835d0ca6c4bf18",
+    "L011": "science:ea229f223f98999e84966a64c18f28e9283e88ffa21f709e56ac4868321ddede"
+  },
+  "reason": "Recorded the method passages consulted before launch. The interleaved design has different timing and concentration. The E018 protocol and forecast remain unchanged."
+}

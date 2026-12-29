@@ -1,0 +1,13 @@
+{
+  "experiment": "E027",
+  "goal": "G001",
+  "at": "2026-12-28T19:37:09.934208+00:00",
+  "previous": "e1bcb17c9a53f2677bc2795d3090fa3708d117457f26d7b94ad3ca340750aab5",
+  "outcome": "R lost as predicted, replicating E026. K mixed, retaining 87.52% but exceeding the absolute tolerance. Forecast of a loss for K rejected. R seen recovery did not replicate.",
+  "evidence": [
+    "EV032"
+  ],
+  "inputs": {
+    "EV032": "science:4779e715f69633a497d61455fec9b5754ed68f74a03b732cb3931d5d37dbc9f0"
+  }
+}

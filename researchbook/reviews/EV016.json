@@ -1,0 +1,14 @@
+{
+  "path": "evidence/EV016.md",
+  "inputs": {
+    "E011": "science:583e95f0e853bacf8f84503b8e9fb722a662c7b2f846a46b3957c288b9562ff9",
+    "artifact:experiments/schedule/fresh.sh": "32f610bcb91a96670f5da54e882c01fd954b619736c7b35389f3cfa89dfd0cc8",
+    "artifact:results/E011-cooldown.log": "9c8b70abb68e8be486ea83dd330b793efc257e62901f23ee380e7c2aa785e45f",
+    "artifact:experiments/schedule/blend_audit.py": "8b3d193ab0db76e22b8936834aebba44d10dd9ff6b6523bebeeb22bd6c7adc75",
+    "artifact:results/E011.jsonl": "604eabfffe2b74caa187639a2d76593a7fdf006804cd8adb193bea5cea236048",
+    "artifact:results/E011-summary.json": "636ad9b58e9238d9c40127d5257bd18484472720a9195572f0b4cd498209befc",
+    "artifact:experiments/schedule/blend.py": "2e74d80994185732c584de2680fe2e69356a1d91b0a5edf7210590f2e7af0cd2",
+    "artifact:results/E011-weights.sha256": "591d8ba3cbb64e9b437254873bf7f68789925bbf98c0ce8511924c4f1c0bac91"
+  },
+  "reason": "Confirmed a fresh start, changed initial loss and all 3251 scheduled updates. The signed long blend difference is unfavorable on this seed."
+}

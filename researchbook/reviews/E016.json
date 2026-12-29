@@ -1,0 +1,7 @@
+{
+  "path": "experiments/E016.md",
+  "inputs": {
+    "F017": "science:1c00f1071065af97d1dac472372a36d61f04fc7cdd3a096f21555d09b8f9a7d6"
+  },
+  "reason": "The age and exposure tests leave distance unresolved. The new label preserves seed 43 as the sole distance trajectory."
+}

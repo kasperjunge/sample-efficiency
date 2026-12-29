@@ -1,0 +1,15 @@
+{
+  "path": "questions/Q010.md",
+  "inputs": {
+    "F024": "science:d9f56162712e9b5277a05b6f8635c5389739a0178f2c6391db21be7df0d1034c",
+    "F031": "science:6c5eb5d99df36b5f2579bb6501e0ca5624f271868210193fbbac967d6516c90e",
+    "L038": "science:db29359424e5912dff36bae1ac08837e2ce92fff4d4f09598b8e725ef7e3b152",
+    "L039": "science:7ec3a094ce5f69e852be9a0680d5d4aa8e0848650a652bd363368592b76213d0",
+    "L040": "science:db4dade362a5419dd61680deb413fd900494194a85447d9e3edc0be5ba0aa57a",
+    "L041": "science:3a7a732ac2eb6ba145424172d7a5942864f7dfd3f79b4ddde6a7c1fedcb670ef",
+    "L044": "science:cd7d92dfe1678ea93bb51c0a00529d4de5fe71ee61f83ef543862992d23e843b",
+    "L048": "science:cbf8bcd75abc1d6a64b94b71e40517288f02fa85e66d0c48499fec84c5059e9c",
+    "L049": "science:d281e21ba442afba09962ae457909035255cc8f4fa277eff1515f6310223f631"
+  },
+  "reason": "F024 and F031 distinguish overall BPB from a conditional gain. L038\u2013L041 and L044 motivate the optimizer contrast, and L048\u2013L049 limit what it can establish about gradients."
+}

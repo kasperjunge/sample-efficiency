@@ -1,0 +1,7 @@
+{
+  "path": "findings/F001.md",
+  "inputs": {
+    "EV001": "science:1d651f3d9b6fcfffe06c05505d43dca5627a7035b3e76cedc6a8a19c63c49c72"
+  },
+  "reason": "The verified cumulative byte count is below the cap at 3251 and above at 3252. No interpolation used."
+}

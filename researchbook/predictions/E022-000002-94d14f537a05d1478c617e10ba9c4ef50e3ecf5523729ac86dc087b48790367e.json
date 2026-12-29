@@ -1,0 +1,13 @@
+{
+  "experiment": "E022",
+  "goal": "G001",
+  "at": "2026-12-28T12:29:18.424496+00:00",
+  "previous": "1642b79dc0a12a8caf90ab252189b48ef13b38be1f7ca954337181355c8d5d83",
+  "outcome": "Both nonlinear gates beat short calibration. Joint still led by 0.007902 and 0.014341 BPB over nonlinear and more over linear.",
+  "evidence": [
+    "EV027"
+  ],
+  "inputs": {
+    "EV027": "science:dcc2d0d78a6e6af62842ca4894d23030783539e3b25abbba4427eb076a1e68dc"
+  }
+}

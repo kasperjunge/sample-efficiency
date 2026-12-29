@@ -1,0 +1,21 @@
+{
+  "path": "evidence/EV033.md",
+  "inputs": {
+    "E028": "science:33cf5e6af9e94d68d9140338042489d4c847e17082d8fd8bc4655ecc5cd70ead",
+    "artifact:experiments/schedule/weighted.py": "69535aab478c1986759deff1efe9c3cff003ac862d1396089fc42d841f5c52f9",
+    "artifact:results/E028-C.log": "3e0054f7105ea749859e804f48e073e797a35269b31805beddc1131440ed4ddc",
+    "artifact:results/E028-K.log": "0caa174a99934b9d2a5e72d2dd8b79a7361d16f9354f60f5c2601b7cb2e771c1",
+    "artifact:results/E028-U.log": "07643e883a016fc6a13a0fe0aabd3b5a98ef4a89cb5f68bd472adad866ed159e",
+    "artifact:experiments/schedule/passage_checks.py": "45e977b202ab4c0329946f7bbbb2aabb10249cf9a3c8b303afd0344e7ecb7d17",
+    "artifact:results/E028.json": "9284ebc1ece27781086734c9ae5558b46b9d3ef7104e068d118ba7fba0d08bd9",
+    "artifact:results/E028-summary.json": "e9c2810ef359f9c369aa9d2b7e9ac6d8d26ac1ff30934b66119037f11c58a385",
+    "artifact:experiments/schedule/assignment_summary.py": "7c7c582de640804387256f7341be3ddb2ce024cf227f5365c96f0b52d348944d",
+    "artifact:results/E028-C.npy": "4967030e67daf79d3fe85578b3fcd3af62157e5f6e4cad203b53a0fc315ba4a2",
+    "artifact:results/E028-K.npy": "fb7b2a225f9beb4085d23f0c6619ac3270c0549c45530cb56014bba3f201aeff",
+    "artifact:results/E028-U.npy": "fd596c0b298084909a56fb453af647fe7d0808bcf8c43057c522249ae329a902",
+    "artifact:results/E023.json": "700dd32d74d17cae9c36bd71121c6037c538bdcc59d8eb324705a1d6c0ee2e56",
+    "artifact:results/E024.json": "708c1a01dd68a153e8d37dfd041b666b0f771dc401721c2e3125d2957fae8019",
+    "artifact:results/E020.json": "ef0c6bfb90735f1ae085eff7999068af733ce21665cd9486fa3105f576bdc5c9"
+  },
+  "reason": "Reconstructed every U weight independently, checked saved losses, overhead, criteria and denominators."
+}

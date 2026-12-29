@@ -1,0 +1,8 @@
+{
+  "experiment": "E031",
+  "goal": "G001",
+  "at": "2026-12-28T22:59:16.742850+00:00",
+  "previous": null,
+  "prediction": "B beats both fully fitted frozen gates by over 0.003 BPB. C beats A and D by over 0.001 on absent identity while losing overall raw to A. If evaluated, K and U retain at least 70 percent of the single-C identity gain and R retains at most 30 percent, conditional on C beating A by over 0.001.",
+  "protocol": "depends_on:\n- F025\n- F027\n- F030\n- F031\ngoal: G001\nid: E031\nquestions:\n- Q008\n# Recheck frozen gates and selective weighting against the PyTorch baseline\n\nTrain linear and residual tanh frozen gates on the new PyTorch A42 model for 3,251 batches. Contrast against joint training at identical validation rows. Use this extra pass only for diagnostics. Train C with the fitted nonlinear teacher, then D with those detached weights permuted within each batch. Prioritize K, R, U and seed 43 calibration as remaining time allows. Use native matched seed, original order and sizes. Compare raw, fixed, absent identity and seen contributions. A single C run permits descriptive retention comparisons only, without the original two-C estimate of drift. No test. Charge teacher exposure separately. State missing arms explicitly."
+}

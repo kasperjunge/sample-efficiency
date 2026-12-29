@@ -1,0 +1,46 @@
+{
+  "id": "S010",
+  "goal": "G001",
+  "authority": "Kasper requested both full C and shuffled D runs. Safety cutoff for the pair.",
+  "started": "2026-12-28T13:23:22.009475+00:00",
+  "deadline": "2026-12-28T15:03:22.009475+00:00",
+  "stop_if": "Complete both models and verification or hit resource limit.",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 2025.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T13:23:22.130126+00:00",
+      "used": {
+        "disk_mib": 2024.0
+      },
+      "reserved": {
+        "disk_mib": 10.0
+      },
+      "note": "Stream parameters and weights in RAM. Retain metrics only.",
+      "running": []
+    },
+    {
+      "at": "2026-12-28T14:40:41.643206+00:00",
+      "used": {
+        "disk_mib": 2025.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "Both serial runs and validation complete. No retained checkpoints.",
+      "running": [
+        "E024"
+      ]
+    }
+  ],
+  "stopped": "2026-12-28T14:41:04.537952+00:00",
+  "reason": "Requested pair and evaluation complete",
+  "alternatives": "Replication requires a separate pair of runs"
+}

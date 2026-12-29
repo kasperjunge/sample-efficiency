@@ -1,0 +1,8 @@
+{
+  "path": "hypotheses/H005.md",
+  "inputs": {
+    "C003": "science:903d06784e3ca528b1ed4b43ba3fd1124c6dcf979dc22316ef6be0a392ffc3a3",
+    "L004": "science:3910630679328566f877017d5a670bcfb04ed3d95e4743f3b6a3536a23b3b1aa"
+  },
+  "reason": "The midpoint was chosen as an exploratory transfer test, without assuming the published optimum transfers."
+}

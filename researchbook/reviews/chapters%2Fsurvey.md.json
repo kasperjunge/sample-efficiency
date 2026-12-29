@@ -1,0 +1,22 @@
+{
+  "path": "chapters/survey.md",
+  "inputs": {
+    "F021": "science:4cce97761bafcd2d29ad9fc62205165b2fc066f06ba0dd0ddca604d0323a4d0d",
+    "F024": "science:d9f56162712e9b5277a05b6f8635c5389739a0178f2c6391db21be7df0d1034c",
+    "F026": "science:53a9b75eb357e1e8455d5cd6696c070a1651a4f3f228f2cfc4a13675aff00109",
+    "F031": "science:6c5eb5d99df36b5f2579bb6501e0ca5624f271868210193fbbac967d6516c90e",
+    "L039": "science:7ec3a094ce5f69e852be9a0680d5d4aa8e0848650a652bd363368592b76213d0",
+    "L045": "science:6e167d12624ea13033c92a5e7a4cdd4f2d75983198498bb82ffc664512061b76",
+    "L046": "science:c6318880c37f31da1f4317ded5c566b69eafa2f27508f5f54c91bc03afc6a4c9",
+    "L049": "science:d281e21ba442afba09962ae457909035255cc8f4fa277eff1515f6310223f631",
+    "L103": "science:269352f8f12c3c7457452627f9bc0739ca0631898e0dcf4d0e02ceb538270701",
+    "L107": "science:fc2e38f97b184fc07e224a1d6e841ec0894059b6c2b547744fefb709d436c0e8",
+    "L121": "science:387516d233cebfdea6fcfce36a45c74c205bc617548fe8f0982bea7de32e90a4",
+    "L122": "science:43410e897e74c167b826d24b2adcc250bd58b5e9f288292ac369ef727eb2bd45",
+    "L124": "science:0575f5fe7e51b1fd58db80973954bcfa72c504a4f78f0a89e7e183acd01e6f8d",
+    "L125": "science:574eb5472cc51e4fcc9cf9d4deb97ab3a41f297003445fbde7279d0e2224218b",
+    "L126": "science:4ca3bad5204d0d71946c08ab299d4d00651119d53305b04cc269b5649b780b73",
+    "L141": "science:cb03647ef45871afec630e234e3bcdf0be8c9ea452b4d80495641c70380a2a18"
+  },
+  "reason": "Cross-checked the 56 new records, paired baselines, rounded BPB gaps and thresholds. The shortlist separates exposure, optimizer arithmetic, timing, controls, subgroup diagnostics and actual threshold crossings."
+}

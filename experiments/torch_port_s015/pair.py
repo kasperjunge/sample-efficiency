@@ -1,0 +1,100 @@
+"""Run full A and B pairs serially, enforcing one wall-clock allowance."""
+
+import argparse
+import json
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+
+def compare(seed, plain, joint):
+    for result, arm in [(plain, "A"), (joint, "B")]:
+        assert result["config"]["arm"] == arm and result["config"]["seed"] == seed
+        assert (
+            result["targets"] == 26632192
+            and result["updates"][-1]["bytes"] == 105960372
+        )
+        assert (
+            len(result["updates"]) == 3251 and result["config"]["schedule"] == "linear"
+        )
+        assert result["config"]["tail"] == "original" and not result["config"]["prefix"]
+    for k in ["device", "dtype", "mlx_init", "data"]:
+        assert plain["config"][k] == joint["config"][k]
+    ref_path = Path("results") / ("E020.json" if seed == 42 else "E021.json")
+    ref = json.loads(ref_path.read_text())["steps"]["3251"]
+    scores = {
+        "raw": plain["validation"]["raw"],
+        "fixed": plain["validation"]["fixed"],
+        "joint": joint["validation"]["joint"],
+    }
+    delta = {k: v - ref[k] for k, v in scores.items()}
+    gain = scores["fixed"] - scores["joint"]
+    return {
+        "seed": seed,
+        "bpb": scores,
+        "delta_from_mlx": delta,
+        "joint_gain": gain,
+        "direction_replicated": gain > 0.003,
+        "close_endpoints": all(abs(x) <= 0.003 for x in delta.values()),
+    }
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--device", required=True)
+    p.add_argument("--seconds", type=int, required=True)
+    p.add_argument("--directory", type=Path, required=True)
+    p.add_argument("--seeds", type=int, nargs="+", choices=[42, 43], default=[42, 43])
+    p.add_argument("--data", type=Path, default=Path(".runs/E005"))
+    p.add_argument("--mlx-init", action="store_true")
+    p.add_argument("--save", action="store_true")
+    args = p.parse_args()
+    if args.seconds <= 0 or len(set(args.seeds)) != len(args.seeds):
+        p.error("supply a positive time allowance and distinct seeds")
+    args.directory.mkdir(parents=True, exist_ok=False)
+    deadline = time.monotonic() + args.seconds
+    for seed in args.seeds:
+        pair = []
+        for arm in "AB":
+            path = args.directory / f"{arm}{seed}.json"
+            remaining = int(deadline - time.monotonic())
+            if remaining <= 0:
+                raise TimeoutError("pair budget exhausted")
+            command = [
+                sys.executable,
+                str(Path(__file__).with_name("train.py")),
+                "--device",
+                args.device,
+                "--data",
+                str(args.data),
+                "--seed",
+                str(seed),
+                "--arm",
+                arm,
+                "--seconds",
+                str(remaining),
+                "--output",
+                str(path),
+            ]
+            if args.mlx_init:
+                command.append("--mlx-init")
+            if args.save:
+                command.extend(["--save", str(path.with_suffix(".pt"))])
+            with path.with_suffix(".log").open("x") as out:
+                subprocess.run(
+                    command,
+                    stdout=out,
+                    stderr=subprocess.STDOUT,
+                    check=True,
+                    timeout=remaining,
+                )
+            pair.append(json.loads(path.read_text()))
+        comparison = compare(seed, *pair)
+        with (args.directory / f"pair-{seed}.json").open("x") as out:
+            json.dump(comparison, out, indent=2, allow_nan=False)
+        print(comparison, flush=True)
+
+
+if __name__ == "__main__":
+    main()

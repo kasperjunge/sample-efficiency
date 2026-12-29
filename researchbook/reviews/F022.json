@@ -1,0 +1,10 @@
+{
+  "path": "findings/F022.md",
+  "inputs": {
+    "EV024": "science:b6ac01cb9f54fb191fe3a006f55140a3c80952e9698e8e321c1d52e8b50d6328",
+    "L012": "science:40d5a39ae4c30deeebf2fc7166facd587ace84b037c022042bfaf79d1a6eb4aa",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L036": "science:0cae53d01c0d178eb74297c68ef44bcca12b7eb215e4d5389bf2046ce1ad4fd9"
+  },
+  "reason": "The signed ledger and both shuffled contrasts support a readout gain. The two seeds share validation text, and neither model was retrained."
+}

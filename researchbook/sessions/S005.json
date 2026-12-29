@@ -1,0 +1,44 @@
+{
+  "id": "S005",
+  "goal": "G001",
+  "authority": "Kasper requested the frozen copying experiment. Safety cutoff for evaluation and audit.",
+  "started": "2026-12-28T10:22:13.533916+00:00",
+  "deadline": "2026-12-28T10:37:13.533916+00:00",
+  "stop_if": "Stop after E019, on request, or at resource limit. No training.",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 1870.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T10:22:26.986398+00:00",
+      "used": {
+        "disk_mib": 1865.0
+      },
+      "reserved": {
+        "disk_mib": 35.0
+      },
+      "note": "E019 validation only. Retain per-token losses and copy probabilities for independent audit.",
+      "running": []
+    },
+    {
+      "at": "2026-12-28T10:24:37.543877+00:00",
+      "used": {
+        "disk_mib": 1870.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "E019 validation and independent audits finished.",
+      "running": []
+    }
+  ],
+  "stopped": "2026-12-28T10:24:37.656240+00:00",
+  "reason": "Completed and verified the requested frozen copying experiment.",
+  "alternatives": "Joint training is a separate experiment requiring a new budget."
+}

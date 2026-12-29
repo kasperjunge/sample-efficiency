@@ -1,0 +1,8 @@
+{
+  "path": "findings/F003.md",
+  "inputs": {
+    "EV003": "science:1dc669e86bbf72e69cd2ef2b3e4c48d10b9a3bc06f6ad9043b5188f991eb9649",
+    "EV004": "science:6f127411edcbbd06cb3bce91083e1f28049c98bbb504fd9d5fb1f8f2e54fea3f"
+  },
+  "reason": "The two exposure patterns differ and the source records preserve the limits of the comparison."
+}

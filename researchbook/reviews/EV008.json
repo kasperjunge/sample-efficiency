@@ -1,0 +1,7 @@
+{
+  "path": "evidence/EV008.md",
+  "inputs": {
+    "L003": "science:e2e9e2bc1f10fb77c24f991febb028e972c9a7c8bb2f8566288bbafa2ca8555e"
+  },
+  "reason": "The source and Figure 10 support reuse of prefixes and a residual gap after averaging."
+}

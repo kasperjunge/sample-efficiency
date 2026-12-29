@@ -1,0 +1,7 @@
+{
+  "path": "questions/Q005.md",
+  "inputs": {
+    "C003": "science:903d06784e3ca528b1ed4b43ba3fd1124c6dcf979dc22316ef6be0a392ffc3a3"
+  },
+  "reason": "The weighted combination is defined on parameters and can be evaluated within a single new trajectory."
+}

@@ -1,0 +1,11 @@
+{
+  "path": "questions/Q008.md",
+  "inputs": {
+    "F020": "science:e84fb1d63095d0f99bc32647f1e6aa7494e014857bfc57e9d1c2720d04475f4d",
+    "L012": "science:40d5a39ae4c30deeebf2fc7166facd587ace84b037c022042bfaf79d1a6eb4aa",
+    "L013": "science:613f566b7ecbc086c1ab4ca14391f5316179f6cbe724a85ddd92d9aa8c0c6e2f",
+    "L014": "science:39ea742d0919b67ba831f0dfb5993122e1f3c9a2eb507724ea8a7aeb807ab2c2",
+    "L015": "science:9874427d052709553afd53f4ac5b1681023648d0609e3c2a268551f7393b526f"
+  },
+  "reason": "The pointer, cache and abstraction results motivate distinct readout, training and transfer comparisons. The earlier linear schedule remains fixed."
+}

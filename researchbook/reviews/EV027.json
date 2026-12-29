@@ -1,0 +1,15 @@
+{
+  "path": "evidence/EV027.md",
+  "inputs": {
+    "E022": "science:2ae819aef6d172cd1e57f65b5c6e665dc259bb0bad4c4cf33e90685adaa5e493",
+    "artifact:experiments/schedule/frozen_gate.py": "8e8d9643eddcf4641d24c8b8d6d3be6c90fc04a0bf0b2e50cbf6f45a8e3c149c",
+    "artifact:results/E022.log": "9be8d43f508b06f13bf83955f7509427f87b083146c2c70f39a8b3d218d31172",
+    "artifact:results/E022-42.json": "c29633780fb64458f415a81d94ea2119a6c7edf320b48ecd2aad2fa8d880b52f",
+    "artifact:results/E022-43.json": "797928ef094e6a63d313224da4d123893b60b21031233be96f7b7017d6e97007",
+    "artifact:results/E022-42.npz": "4b5dc53e9932e4b3519c0bdc7293f09cf4e638f79f89cec10c12f1e301b035a8",
+    "artifact:results/E022-43.npz": "b0e34ab23fe19a90c9cabc3709cd0daa7c2c1004ba8d210af477dc9f1a1f60a2",
+    "artifact:results/E020.json": "ef0c6bfb90735f1ae085eff7999068af733ce21665cd9486fa3105f576bdc5c9",
+    "artifact:results/E021.json": "ed29873f752a7e52e4918648c55a9dd39769fcc9d779db970e0d4525bcc62937"
+  },
+  "reason": "Checked paired raw scores, 32-step reproduction, fitted weights and decomposition."
+}

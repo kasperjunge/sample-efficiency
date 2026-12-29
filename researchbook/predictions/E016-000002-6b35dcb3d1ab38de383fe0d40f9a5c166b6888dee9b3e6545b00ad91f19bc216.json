@@ -1,0 +1,13 @@
+{
+  "experiment": "E016",
+  "goal": "G001",
+  "at": "2026-12-28T01:09:30.956915+00:00",
+  "previous": "e5cd2c216a41be293554b58d5570b0498ea6f5a815137806b2495fc9be704ab0",
+  "outcome": "Short full was closer to raw than long half, contrary to prediction, but farther than the rate-matched blend. At matched distance the long blend won by 0.002033 BPB, exceeding the predicted upper bound.",
+  "evidence": [
+    "EV020"
+  ],
+  "inputs": {
+    "EV020": "science:6055e8646e99f5901a8df45a92d495f6b2bb0ffd1eedab186a38dd8d8fbc8971"
+  }
+}

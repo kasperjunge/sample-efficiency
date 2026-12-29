@@ -1,0 +1,13 @@
+{
+  "experiment": "E019",
+  "goal": "G001",
+  "at": "2026-12-28T10:24:14.334826+00:00",
+  "previous": "2ec325f5a10e9508b4de8107ae28490b2e811990511f7f744be71288b3d717a3",
+  "outcome": "Suffix passed on both seeds with gains 0.016928 and 0.019069 BPB and beat its shuffled controls. Recency fell short on both as forecast. No learning or sample savings were tested.",
+  "evidence": [
+    "EV024"
+  ],
+  "inputs": {
+    "EV024": "science:b6ac01cb9f54fb191fe3a006f55140a3c80952e9698e8e321c1d52e8b50d6328"
+  }
+}

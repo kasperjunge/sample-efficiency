@@ -1,0 +1,13 @@
+{
+  "experiment": "E010",
+  "goal": "G001",
+  "at": "2026-12-28T00:34:26.565980+00:00",
+  "previous": "ab2ee5997acd49f9df6b679f51abee92586ee105fdb9b7d410be9d7b9b844d45",
+  "outcome": "Linear beat the matched abrupt drop by 0.013091 BPB. The long half beat both linear endpoints by only 0.000030 versus the better one, below 0.001. The shorter window reduced the linear penalty as expected. Contrary to the forecast, it also improved the constant full average by 0.001693.",
+  "evidence": [
+    "EV015"
+  ],
+  "inputs": {
+    "EV015": "science:96c010c0f8fd79b7d07e172bd62226a06232a29e2e1917fe8f97031121f19b39"
+  }
+}

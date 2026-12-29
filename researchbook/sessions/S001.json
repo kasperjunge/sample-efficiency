@@ -1,0 +1,112 @@
+{
+  "id": "S001",
+  "goal": "G001",
+  "authority": "Kasper requested another hour in chat, 28 December 2026",
+  "started": "2026-12-28T00:11:22.016516+00:00",
+  "deadline": "2026-12-28T01:11:22.016516+00:00",
+  "stop_if": "One local M4 trainer, no paid services, stop by deadline or on request",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 1864.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T00:11:55.413726+00:00",
+      "used": {
+        "disk_mib": 1557.0
+      },
+      "reserved": {
+        "disk_mib": 100.0
+      },
+      "note": "E010 controlled schedule and estimator comparisons, in-memory snapshots",
+      "running": []
+    },
+    {
+      "at": "2026-12-28T00:14:49.638152+00:00",
+      "used": {
+        "disk_mib": 1557.0
+      },
+      "reserved": {
+        "disk_mib": 100.0
+      },
+      "note": "E010 active. E011 forecast frozen before E010 results. Use the remaining window for seed 43 if time permits.",
+      "running": [
+        "E010"
+      ]
+    },
+    {
+      "at": "2026-12-28T00:22:19.269263+00:00",
+      "used": {
+        "disk_mib": 1558.0
+      },
+      "reserved": {
+        "disk_mib": 350.0
+      },
+      "note": "Reserve 307 MiB plus headroom for seed 43 FP32 final weights and both means. Reuse for paired diagnostics without fresh training.",
+      "running": [
+        "E010"
+      ]
+    },
+    {
+      "at": "2026-12-28T00:34:02.878590+00:00",
+      "used": {
+        "disk_mib": 1558.0
+      },
+      "reserved": {
+        "disk_mib": 350.0
+      },
+      "note": "E010 completed. Fresh seed 43 training started at 00:33:55 UTC with a cutoff at 01:10 UTC. E014 uses the first two paths retrospectively.",
+      "running": [
+        "E011",
+        "E012",
+        "E014"
+      ]
+    },
+    {
+      "at": "2026-12-28T00:46:01.277530+00:00",
+      "used": {
+        "disk_mib": 1558.0
+      },
+      "reserved": {
+        "disk_mib": 350.0
+      },
+      "note": "E014 complete. E015 is a proposed design for a future session. E011 in progress, E012 uses its final vectors.",
+      "running": [
+        "E011",
+        "E012"
+      ]
+    },
+    {
+      "at": "2026-12-28T01:07:25.601779+00:00",
+      "used": {
+        "disk_mib": 1864.0
+      },
+      "reserved": {
+        "disk_mib": 10.0
+      },
+      "note": "Seed 43 finished. Verifying paired results on retained weights.",
+      "running": [
+        "E013"
+      ]
+    },
+    {
+      "at": "2026-12-28T01:10:43.424183+00:00",
+      "used": {
+        "disk_mib": 1864.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "All training and validation complete. Verified raw vector hashes, row omissions, schedule traces and five forecast-outcome pairs. No jobs or reservations left.",
+      "running": []
+    }
+  ],
+  "stopped": "2026-12-28T01:11:21.558958+00:00",
+  "reason": "One-hour research window complete. All six analyses and experiments recorded, five forecasts assessed and the next design specified. Training and scoring stopped within the budget.",
+  "alternatives": "The proposed two-drop arm needs 650 updates beyond this window. Saved seed 43 vectors support future low-cost diagnostics."
+}

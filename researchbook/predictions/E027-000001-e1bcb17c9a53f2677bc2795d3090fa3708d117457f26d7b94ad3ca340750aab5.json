@@ -1,0 +1,8 @@
+{
+  "experiment": "E027",
+  "goal": "G001",
+  "at": "2026-12-28T17:47:41.341171+00:00",
+  "previous": null,
+  "prediction": "R and K both lose the conditional identity gain by the frozen criteria. R seen loss is within 0.015 BPB of E025 D.",
+  "protocol": "depends_on:\n- F029\n- F028\ngoal: G001\nid: E027\nliterature:\n- L013\n- L036\nquestions:\n- Q008\n# Seed 43 repeat replication and copyable-only shuffle\n\nReplicate E026 on seed 43 with E011 and E022-43 teacher, rerun E025 C, R permutation seed 2601 among seen labels. Add K permutation seed 2701 only where suffix vote q for true target is positive. Both take the same C weights within each 8192-label batch. Require every echo, sorted multiset, canonical sum, mask containment, protected weight one, E021 schedules. Same 3251 steps, 105960372 bytes per student plus teacher overhead. E023 conditional identity contribution I on all 525 shared validation rows without copying. No test. M averages E025 and rerun C, e their absolute drift. For X in R,K use rho = (I_A - I_X)/(I_A - M). Inconclusive if e > 0.003 or denominator nonpositive. Retained if rho >= 0.7 and absolute X to M gap <= max(0.002,2e). Lost if rho <= 0.3 and I_X - M > max(0.004,2e). Otherwise mixed. R lost replicates F029. If R lost and K retained this supports copyability alone. Both lost implicates assignment within copyable labels, not necessarily student difficulty alone. Report plain, fixed 5%, top one and seen contributions. No goal claim."
+}

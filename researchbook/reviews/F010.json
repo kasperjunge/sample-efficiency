@@ -1,0 +1,9 @@
+{
+  "path": "findings/F010.md",
+  "inputs": {
+    "EV009": "science:8f242aa2a15e158083d38276d55932a2d1a0e870114e883ac6fc10380e6ef5c2",
+    "EV010": "science:c5464e35b7c1fe0f4545bd92f283f44b6a5b31e2c3c1fb0d12d5f42f1682a646",
+    "EV011": "science:a1dadac76f4cd1178052410cd8bd88cb22ad2a1a7b5aafb3326a26c9fe8ca98f"
+  },
+  "reason": "The one-drop gain plus the incremental cooldown gain reproduces the total. The two differ in final rate."
+}

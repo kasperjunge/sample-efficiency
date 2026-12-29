@@ -1,0 +1,13 @@
+{
+  "experiment": "E020",
+  "goal": "G001",
+  "at": "2026-12-28T11:15:18.922170+00:00",
+  "previous": "581aff88c3eec12d12c3c99fa9587dc61fe08d73aa34e388f3c61dccc66ff28c",
+  "outcome": "Passed by saving 0.017756 BPB over fixed at 3251. The absent-target penalty holds within the joint model, but across systems absent targets improved.",
+  "evidence": [
+    "EV025"
+  ],
+  "inputs": {
+    "EV025": "science:c193f4eb91fcd94be65f9cf6e3259606f823a5853641a3017c136313bae1927e"
+  }
+}

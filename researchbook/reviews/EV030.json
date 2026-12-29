@@ -1,0 +1,23 @@
+{
+  "path": "evidence/EV030.md",
+  "inputs": {
+    "E025": "science:10c5113e0fec66d78ff9140e7b1c82a184e267cd2419d1ae1d642a08571b709b",
+    "artifact:experiments/schedule/weighted.py": "69535aab478c1986759deff1efe9c3cff003ac862d1396089fc42d841f5c52f9",
+    "artifact:results/E025-C.log": "8a70f705d478a80557db21e220bdacca49892c7e7b8e2d139afb701b94c72237",
+    "artifact:results/E025-D.log": "314861b8ffa71b7936f3206545aed978cd530951625504978d5296a6727daf4d",
+    "artifact:results/E025-C.npy": "be1d19d53dc4f907f862d46176776f82c8293b7df54165519d2ed57f6ea34390",
+    "artifact:results/E025-D.npy": "9674c38d691320693c647149f764748d3f28d4439e989d3a79261f82dcad1dcf",
+    "artifact:results/E025.json": "e180c00eaf064c80e9a5e40b3a18cb9247dc0e01f30a5a58bfe00bd8d11c057e",
+    "artifact:results/E019.npz": "acb6f6c952879e3508b8ba4024250972f736d18ebbdfc5ce54b0eb2939d4dffd",
+    "artifact:results/E021.json": "ed29873f752a7e52e4918648c55a9dd39769fcc9d779db970e0d4525bcc62937",
+    "artifact:results/E022-43.json": "797928ef094e6a63d313224da4d123893b60b21031233be96f7b7017d6e97007",
+    "artifact:results/E023.json": "700dd32d74d17cae9c36bd71121c6037c538bdcc59d8eb324705a1d6c0ee2e56",
+    "artifact:results/E025-words.json": "fad55bab1bfae0957af65826a0a4be45ab2866c76cbbe8347340d8352862546b",
+    "artifact:results/E025-passages.json": "ac770cb92fb816f581517d108f059d943ce4926196ae5d2b8289f40f8046bfd2",
+    "artifact:results/E025-articles.json": "d42e1c00121d8372bc25cbcf4abc2890f449db70a08bb3486f34dcf60d8d530a",
+    "artifact:experiments/schedule/word_repeats.py": "35aba30f81b0b3b66d4187d7f61e4e8457780ed9e00ba11a29f65df550b59fbd",
+    "artifact:experiments/schedule/passage_checks.py": "45e977b202ab4c0329946f7bbbb2aabb10249cf9a3c8b303afd0344e7ecb7d17",
+    "artifact:experiments/schedule/article_novelty.py": "5e0109b2c89272c110ed77ed28fe77388d7e233f5b3686e0061bc6ebc119d28f"
+  },
+  "reason": "Verified existing branches preserved, same seed 42 backend, new constant and K assignment under --consolidate."
+}

@@ -1,0 +1,8 @@
+{
+  "path": "findings/F021.md",
+  "inputs": {
+    "EV023": "science:2717669e415d20d1a75247383feb8b091ba9c67877a357a8a2a294ce472eed70",
+    "L011": "science:ea229f223f98999e84966a64c18f28e9283e88ffa21f709e56ac4868321ddede"
+  },
+  "reason": "The gain ratio includes cooldown. The matched difference is the primary contrast and exceeds the frozen threshold. No cross-scale or general timing claim."
+}

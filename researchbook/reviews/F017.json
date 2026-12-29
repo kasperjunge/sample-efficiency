@@ -1,0 +1,12 @@
+{
+  "path": "findings/F017.md",
+  "inputs": {
+    "EV015": "science:96c010c0f8fd79b7d07e172bd62226a06232a29e2e1917fe8f97031121f19b39",
+    "EV016": "science:f919780efffbde29dac5d4761c4e4639ebfb6730870f8b5b99c492b64bf83f2b",
+    "EV017": "science:c872c2568ec43a67a9b9a5568588e3d7215d5fdae516e9a91cbaa655460fe04c",
+    "EV018": "science:557af321b258a6195e4a09701f6614bc80ebd7e36356ea4d7cbfb5702f5d7ad5",
+    "L008": "science:8d4625afbe2fbb012246bb77c8de45ad4b707a13c28e3d964a6a8f0edda45bea",
+    "L009": "science:98867d5a8e3ffc42f4cfa0329c6c6f6a412fc75145ee09db698ae9267c238302"
+  },
+  "reason": "The age result repeated under a new initialization. Only seed 43 tested equal rate exposure. The comparisons intentionally separate avoiding a penalty from improving raw."
+}

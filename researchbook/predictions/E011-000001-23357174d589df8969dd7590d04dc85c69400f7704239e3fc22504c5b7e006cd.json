@@ -1,0 +1,8 @@
+{
+  "experiment": "E011",
+  "goal": "G001",
+  "at": "2026-12-28T00:14:49.558476+00:00",
+  "previous": null,
+  "prediction": "The halfway blend over six snapshots spaced 100 steps apart will beat both raw cooldown and the full average. Shortening the window will reduce the full-average penalty relative to raw.",
+  "protocol": "concepts:\n- C003\ngoal: G001\nhypotheses:\n- H005\nid: E011\nliterature:\n- L004\n- L008\nquestions:\n- Q005\n# Independent initialization for the partial averaging test\n\nFreeze before inspecting E010 endpoints. Train from zero with seed 43 instead of 42, keeping the same historical data order. Warm up on the original 15481-step horizon, stay at peak through 2601, then linearly decay over 650 updates to 10% of peak. Compare a 50% blend with raw and the six-snapshot average at 100-step spacing on all validation rows. Also report 50-step spacing. Look for an improvement larger than 0.001 BPB over both endpoints before recommending the blend. Require directional agreement with E010. Do not select weights by validation performance. This replication changes initialization only and cannot establish generality across datasets. It does not independently repeat the comparison of schedules."
+}

@@ -1,0 +1,57 @@
+{
+  "id": "S004",
+  "goal": "G001",
+  "authority": "Kasper requested the late replay versus fresh pair. Local safety cutoff for that experiment.",
+  "started": "2026-12-28T09:36:45.402871+00:00",
+  "deadline": "2026-12-28T10:06:45.402871+00:00",
+  "stop_if": "Stop after E018 and audit, at deadline, or if matching fails",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 1865.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T09:37:16.232479+00:00",
+      "used": {
+        "disk_mib": 1864.0
+      },
+      "reserved": {
+        "disk_mib": 12.0
+      },
+      "note": "E018 matching whole tails at the historical byte total. Only index vectors retained.",
+      "running": []
+    },
+    {
+      "at": "2026-12-28T09:38:13.542487+00:00",
+      "used": {
+        "disk_mib": 1864.0
+      },
+      "reserved": {
+        "disk_mib": 12.0
+      },
+      "note": "Matched both tails. Starting fork scoring and serial training. See results/E018*.log and results/E018.jsonl.",
+      "running": [
+        "E018"
+      ]
+    },
+    {
+      "at": "2026-12-28T09:52:40.715478+00:00",
+      "used": {
+        "disk_mib": 1865.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "E018 scored and verified. Only row IDs and logs retained.",
+      "running": []
+    }
+  ],
+  "stopped": "2026-12-28T09:52:40.815297+00:00",
+  "reason": "Completed the requested paired experiment and audit.",
+  "alternatives": "Concentration and independent replications would require separate runs."
+}

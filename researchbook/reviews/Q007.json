@@ -1,0 +1,11 @@
+{
+  "path": "questions/Q007.md",
+  "inputs": {
+    "C002": "science:423b333caec380fdc194c0f5a609ce79ed5cbcf89dc530b38e2410a2fb7c4cb2",
+    "F005": "science:aa03db9364e9a9ba0574eeba6ca85bb10f1754408041848c2294601ab41ab2ab",
+    "F007": "science:9fb5705871be20b8546d3321ef1e01f31a589e07704a0d2765b180627f26c658",
+    "F020": "science:e84fb1d63095d0f99bc32647f1e6aa7494e014857bfc57e9d1c2720d04475f4d",
+    "F021": "science:4cce97761bafcd2d29ad9fc62205165b2fc066f06ba0dd0ddca604d0323a4d0d"
+  },
+  "reason": "The primary paired contrast answers the scoped comparison on this seed. Effects of timing and generality remain open."
+}

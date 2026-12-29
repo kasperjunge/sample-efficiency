@@ -1,0 +1,8 @@
+{
+  "experiment": "E026",
+  "goal": "G001",
+  "at": "2026-12-28T16:06:00.486573+00:00",
+  "previous": null,
+  "prediction": "Targeting matters. R retains at most 30% and trails mean C by more than max(0.004, twice C drift) on identity. R seen loss is within 0.015 BPB of D.",
+  "protocol": "depends_on:\n- F028\n- F027\ngoal: G001\nid: E026\nliterature:\n- L013\n- L036\nquestions:\n- Q008\n# Seed 42 shuffle within repeated targets\n\nFollow repeat-control.md. Reproduce seed 42 E024 C as C prime then pass exact weights to R permuted only among targets present in the visible row since last special, NumPy seed 2601 within each update. Preserve 3251 steps, 105960372 bytes per student, E020 rates and single teacher pass. Void on copyable outside seen, absent weights other than one, mismatched echoes, sorted weights, per-batch sums or rates. E023 conditional identity contribution I on all 525 shared validation rows, no test. Let M average original C and C prime, e their absolute difference, rho = (I_A - I_R)/(I_A - M). Inconclusive if e > 0.003 or denominator nonpositive. Generic emphasis if rho >= 0.7 and absolute R to M gap <= max(0.002,2e). Targeting if rho <= 0.3 and I_R - M > max(0.004,2e). Otherwise mixed. Report plain, fixed 5%, conditional top-one, seen loss, absent mass and weight means by class. No milestone claim."
+}

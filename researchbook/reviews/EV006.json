@@ -1,0 +1,10 @@
+{
+  "path": "evidence/EV006.md",
+  "inputs": {
+    "E002": "science:0f67312221c8f5b287f42ab3aa99be7d637e3334abfe1aae93a995441961d8c2",
+    "artifact:results/E002.jsonl": "a20b0e788140fa0929a5b7fc0c89e2267fb7f00945c8b0dfc0e7abb9dd61f548",
+    "artifact:results/summary.json": "c926e6d5a08d915423b570dd66a336d1c0d100cb17e8a73b9c07a5f2eeed0282",
+    "artifact:experiments/branch.py": "796d62867c1297c6c849e465b60764f8d0d79fcc617a19a3e4f0dae978a44e19"
+  },
+  "reason": "The checkpoint checks passed and rebuilding the six paired means reproduced summary.json."
+}

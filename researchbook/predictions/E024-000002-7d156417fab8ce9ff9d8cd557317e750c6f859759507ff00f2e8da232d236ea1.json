@@ -1,0 +1,13 @@
+{
+  "experiment": "E024",
+  "goal": "G001",
+  "at": "2026-12-28T14:40:42.207162+00:00",
+  "previous": "338fc22b6eb818515ad5759bd4a3dd3b779f18783b1204fb2f3d0c07d52e8101",
+  "outcome": "Primary forecast supported. C saved 0.011629 identity BPB versus A and 0.015970 versus D. C slightly beat B on identity loss contrary to forecast. Overall plain BPB worsened as predicted.",
+  "evidence": [
+    "EV029"
+  ],
+  "inputs": {
+    "EV029": "science:ea0e92adac4c11f7e3d4dee41924fcd662362620be5363911973a83ce2d7ebfd"
+  }
+}

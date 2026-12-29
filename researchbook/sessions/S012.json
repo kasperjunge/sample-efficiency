@@ -1,0 +1,46 @@
+{
+  "id": "S012",
+  "goal": "G001",
+  "authority": "Kasper requested repeat-only shuffle C prime and R. Safety cutoff for pair.",
+  "started": "2026-12-28T16:05:32.835331+00:00",
+  "deadline": "2026-12-28T17:45:32.835331+00:00",
+  "stop_if": "Finish planned pair and checks or reach time or disk limit.",
+  "limits": {
+    "disk_mib": 2048.0
+  },
+  "used": {
+    "disk_mib": 2034.0
+  },
+  "reserved": {
+    "disk_mib": 0.0
+  },
+  "log": [
+    {
+      "at": "2026-12-28T16:05:32.980171+00:00",
+      "used": {
+        "disk_mib": 2029.0
+      },
+      "reserved": {
+        "disk_mib": 10.0
+      },
+      "note": "Stream weights in RAM and retain per-token validation losses.",
+      "running": []
+    },
+    {
+      "at": "2026-12-28T17:27:50.070209+00:00",
+      "used": {
+        "disk_mib": 2034.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "Teacher and students finished. Loss arrays retained.",
+      "running": [
+        "E026"
+      ]
+    }
+  ],
+  "stopped": "2026-12-28T17:28:58.298003+00:00",
+  "reason": "Requested C prime and R complete. Checks passed.",
+  "alternatives": "Additional arms need separate authorization."
+}
