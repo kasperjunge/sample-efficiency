@@ -1,0 +1,8 @@
+{
+  "path": "experiments/E036.md",
+  "inputs": {
+    "F037": "science:8a8605786d810b8f7802d9786fe72bb0bdaff126df5cf364b56b38887f91b6a4",
+    "F038": "science:45ba57f7abaf87e6807e7f09aca6b787ff7ab37c8737c05eafe06320e6c67b56"
+  },
+  "reason": "E034 and E035 changed selection and pattern definition together. This contrast varies exact letter-pair reuse inside one matched population."
+}

@@ -1,0 +1,3 @@
+groups = 256
+step = 0.001
+prior_sha256 = "b36ea87c181fd4868cfb69e90731d55a0783292e70febecf7ece7650497d4679"
