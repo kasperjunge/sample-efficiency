@@ -1,0 +1,5 @@
+groups = 192
+candidates = 512
+seed = 3301
+block = 4
+step = 0.001

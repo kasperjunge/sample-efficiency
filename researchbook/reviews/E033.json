@@ -1,0 +1,7 @@
+{
+  "path": "experiments/E033.md",
+  "inputs": {
+    "F035": "science:61312b1ebc889bebfcc430e41e19b1d645c2a41a91b1a00ac0732f55c3e4b1e5"
+  },
+  "reason": "F035 left overlap as an alternative. The crossover fixes the token multiset and uses both orders on both sides."
+}
