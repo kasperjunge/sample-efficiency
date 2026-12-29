@@ -1,0 +1,7 @@
+{
+  "path": "experiments/E035.md",
+  "inputs": {
+    "F037": "science:8a8605786d810b8f7802d9786fe72bb0bdaff126df5cf364b56b38887f91b6a4"
+  },
+  "reason": "F037 left exact adjacent phrase overlap unresolved. E035 excludes shared pairs outright and bounds nonletter pattern gaps before scoring."
+}
