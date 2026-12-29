@@ -1,0 +1,7 @@
+{
+  "path": "findings/F039.md",
+  "inputs": {
+    "EV041": "science:f6b2a041fae3b03423c05ab1a10efb9085e901d3a18c04783306d26d8b5c6032"
+  },
+  "reason": "The primary interval spans both signs. The evidence cannot establish a cost away from completions."
+}

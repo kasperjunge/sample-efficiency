@@ -27,3 +27,12 @@ class DesignTests(unittest.TestCase):
 
     def test_distinct_pairs(self):
         self.assertEqual(pairs([1, 2, 1, 2, 3], {1, 2}), ({(1, 2), (2, 1)}, {(2, 3)}))
+
+    def test_contributions_use_full_denominator(self):
+        from reproductions.E036.analyze import contribution
+
+        r = {
+            "updates": [{"completion": [3.0, 0.0]}, {"completion": [1.0, 4.0]}],
+            "counts": {"completion": [2, 1]},
+        }
+        self.assertEqual(contribution(r, "completion"), 8 / 256)

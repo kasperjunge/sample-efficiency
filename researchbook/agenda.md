@@ -1,8 +1,12 @@
 # Agenda
 
+## E036 complete · 29 December 2026
+
+No active jobs. The [whole-passage forecast](findings/F039.md) missed despite a [local completion effect](findings/F040.md). Before a curriculum trial, consider a test matching both token frequencies while changing adjacency, and measure how long the local gain survives unrelated updates. A rapid loss of the effect would weaken the case for a persistent representation. No follow-up has started.
+
 ## E035 complete · 29 December 2026
 
-No active jobs. [Zero shared bigrams](findings/F038.md) gave an inconclusive primary result. Before investing in a curriculum, test whether exact pair reuse predicts a gain at matched letter-pattern similarity within the same passage population. Measure absolute loss changes as well as relative effects. If reuse does not help, revisit the proxy and test checkpoint dependence. No follow-up has started.
+No active jobs. [Zero shared bigrams](findings/F038.md) gave an inconclusive primary result. Before investing in a curriculum, test whether exact pair reuse predicts a gain at matched letter-pattern similarity within the same passage population. Measure absolute loss changes as well as relative effects. E036 tested this paired comparison.
 
 ## E034 complete · 29 December 2026
 

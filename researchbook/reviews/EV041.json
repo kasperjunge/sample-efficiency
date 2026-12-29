@@ -1,0 +1,13 @@
+{
+  "path": "evidence/EV041.md",
+  "inputs": {
+    "E036": "science:a137ad845036caac6668de03b2a72c1c0bb7d5993737dd949a992ee419371cfd",
+    "artifact:experiments/E036/design.py": "a051f614bc2fb4a53bba9c0cbcab6df1cd6dca53e9749cc8e1c69be76a831607",
+    "artifact:experiments/E036/run.py": "b060e496a8a5d15e7b3b6a4a15d3f5b92019454f6b922273f26b860ec47cd0a4",
+    "artifact:experiments/E036/config.toml": "7766c7ca03a2d41281ccc59dd4ef17cac80d624acfbb6035439ba132169d30d1",
+    "artifact:results/E036/run1/probes.jsonl": "f00114aff27b48f7d43f9625be579dcd17b3c68402e5f17bb4b80e68720de5bf",
+    "artifact:reproductions/E036/analyze.py": "640da57ed0f371663fc0c8e7b474c7efb659394fe4f7646e68d1209aa8ac5033",
+    "artifact:reproductions/E036/audit.py": "fee317b0692e67d6729041d165ffdee50d669325e3bf58130254a6a3d67db9de"
+  },
+  "reason": "Verified selection, numeric overlap, same-position masks, both score partitions, paired bootstrap and exact additivity. Exploratory restrictions are separate from the preregistered tests."
+}

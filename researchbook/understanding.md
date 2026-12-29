@@ -4,6 +4,8 @@ At our current budget the model sees about one target per parameter. The [cooldo
 
 ## Where the evidence leads
 
+At matched pattern similarity, [exact letter-token pairs](findings/F040.md) helped at the second token of the pair. Those positions made up only 1.05% of the probe targets. The [whole-passage effect](findings/F039.md) was unresolved. We have evidence for immediate local reuse, with persistence and transfer beyond the pair still open.
+
 [Removing all shared adjacent token pairs](findings/F038.md) left an uncertain overall advantage. The clearest relative effect was on frequent letter tokens, where the model lost less on closer matches. This distinction between positive transfer and reduced interference matters for curriculum design. Because the selection and pattern definition changed, the [comparison with E034](evidence/EV040.md) cannot identify the effect of phrase reuse alone.
 
 [Transfer between intact articles](findings/F037.md) persisted without any shared uncommon token. Common targets showed the clearest advantage. Better matching also selected more shared two-token phrases. The [exact phrase control](evidence/EV039.md) had only three groups. We still cannot separate phrase repetition from more general pattern learning.

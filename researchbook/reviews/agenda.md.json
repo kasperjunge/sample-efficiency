@@ -22,6 +22,8 @@
     "F036": "science:6e2fd3a344b8d37be89e595cc57df58fcde0ace7c507733a197b9b9a862e64c5",
     "F037": "science:8a8605786d810b8f7802d9786fe72bb0bdaff126df5cf364b56b38887f91b6a4",
     "F038": "science:45ba57f7abaf87e6807e7f09aca6b787ff7ab37c8737c05eafe06320e6c67b56",
+    "F039": "science:d8354674d19de97257446c3c793ab400a2fd61b110be374a2d823519a4612555",
+    "F040": "science:2625d7e88944b64f6008e0d44ff494859ab031906c131244b8ad0b352ac75a2f",
     "L005": "science:f20ebdf494596950823deb30001d5434dbf1e65b1c0e95aade835d0ca6c4bf18",
     "R002": "science:92ada67b53ca9d6cc0b4775f5adaeb01b45b15b1e66c4099f81348fd6df36fe9",
     "R004": "science:a9b2872777b215466b0f2c5125dc639461a7a769f974db8f781df530a25ab70b",
@@ -36,5 +38,5 @@
     "R014": "science:4a71dfa32c933b513f9e153a4c816e5d651ea3248ea5ece9f7f9e93d9cd12fc2",
     "R015": "science:47f7bfdaf404fbc2593da35a0d0fa2bdb536a823c22ec8984e50f9342639c09e"
   },
-  "reason": "F038 leaves the primary effect unresolved and motivates separating interference from positive transfer in a matched phrase comparison."
+  "reason": "F039 and F040 distinguish local completion gains from whole-passage transfer. The latter remains unresolved."
 }
