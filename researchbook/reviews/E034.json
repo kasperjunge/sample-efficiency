@@ -1,0 +1,8 @@
+{
+  "path": "experiments/E034.md",
+  "inputs": {
+    "F035": "science:61312b1ebc889bebfcc430e41e19b1d645c2a41a91b1a00ac0732f55c3e4b1e5",
+    "F036": "science:6e2fd3a344b8d37be89e595cc57df58fcde0ace7c507733a197b9b9a862e64c5"
+  },
+  "reason": "E032 left residual vocabulary imbalance. E033 broke natural order. This test preserves order, removes uncommon overlap and balances the two probes by crossover."
+}
