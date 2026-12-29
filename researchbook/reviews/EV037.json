@@ -1,0 +1,11 @@
+{
+  "path": "evidence/EV037.md",
+  "inputs": {
+    "E032": "science:da5a3f211f4c03594c0500b5f9d1f254576b929d9c23144b85dccae8499835de",
+    "artifact:experiments/E032/run.py": "aa95b14345d97d82898719fa4512b40921d1826e5cd8d11ec5d0776c35e17a28",
+    "artifact:experiments/E032/config.toml": "f168c7242ea73e16e60b0b7061cd8655d498568c1603314fd1a336319f472bc4",
+    "artifact:results/E032/run1/probes.jsonl": "0c0114ad4b6330af4f1c8452a98b05a1a644692e06c157dcc8345e42376ad1ba",
+    "artifact:reproductions/E032/verify.py": "aaf87fc94bed047762b4cff917fba796df2f435891aded2ab35d7a798e146392"
+  },
+  "reason": "Verified clean launch, successful resets, signed contrasts, bootstrap and balance criteria on 192 disjoint probes. The stricter overlap checks are exploratory."
+}

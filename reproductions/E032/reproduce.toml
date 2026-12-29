@@ -1,0 +1,14 @@
+[reproduction]
+experiment = "E032"
+command = ["python", "reproductions/E032/contrast.py"]
+files = ["reproductions/E032/contrast.py", "results/E032/run1/probes.jsonl"]
+
+[requirements]
+runtime = "Python standard library and local E032 trace. Checks the primary point estimate only."
+gpu = false
+estimated_seconds = 2
+
+[expected]
+metric = "structure_minus_control"
+value = 0.000050277759631474815
+tolerance = 1e-12

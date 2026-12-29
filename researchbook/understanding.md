@@ -4,6 +4,8 @@ At our current budget the model sees about one target per parameter. The [cooldo
 
 ## Where the evidence leads
 
+[One-step transfer](findings/F035.md) was stronger for passages sharing local token patterns, even with approximate vocabulary matching. The [stricter exploratory checks](evidence/EV037.md) leave a lexical explanation open. This is a local effect on training passages at one checkpoint. We do not yet know whether scheduling related passages improves lasting generalization.
+
 The best joint model reached **1.278022 BPB**, still 0.028022 above 1.25. [Consolidation](findings/F031.md) showed why better predictions on one class are an incomplete guide. A simple discount preserved most of the conditional identity benefit on one seed while losing overall. [More than half](chapters/local-novelty.md) of locally absent tokens had appeared earlier in their article. We have evidence for a useful decoder change, with its mechanism and transfer still open.
 
 The [broader review](chapters/survey.md) makes a stronger ordinary decoder our first challenge. [Better matrix updates](questions/Q010.md) could narrow the benefit of joint copying or strengthen both models. [Local composition](questions/Q011.md) and [shared phrase summaries](questions/Q012.md) address the complementary problem of recognizing short phrases and learning what persists over several predictions. These are untested proposals. [R014](reflections/R014.md) keeps the goal unchanged.

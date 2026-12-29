@@ -31,3 +31,25 @@ class TransferTests(unittest.TestCase):
         before, after, _ = probe(m, state, ids)
         self.assertLess(after[0], before[0])
         self.assertTrue(torch.equal(m.weight, state["weight"]))
+
+
+class AnalysisTests(unittest.TestCase):
+    def test_paired_contrast_and_missing_record(self):
+        from reproductions.E032.verify import analyze
+
+        records = [
+            {
+                "rows": list(range(i * 6, i * 6 + 6)),
+                "before": [5] * 6,
+                "after": [3, 5, 4, 4.5, 4.5, 4],
+                "similarities": [[0, 0, 0]] * 6,
+                "bytes": [40] * 6,
+            }
+            for i in range(192)
+        ]
+        report = analyze(records)
+        self.assertEqual(report["structure_contrast"]["ci"], [0.5, 0.5])
+        self.assertEqual(report["lexical_contrast"]["mean"], -0.5)
+        self.assertEqual(report["self"]["wins"], 192)
+        with self.assertRaises(ValueError):
+            analyze(records[:-1])

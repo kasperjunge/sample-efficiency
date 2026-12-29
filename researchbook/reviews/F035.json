@@ -1,0 +1,7 @@
+{
+  "path": "findings/F035.md",
+  "inputs": {
+    "EV037": "science:8c59a4eaac5416061f2694defba0c444778b40256c6cbef77602017bea3e4a15"
+  },
+  "reason": "The preregistered contrast and balance checks support the narrow predictive claim. No cross-seed, syntactic or long-run inference."
+}

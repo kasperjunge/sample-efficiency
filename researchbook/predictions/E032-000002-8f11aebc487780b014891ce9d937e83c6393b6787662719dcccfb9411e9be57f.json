@@ -1,0 +1,13 @@
+{
+  "experiment": "E032",
+  "goal": "G001",
+  "at": "2026-12-29T14:53:14.787776+00:00",
+  "previous": "cbf7c42e6d00bf07c646508ede49aa56e6316fcaa5488ba033b1ee14ed25a0e6",
+  "outcome": "The primary paired interval cleared zero and both matching discrepancies passed. All self probes improved. Lexical transfer was positive and random was weaker. Residual token overlap and shared article content remain alternatives.",
+  "evidence": [
+    "EV037"
+  ],
+  "inputs": {
+    "EV037": "science:8c59a4eaac5416061f2694defba0c444778b40256c6cbef77602017bea3e4a15"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "files": {
+    "reproductions/E032/contrast.py": "612d930e3f00ab52fc0814f4df28510c609bf68df01f947e1ce72da6b56cd7c6",
+    "results/E032/run1/probes.jsonl": "0c0114ad4b6330af4f1c8452a98b05a1a644692e06c157dcc8345e42376ad1ba"
+  },
+  "manifest": "810760d99bc0f66379a5ae6744e069bbd3e214d6933d1081745231aa517850ab",
+  "protocol": "science:da5a3f211f4c03594c0500b5f9d1f254576b929d9c23144b85dccae8499835de"
+}

@@ -1,10 +1,14 @@
 # Agenda
 
+## E032 complete · 29 December 2026
+
+No jobs running. [Immediate transfer](findings/F035.md) cleared the preregistered contrast, but the strictest exploratory overlap control was inconclusive. Next proposed test for [comparison](directions/D004.md) is to hold target token counts fixed and change ordering while controlling passage difficulty. Score transfer separately on shared and unshared targets. A null result would weaken the pattern explanation. Check article boundaries and replication on another prefix before planning a curriculum. No follow-up run authorized.
+
 ## S015 closed on 29 December 2026
 
 No active jobs. [Migration report](chapters/pytorch-migration.md) covers [native pairs](findings/F032.md), [continuations](findings/F033.md) and [controls](findings/F034.md). U did not fit. The public Researchbook now includes the completed S015 records. The historical launch code is in experiments/torch_port_s015. Outputs are in results/torch-native-pairs, results/torch-continuations and results/torch-controls. See [ledger](sessions/S015.json).
 
-Before the next training run, compare the proposed learning-through-comparison hypothesis against alternatives in residual learning, supervision, representation learning and data organization. Specify a disconfirming outcome and a matched baseline. Keep the optimizer comparisons in [R015](reflections/R015.md) as supporting controls. No new experiment has been selected.
+The earlier plan was to compare the proposed learning-through-comparison hypothesis against alternatives in residual learning, supervision, representation learning and data organization. Specify a disconfirming outcome and a matched baseline. Keep the optimizer comparisons in [R015](reflections/R015.md) as supporting controls. E032 tested the immediate transfer question first.
 
 ## After the literature investigation on 28 December 2026
 

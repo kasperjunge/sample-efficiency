@@ -1,0 +1,35 @@
+{
+  "experiment": "E032",
+  "timestamp": "2026-12-29T14:53:23.929327+00:00",
+  "command": [
+    "uv",
+    "run",
+    "--offline",
+    "--no-project",
+    "--python",
+    "3.12",
+    "--with",
+    "numpy==2.5.5",
+    "python",
+    "reproductions/E032/verify.py"
+  ],
+  "inputs": {
+    "manifest": "095c41b5f452cdf632fbf08fc48a9018e6eefa9c4d94270060650d5d64fc83bf",
+    "protocol": "science:da5a3f211f4c03594c0500b5f9d1f254576b929d9c23144b85dccae8499835de",
+    "files": {
+      "reproductions/E032/verify.py": "aaf87fc94bed047762b4cff917fba796df2f435891aded2ab35d7a798e146392",
+      "results/E032/run1/probes.jsonl": "0c0114ad4b6330af4f1c8452a98b05a1a644692e06c157dcc8345e42376ad1ba"
+    }
+  },
+  "expected": {
+    "metric": "structure_minus_control",
+    "value": 5.0277759631474815e-05,
+    "tolerance": 1e-12
+  },
+  "python": "3.15.2",
+  "timeout": 300,
+  "exit_code": 2,
+  "status": "failed",
+  "error": "Command exited with 2",
+  "elapsed_seconds": 0.28
+}
