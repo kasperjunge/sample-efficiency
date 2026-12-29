@@ -1,0 +1,6 @@
+anchors = 192
+group = 385
+seed = 3201
+targets = 128
+step = 0.001
+prefix_sha256 = "526e2f1f39c017fbc8d8b636ff365476f1e286f6c6c9fc4cbf8b1886db768716"
