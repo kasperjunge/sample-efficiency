@@ -1,0 +1,13 @@
+{
+  "experiment": "E031",
+  "goal": "G001",
+  "at": "2026-12-29T10:01:53.306277+00:00",
+  "previous": "e0db2896fbfa83659c352b45fc243dc2767f1a0a84aa447b0f6ddea84cfbae12",
+  "outcome": "All evaluated thresholds passed, including both frozen comparisons, C versus A and D, and K and R retention. U untested for lack of time.",
+  "evidence": [
+    "EV036"
+  ],
+  "inputs": {
+    "EV036": "science:7fcd80b2e60d519c7e05b474d47d945eb7b0646818e431246a06253266a9b25b"
+  }
+}

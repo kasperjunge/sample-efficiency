@@ -89,3 +89,5 @@ Suppose we want to know whether an average suffers because its weights are too o
 On the second seed we separately matched the learning rates accumulated since the snapshots and the [distance moved in parameter space](findings/F018.md). Neither match eliminated the gap. These checks change one constraint at a time. They leave the direction of movement and distribution of weights as candidates for explanation.
 
 The milestone remains open. With the original order, raw linear scores were 1.312699, 1.330483 and 1.323595 BPB for seeds 42, 43 and 44 at the same byte count. These initializations differ more than the first seed's controlled schedule gap. Pair every future intervention with its own baseline before pooling results.
+
+The [native PyTorch pairs](findings/F032.md) reinforce the need for paired baselines. [Imported continuations](findings/F033.md) closely reproduced historical scores. [Selective weighting](findings/F034.md) improved absent identity while hurting total compression.

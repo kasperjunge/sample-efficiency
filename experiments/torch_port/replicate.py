@@ -9,8 +9,9 @@ import time
 from pathlib import Path
 
 import numpy as np
-from train import ordering, rate
-from verify import dataset, read, sha
+
+from sample_efficiency.data import dataset, read, sha
+from sample_efficiency.train import ordering, rate
 
 HERE = Path(__file__).parent
 

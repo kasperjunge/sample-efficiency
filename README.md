@@ -8,7 +8,15 @@ My first goal is to reach **1.25 validation bits per byte with half the training
 
 ![Validation loss falls from 2.17 to 1.21 bits per byte. The first observation at or below 1.25 comes after 212 MB of training, about twice the proposed budget.](baseline.svg)
 
-See the [PyTorch training guide](experiments/torch_port/README.md) to run the decoder and paired copying experiments with prepared data.
+## Check a result
+
+The [E029 analysis](reproductions/E029/) checks whether learned copying beat a fixed rule on both seeds. It uses four published validation scores and requires no dataset, checkpoints or GPU. With Python 3.12, run the isolated check from the repository root.
+
+```sh
+python3 -m unittest discover -s tests -p test_reproduction.py
+```
+
+See the [experiment workflow](EXPERIMENTS.md) for the locked environment, Researchbooks verification, and how to add a study. See the [PyTorch training guide](experiments/torch_port/README.md) to run the decoder and paired copying experiments with prepared data.
 
 ## Research history
 

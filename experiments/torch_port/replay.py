@@ -11,7 +11,8 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 from torch import nn
-from verify import DATA, dataset
+
+from sample_efficiency.data import DATA, dataset
 
 
 class Layer(nn.Module):

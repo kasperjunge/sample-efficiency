@@ -1,0 +1,10 @@
+{
+  "path": "evidence/EV036.md",
+  "inputs": {
+    "E031": "science:5991821c334e09155246b57eba93a83e7c23afa413c3a188c5d13797a7af0a32",
+    "EV034": "science:24c76942deea8f461329e95cc342225bd6c526410b821cef1d91aff38446a920",
+    "artifact:results/torch-controls/summary.json": "cd027665dcfaf64308c45a1f55d5071a26d839475e7178170088e976f943bda4",
+    "artifact:experiments/torch_port_s015/replicate.py": "a8937acfeaa552d6b32913c545b419d196b7e8f9ca6bb403b626df2461985d9f"
+  },
+  "reason": "Verified every prior artifact digest including the archived S015 launcher. Only the paths changed during migration."
+}

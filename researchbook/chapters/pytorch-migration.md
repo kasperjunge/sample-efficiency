@@ -2,7 +2,7 @@
 
 28 December 2026 · [Implementation](../../experiments/torch_port_s015/README.md) · [Prospective checks](../../experiments/torch_port_s015/protocol.md) · [Comparison](../../results/torch-comparison.json)
 
-**The six-seed small-model training result replicated. The 26.75M model's saved-weight scores reproduced on both seeds. Full-size training from scratch remains unverified.** These are migration checks. No new milestone score, training method or change to the goal is claimed. No test data were accessed.
+**The six-seed small-model training result replicated. The 26.75M model's saved-weight scores reproduced on both seeds. Native full-size training reproduced the joint advantage on both seeds. Three of six absolute scores matched within 0.003 BPB.** These are migration checks. No new milestone score, training method or change to the goal is claimed. No test data were accessed.
 
 ## Independent training with native PyTorch initialization
 
@@ -39,12 +39,39 @@ The [joint advantage](../findings/F024.md) over the fixed rule was 0.017759 and 
 - Refit the 32-update linear calibration from zero on 1,043,595 replayed bytes for each seed. The [seed 42](../../results/torch-calibration-42.json) and [seed 43](../../results/torch-calibration-43.json) endpoint differences from the original calibration were −0.0000031 and +0.0000088 BPB. The accompanying 32-update nonlinear scores are diagnostic. Full E022 fit scores above used saved gate parameters.
 - Ran the first eight A and B updates on each seed with MLX used only to initialize matching matrices. The maximum absolute loss discrepancy was 0.000170 nats per target. Native [A](../../results/torch-native-A.json) and [B](../../results/torch-native-B.json) also completed three updates each without MLX. Native random streams differ from the historical ones.
 - Checked the first three updates of each C, D, R, K and U training rule on seed 42. Each maximum loss difference was below 0.00008. These are implementation checks. They do not replicate the full weighting and shuffle endpoints.
-- Restored the step-2601 A42 weights and both Adam moments. Ran four updates each on original, replay and fresh tails. The first resumed original gradient norm was 1.061013 against 1.061163. The next differed more at 2.4622 versus 2.3113. Identical trajectories cannot be assumed. No continuation was run to completion.
+- Restored the step-2601 A42 weights and both Adam moments. Ran four updates each on original, replay and fresh tails. The first resumed original gradient norm was 1.061013 against 1.061163. The next differed more at 2.4622 versus 2.3113. Identical trajectories cannot be assumed. These were preliminary checks before S015.
 
-## Remaining work
+## Native training from scratch, 29 December 2026
 
-PyTorch 2.15.0 on MPS with BF16 decoder computations and FP32 master parameters achieved about 7,100 targets/s in the short matched A/B checks after the first update, against about 13,600 in historical MLX runs. This is a preliminary local measurement, with no CUDA test. Four full runs project to about 4.2 hours before evaluation and slowdowns. The [serial launcher](../../experiments/torch_port_s015/pair.py) compares both architectures within each seed against the stored endpoints. It is ready for an approved time and space allowance. Use independent native initialization for the portability test and retain the original MLX results as a separate reference. No active jobs remain from this check.
+[Paired evidence](../evidence/EV034.md) · [Finding](../findings/F032.md)
+
+| Seed | Ordinary | Fixed | Joint | Fixed minus joint | PyTorch minus MLX in the same order |
+|---|---:|---:|---:|---:|---|
+| 42 | 1.312524 | 1.296718 | 1.283968 | 0.012750 | −0.000182, +0.000940, +0.005946 |
+| 43 | 1.320478 | 1.304245 | 1.287712 | 0.016533 | −0.010005, −0.007170, +0.002572 |
+
+Both gains exceeded 0.003 BPB. Native initialization differs from MLX. The written protocol preceded scoring, but E029 has no forecast receipt. Each model saw 105,960,372 bytes. Median throughput was 7,026–7,091 targets/s on MPS. No CUDA check. The best native model missed 1.25 by 0.033968 BPB.
+
+## Imported-state continuations
+
+[Seven tails](../evidence/EV035.md) reproduced every predicted contrast from step 2,601. Linear beat two drops by 0.002969 BPB and the other schedules by more. Long averaging helped constant and hurt linear. Fresh beat replay by 0.004638 and replay retained 94.34% using the historical fork score. All seven raw endpoint differences were below 0.000028 BPB against the specified references. These runs share the MLX prefix.
+
+## Frozen and weighted controls
+
+[Gate and weighting evidence](../evidence/EV036.md) records the extra passes. Joint beat the better frozen gate by 0.004698 and 0.007344 BPB. Each row below is a seed-42 model. Identity is the conditional identity contribution on absent targets. Seen is the raw contribution on visible targets.
+
+| Arm | Raw | Fixed | Identity | Seen |
+|---|---:|---:|---:|---:|
+| A | 1.312524 | 1.296718 | 0.817768 | 0.433951 |
+| C | 1.355867 | 1.313620 | 0.808387 | 0.490912 |
+| D | 1.317523 | 1.301972 | 0.821620 | 0.434960 |
+| K | 1.351987 | 1.314043 | 0.810772 | 0.486069 |
+| R | 1.324147 | 1.304584 | 0.818389 | 0.449126 |
+
+C improved absent identity but lost overall. K retained 74.57% of the gain and R retained −6.62%. U did not fit. One C run gives no estimate of replicate drift.
 
 ## S015 execution log
 
 At 23:19 UTC the original serial launcher was live and A42 had reached step 1,000. Its launch snapshot stays fixed through E029. The public checkout now tests row selection with synthetic indices and reports the paired effect without requiring historical scores. Missing reference comparisons remain null. All seven port tests, five baseline tests, Ruff and the baseline measurement passed. The public loader verified the supplied train and validation digests and counted 105,960,372 and 1,085,549 scored bytes respectively. No data or archived outputs were moved.
+
+All training stopped by 10:02 UTC. A one-step public MPS check reproduced the initial A42 loss and norm. The archived E029 launch code is in experiments/torch_port_s015. The analysis package in reproductions/E029 checks the paired gain from the recorded endpoints.

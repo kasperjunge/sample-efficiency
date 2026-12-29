@@ -1,0 +1,28 @@
+{
+  "experiment": "E029",
+  "timestamp": "2026-12-29T11:50:18.279435+00:00",
+  "command": [
+    "python",
+    "reproductions/E029/verify.py"
+  ],
+  "inputs": {
+    "manifest": "b80b9bc8b2c2b7f0bef68d2d08d1d218bcebbaf0f7fea754f9091be8a0fbed7e",
+    "protocol": "science:f89b15d6969afc5f262314ef0576153c7424152c161955445da5b377ba082735",
+    "files": {
+      "reproductions/E029/verify.py": "1d585c4fb03d04171b3da91ea312fc3f0f50a6e26111e1eac6c4dee879df6a27",
+      "reproductions/E029/endpoints.json": "a477b1d4050b1cfe7bab71fac70d967a51a9c15f1b3533688c4e8d40bb6eee7c",
+      "experiments/E029/config.toml": "e811255654e88f63fc2a379759945ffc22be5af9d00468b45dff4e83bd7ca5c9"
+    }
+  },
+  "expected": {
+    "metric": "minimum_gain_bpb",
+    "value": 0.012749834945627425,
+    "tolerance": 1e-12
+  },
+  "python": "3.15.2",
+  "timeout": 300,
+  "exit_code": 0,
+  "status": "matched",
+  "observed": 0.012749834945627425,
+  "elapsed_seconds": 0.033
+}

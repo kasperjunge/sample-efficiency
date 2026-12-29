@@ -1,0 +1,5 @@
+seeds = [42, 43]
+steps = 3251
+schedule = "linear"
+dtype = "bfloat16"
+minimum_gain_bpb = 0.003

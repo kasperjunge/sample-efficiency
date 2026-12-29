@@ -9,10 +9,10 @@
     "disk_mib": 6144.0
   },
   "used": {
-    "disk_mib": 2700.0
+    "disk_mib": 3216.0
   },
   "reserved": {
-    "disk_mib": 470.0
+    "disk_mib": 0.0
   },
   "log": [
     {
@@ -25,6 +25,74 @@
       },
       "note": "Matched native A and B pairs on seeds 42 and 43 with archived FP32 endpoints. See experiments/torch_port/protocol.md and results/torch-native-pairs.",
       "running": []
+    },
+    {
+      "at": "2026-12-29T01:08:29.727859+00:00",
+      "used": {
+        "disk_mib": 2907.0
+      },
+      "reserved": {
+        "disk_mib": 263.0
+      },
+      "note": "A42 and B42 saved. Joint gain 0.012750, joint endpoint misses tolerance. A43 started under PID 3374.",
+      "running": [
+        "E029"
+      ]
+    },
+    {
+      "at": "2026-12-29T03:15:17.271901+00:00",
+      "used": {
+        "disk_mib": 3110.0
+      },
+      "reserved": {
+        "disk_mib": 15.0
+      },
+      "note": "E030 serial PyTorch continuations in results/torch-continuations, 27163 seconds timeout",
+      "running": [
+        "E029",
+        "E030"
+      ]
+    },
+    {
+      "at": "2026-12-29T04:45:43.351544+00:00",
+      "used": {
+        "disk_mib": 3111.0
+      },
+      "reserved": {
+        "disk_mib": 130.0
+      },
+      "note": "E031 serial PyTorch controls in results/torch-controls, 21737 seconds timeout",
+      "running": [
+        "E030",
+        "E031"
+      ]
+    },
+    {
+      "at": "2026-12-29T07:19:31.353924+00:00",
+      "used": {
+        "disk_mib": 3215.0
+      },
+      "reserved": {
+        "disk_mib": 26.0
+      },
+      "note": "fit42 C D complete. K running under 37717. C improves identity by 0.009381 while raw worsens by 0.043343.",
+      "running": [
+        "E031"
+      ]
+    },
+    {
+      "at": "2026-12-29T10:02:35.607987+00:00",
+      "used": {
+        "disk_mib": 3216.0
+      },
+      "reserved": {
+        "disk_mib": 0.0
+      },
+      "note": "All jobs finished. 410 MiB native pairs, 1 MiB continuations, 104 MiB controls plus smoke and records over the prior ledger.",
+      "running": []
     }
-  ]
+  ],
+  "stopped": "2026-12-29T10:02:35.838138+00:00",
+  "reason": "Completed PyTorch verification and all fitting comparisons within the launch limits.",
+  "alternatives": "U needs 4200 seconds and less than 3400 remain. No new interventions authorized."
 }

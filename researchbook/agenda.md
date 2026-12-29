@@ -1,11 +1,10 @@
 # Agenda
 
-**29 December 2026 · Repository migration.** This copy captures S015 during E029. The original workspace remains authoritative for that run. Reconcile subsequent session updates and results before resuming here. The [launcher snapshot](../experiments/torch_port_s015/pair.py) preserves the historical implementation. The [checksums](results.sha256) cover the local results cited at migration.
+## S015 closed on 29 December 2026
 
-## S015 PyTorch migration in progress
+No active jobs. [Migration report](chapters/pytorch-migration.md) covers [native pairs](findings/F032.md), [continuations](findings/F033.md) and [controls](findings/F034.md). U did not fit. The public Researchbook now includes the completed S015 records. The historical launch code is in experiments/torch_port_s015. Outputs are in results/torch-native-pairs, results/torch-continuations and results/torch-controls. See [ledger](sessions/S015.json).
 
-Kasper approved local replication after the port. Cap chosen at 12 hours and 6 GiB total. Deadline 29 December 2026 at 10:58 UTC, one M4 job at a time. [Scoring and small-model checks](chapters/pytorch-migration.md) completed before the extension. [Full decoder pairs](experiments/E029.md) started at 22:58 UTC with PID 3374, logs and outputs under results/torch-native-pairs, A42 then B42 then A43 then B43. No test access. Use [the session ledger](sessions/S015.json) and inspect process and output state before resuming. Follow with [matched continuations](experiments/E030.md) and [teacher controls](experiments/E031.md) within remaining time. No optimizer exploration during replication.
-
+Before the next training run, compare the proposed learning-through-comparison hypothesis against alternatives in residual learning, supervision, representation learning and data organization. Specify a disconfirming outcome and a matched baseline. Keep the optimizer comparisons in [R015](reflections/R015.md) as supporting controls. No new experiment has been selected.
 
 ## After the literature investigation on 28 December 2026
 

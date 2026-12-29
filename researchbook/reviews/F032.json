@@ -1,0 +1,7 @@
+{
+  "path": "findings/F032.md",
+  "inputs": {
+    "EV034": "science:24c76942deea8f461329e95cc342225bd6c526410b821cef1d91aff38446a920"
+  },
+  "reason": "Compared the completed S015 records with the originals. The relocated launchers and protocol preserve the same code, comparisons and evidence. No scientific conclusion changed."
+}

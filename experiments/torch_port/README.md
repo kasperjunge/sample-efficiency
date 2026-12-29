@@ -1,15 +1,16 @@
 # PyTorch experiments
 
-Run the commands below from the sample-efficiency repository root. This directory is separate from the historical MLX experiments. Python 3.12 and PyTorch 2.15.0 were used for the migration checks on an M4. The portable training path needs PyTorch and NumPy. Safetensors is needed for importing historical weights. Use an existing environment or install the packages in requirements.txt into a dedicated environment with sufficient space. CUDA installations need the PyTorch build for that GPU. Only MPS training and CPU unit tests have been checked locally.
+Run the commands below from the sample-efficiency repository root. This directory is separate from the historical MLX experiments. Python 3.12 and PyTorch 2.15.0 were used for the migration checks on an M4. The portable training path needs PyTorch and NumPy. Safetensors is needed for importing historical weights. Use the locked environment below. CUDA installations need the PyTorch build for that GPU. Only MPS training and CPU unit tests have been checked locally.
 
 Use an existing, verified copy of train.rows, validation.rows and tokenizer.json from the original preparation. Set --data PATH if they are outside .runs/E005. File digests are checked against baseline-manifest.json. No test split is read. The historical comparison requires the retained .runs and results files on this machine. A clean checkout alone does not include them. Run Python with assertions enabled.
 
 ## Start here
 
-Use Python 3.11 or newer. The unit tests use synthetic inputs and need no data files.
+Use Python 3.12 with uv. The unit tests use synthetic inputs and need no data files.
 
 ```sh
-python -m pip install -r experiments/torch_port/requirements.txt
+uv sync --locked
+source .venv/bin/activate
 python experiments/torch_port/test_port.py
 mkdir -p results
 DATA=/path/to/prepared/files

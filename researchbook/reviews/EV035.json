@@ -1,0 +1,13 @@
+{
+  "path": "evidence/EV035.md",
+  "inputs": {
+    "E030": "science:085f5c3fb65fde8eedca8b88ce26973087df2a5a67042425df6ce414c3315bea",
+    "artifact:results/torch-continuations/summary.json": "ea0728e227abecdea5190dee802af6afe97ffe10a6866e0b5d6e530bc6a4db3b",
+    "artifact:experiments/torch_port_s015/replicate.py": "a8937acfeaa552d6b32913c545b419d196b7e8f9ca6bb403b626df2461985d9f",
+    "artifact:results/E010-summary.json": "f8e5722650177658339b1d6a00b53f5d517b946c1878b6e0e6b522fdb6a9a500",
+    "artifact:results/E008-summary.json": "78e272de4d73ff0665f7167e64c96f92bae90116c83bb459f17b448ca9bd72c1",
+    "artifact:results/E015-summary.json": "540734a71bbe714c1eebf80e7abf63de6824d8cb67812e9c4ddee5f7f20c78b2",
+    "artifact:results/E018-summary.json": "88a2948502b9f8601f6bbf4906c80acddcf6f99d8d01562211c7b4bfc3f9b336"
+  },
+  "reason": "Verified every prior artifact digest including the archived S015 launcher. Only the paths changed during migration."
+}

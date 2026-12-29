@@ -14,3 +14,7 @@ runs/
 *.pt
 *.npz
 *.npy
+/data/
+/researchbook/directions/snapshots/
+/D[0-9]*.zip
+/result.json

@@ -1,0 +1,14 @@
+{
+  "path": "evidence/EV034.md",
+  "inputs": {
+    "E029": "science:f89b15d6969afc5f262314ef0576153c7424152c161955445da5b377ba082735",
+    "artifact:results/torch-native-pairs/pair-42.json": "c2587f5be30242add86575966648fac768552fd09142f5c50f5a7f63ddd5885e",
+    "artifact:results/torch-native-pairs/pair-43.json": "94b03706901894c8b7644487b6f31f63fbab7b7d1007f5e2ec07ffec979583dc",
+    "artifact:experiments/torch_port_s015/pair.py": "79e85964da94601af7b275836da2290ea1ac78a8b935b84eb2ba44388b736f4f",
+    "artifact:results/torch-native-pairs/A42.json": "7b4dffb6c3023baa3198b1a4fc931c23d89e1830254522960e08599c5440bd3b",
+    "artifact:results/torch-native-pairs/B42.json": "40ced26d30265c3d8b26534c85ba56b077cab93c7b190bb1dcba3179dd75ed10",
+    "artifact:results/torch-native-pairs/A43.json": "52ba063a999732424b897714da5c5b67e0e474502c8d93099231bc50a5f3fcb1",
+    "artifact:results/torch-native-pairs/B43.json": "bedec74f73b93b024f11f99725ddc5d501a549b93d2534e907f74f78436bfe6c"
+  },
+  "reason": "Verified every prior artifact digest including the archived S015 launcher. Only the paths changed during migration."
+}

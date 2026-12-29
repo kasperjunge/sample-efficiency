@@ -114,38 +114,3 @@ class Decoder(nn.Module):
             raise ValueError("plain decoder has no learned gate")
         x = torch.cat((z, features[..., :5]), -1)
         return (self.gate(x).squeeze(-1) - 2.944439).sigmoid() * features[..., 5]
-
-
-def losses(logits, labels):
-    return logits.logsumexp(-1) - logits.gather(-1, labels.unsqueeze(-1)).squeeze(-1)
-
-
-def mixture(nll, gate, q):
-    return -((1 - gate) * (-nll).exp() + gate * q).clamp_min(1e-30).log()
-
-
-@torch.no_grad()
-def load_weights(model, path):
-    if path.suffix == ".pt":
-        model.load_state_dict(torch.load(path, map_location="cpu", weights_only=True))
-        return
-    from safetensors import safe_open
-
-    params = list(model.parameters())
-    if path.suffix == ".npy":
-        flat = np.load(path)
-        assert flat.size == sum(p.numel() for p in params)
-        i = 0
-        for p in params:
-            p.copy_(torch.from_numpy(flat[i : i + p.numel()]).view_as(p))
-            i += p.numel()
-    else:
-        with safe_open(str(path), framework="pt", device="cpu") as src:
-            if (len(src.keys()) == 51) != (model.gate is not None):
-                raise ValueError("checkpoint architecture mismatch")
-            for i, p in enumerate(params):
-                w = src.get_tensor(str(i))
-                if i == 50:
-                    w = w.unsqueeze(0)
-                assert p.shape == w.shape, (i, p.shape, w.shape)
-                p.copy_(w)

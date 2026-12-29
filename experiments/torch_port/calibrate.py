@@ -7,8 +7,12 @@ from pathlib import Path
 
 import numpy as np
 import torch
-from model import Decoder, load_weights, losses, mixture, suffix
-from verify import DATA, dataset, evaluate, frozen_logits
+
+from sample_efficiency.checkpoint import load_weights
+from sample_efficiency.data import DATA, dataset
+from sample_efficiency.evaluate import evaluate, frozen_logits
+from sample_efficiency.metrics import losses, mixture
+from sample_efficiency.model import Decoder, suffix
 
 
 def fit(base, rows, seed, device, steps, deadline):

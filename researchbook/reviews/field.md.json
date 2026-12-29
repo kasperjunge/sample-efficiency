@@ -66,8 +66,9 @@
     "R003": "science:d78b5fdef81efdd548d60904d5546e8cbc15127a401aa0deb6662721ee7ec153",
     "R004": "science:a9b2872777b215466b0f2c5125dc639461a7a769f974db8f781df530a25ab70b",
     "R014": "science:4a71dfa32c933b513f9e153a4c816e5d651ea3248ea5ece9f7f9e93d9cd12fc2",
+    "R015": "science:47f7bfdaf404fbc2593da35a0d0fa2bdb536a823c22ec8984e50f9342639c09e",
     "T001": "science:f8235d95868ba46445e668d41414f9abc81e252bfacd333010b4e20bf09014a5",
     "T002": "science:c4b1534fdf1284cf1f33c3b6ad08001e2fa4042f9a7f8f048844c901eb3b9786"
   },
-  "reason": "Verified six new search groups and source links. Separated the latest synthesis from the historical search agenda, with the matched optimizer controls next."
+  "reason": "Internal replication adds no external search and keeps the early optimizer question open."
 }

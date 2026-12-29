@@ -1,0 +1,9 @@
+{
+  "files": {
+    "experiments/E029/config.toml": "e811255654e88f63fc2a379759945ffc22be5af9d00468b45dff4e83bd7ca5c9",
+    "reproductions/E029/endpoints.json": "a477b1d4050b1cfe7bab71fac70d967a51a9c15f1b3533688c4e8d40bb6eee7c",
+    "reproductions/E029/verify.py": "1d585c4fb03d04171b3da91ea312fc3f0f50a6e26111e1eac6c4dee879df6a27"
+  },
+  "manifest": "b80b9bc8b2c2b7f0bef68d2d08d1d218bcebbaf0f7fea754f9091be8a0fbed7e",
+  "protocol": "science:f89b15d6969afc5f262314ef0576153c7424152c161955445da5b377ba082735"
+}

@@ -1,0 +1,18 @@
+[reproduction]
+experiment = "E029"
+command = ["python", "reproductions/E029/verify.py"]
+files = [
+    "reproductions/E029/verify.py",
+    "reproductions/E029/endpoints.json",
+    "experiments/E029/config.toml",
+]
+
+[requirements]
+runtime = "Python 3.11+ (standard library)"
+gpu = false
+estimated_seconds = 1
+
+[expected]
+metric = "minimum_gain_bpb"
+value = 0.012749834945627425
+tolerance = 1e-12

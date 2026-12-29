@@ -35,11 +35,14 @@
     "F029": "science:7bbbffd1da2dc9933dbfb5d0de1859af86bbd2630e2e776128f99180dc4a19ba",
     "F030": "science:dd5ff2f9a43b2765ea1a0700349775a31f16bab02217f1658d03ff23cd20c1e4",
     "F031": "science:6c5eb5d99df36b5f2579bb6501e0ca5624f271868210193fbbac967d6516c90e",
+    "F032": "science:d11027d048f0086ab0434898baeba186ccba8ad186fca084582806f2bfca8cb1",
+    "F033": "science:2d7a6bd4d92e24e73c59149a46f1a49074bad0ed74e5e2b0f24439d7666140f2",
+    "F034": "science:5e94328b134444e172b419e5b246c70a4586242d7b1aea5366e2b81888edbf40",
     "R001": "science:fef86ac1489011ef8239481a82c6c9b314e361e9f6e088cd20be6a48142681e2",
     "R002": "science:92ada67b53ca9d6cc0b4775f5adaeb01b45b15b1e66c4099f81348fd6df36fe9",
     "R014": "science:4a71dfa32c933b513f9e153a4c816e5d651ea3248ea5ece9f7f9e93d9cd12fc2",
     "T001": "science:f8235d95868ba46445e668d41414f9abc81e252bfacd333010b4e20bf09014a5",
     "T002": "science:c4b1534fdf1284cf1f33c3b6ad08001e2fa4042f9a7f8f048844c901eb3b9786"
   },
-  "reason": "Updated prior open questions resolved by F026 and F031. Marked the new optimizer, local and shared-representation hypotheses as prospective."
+  "reason": "The synthesis distinguishes shared-prefix accuracy from native direction and weighting tradeoffs."
 }

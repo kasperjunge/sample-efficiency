@@ -1,0 +1,13 @@
+{
+  "experiment": "E030",
+  "goal": "G001",
+  "at": "2026-12-29T04:46:04.394772+00:00",
+  "previous": "8662224621475c457dc106230d5faa59165ecdbb772d30eb4831f3a0cebd52ae",
+  "outcome": "All directional predictions passed, including the closest schedule gap of 0.002969, opposite averaging effects and 0.004638 fresh advantage with 94.34 percent retained.",
+  "evidence": [
+    "EV035"
+  ],
+  "inputs": {
+    "EV035": "science:03ff985621d55572c9e062716f2fe376b3b323aa17a1deae86186eab5ffc9301"
+  }
+}

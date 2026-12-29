@@ -183,3 +183,5 @@ The [repeat-only intervention](findings/F029.md) narrows the generic emphasis ex
 [Within-copyable permutation](findings/F030.md) suggests a role for support selection. No new external search this experiment. Next seek binary versus graded token weighting comparisons.
 
 [Consolidation](findings/F031.md) closed the weighting work. The subsequent [broader investigation](chapters/survey.md) follows the [original survey plan](chapters/strategy-reset.md).
+
+29 December 2026. The PyTorch migration was an internal replication with no external search. The optimizer search above remains open. See [R015](reflections/R015.md).

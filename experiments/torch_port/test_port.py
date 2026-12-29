@@ -6,9 +6,11 @@ from unittest.mock import patch
 
 import numpy as np
 import torch
-from model import Decoder, mixture, suffix
 from pair import compare
-from train import initialize, optimizer, ordering, permute, rate
+
+from sample_efficiency.metrics import mixture
+from sample_efficiency.model import Decoder, suffix
+from sample_efficiency.train import initialize, optimizer, ordering, permute, rate
 
 
 class PortTests(unittest.TestCase):
@@ -77,7 +79,7 @@ class PortTests(unittest.TestCase):
             if arm == "R":
                 self.assertTrue((result[0, [0, 4]] == 1).all())
 
-    @patch("train.read")
+    @patch("sample_efficiency.train.read")
     def test_tail(self, read):
         read.return_value = {
             "fresh": {"indices": list(range(52016, 62416))},
