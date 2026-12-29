@@ -1,0 +1,14 @@
+[reproduction]
+experiment = "E037"
+command = ["python", "reproductions/E037/verify.py"]
+files = ["reproductions/E037/verify.py", "results/E037/run1/probes.jsonl"]
+
+[requirements]
+runtime = "Python standard library plus the local E037 trace. Checks the primary mean interaction."
+gpu = false
+estimated_seconds = 1
+
+[expected]
+metric = "interaction"
+value = 0.0010042748968338683
+tolerance = 1e-12

@@ -1,5 +1,9 @@
 # Agenda
 
+## E037 complete · 29 December 2026
+
+[Matched counts and same-target controls](evidence/EV042.md) support immediate local transfer. Next consider identical unrelated updates after each source and measure decay of the interaction and absolute gains in both panels. Preregister before scoring. No follow-up running.
+
 ## Qualitative review complete · 29 December 2026
 
 The [E032–E036 review](chapters/transfer-examples.md) puts frequency controls first. Check feasibility of matching both component counts while varying adjacency. Compare pair endings with other occurrences of the same target and include endings beyond common articles. Preregister before scoring. Persistence comes later. No new study has started.

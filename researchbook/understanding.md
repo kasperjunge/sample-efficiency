@@ -4,6 +4,8 @@ At our current budget the model sees about one target per parameter. The [cooldo
 
 ## Where the evidence leads
 
+With exact source token counts, [the repeated predecessor mattered](findings/F041.md). The [decoded cases](evidence/EV042.md) include cross-topic reuse, word fragments and a stronger gain elsewhere on the same target. This weakens a uniform token-frequency explanation. The remaining questions include persistence and whether broader context explains some of the advantage.
+
 The [decoded E032–E036 examples](chapters/transfer-examples.md) narrow the interpretation of local reuse. In E036, 518 of 690 completions were the token ` the`. Even after the same predecessor, one update raised its probability twice and lowered it once in a single passage. Differences in source frequency tracked which update helped more on individual probes. A uniform token boost would cancel in the paired comparison. We still need to distinguish context-dependent frequency effects from learning adjacency.
 
 At matched pattern similarity, [exact letter-token pairs](findings/F040.md) helped at the second token of the pair. Those positions made up only 1.05% of the probe targets. The [whole-passage effect](findings/F039.md) was unresolved. We have evidence for immediate local reuse, with persistence and transfer beyond the pair still open.

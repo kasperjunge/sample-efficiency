@@ -1,0 +1,7 @@
+{
+  "path": "findings/F041.md",
+  "inputs": {
+    "EV042": "science:c679a5c4633997e9d7db5ab54709acf63a42f9638810a46b6a2034a391001d5c"
+  },
+  "reason": "The primary interval supports immediate local transfer with explicit scope limits."
+}

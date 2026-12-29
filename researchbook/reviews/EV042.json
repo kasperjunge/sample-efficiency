@@ -1,0 +1,16 @@
+{
+  "path": "evidence/EV042.md",
+  "inputs": {
+    "E037": "science:91b83f356a6c79679d2d5d066495000a7a0ecbda9e276691e3c32699cc6ca20b",
+    "artifact:experiments/E037/design.py": "a29d46e1412d6b269f721352985ffa6a38282faacfacb8f0846e7dfc77b83f8d",
+    "artifact:experiments/E037/run.py": "d0c35e8b0c50d76e1c07f7286c44de20de50d7c472d3b848593eaa5c13520d55",
+    "artifact:experiments/E037/config.toml": "a7278e86f8d0e56fd7ae45a54ba07eeafc4f13267c893c91b522ef32a63683d6",
+    "artifact:results/E037/run1/probes.jsonl": "df301f6fb360b7355bf8667765e9bcb8267ddd1f6639cb882c2482bd7353ca77",
+    "artifact:results/E037/run1/run.json": "8c72ec5dd4389834846d9f332f95c5d05b2d779c40a45da08662062f50a5ba3d",
+    "artifact:researchbook/results.sha256": "841d7be582871af90405a72a51321d50a08ecb262834478ec3c62b96a7bc5b19",
+    "artifact:reproductions/E037/audit.py": "2160802d78dfcda36f214166210b6569537410daaa17056ef491e981e67cd5db",
+    "artifact:reproductions/E037/analyze.py": "668b6f9521d18fd1ae2adba9b7ce2bf87a733246be3100591187ac5ab5ca547b",
+    "artifact:reproductions/E037/review.py": "5ed47a73cd660deb8d6f680d094f81c14c3ea4cc11120d0122ed2da21bdf62d9"
+  },
+  "reason": "Verified selection, reset, panel estimates, examples and matched primary reproduction."
+}
